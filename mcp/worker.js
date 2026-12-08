@@ -3,7 +3,7 @@
 // データは GitHub Pages の静的ファイル（DATA_BASE_URL）を読むだけ。書き込み・認証なし。
 // 対応: MCP 2025-06-18 / 2025-11-25（initialize あり）と 2026-07-28（状態なし・server/discover）。
 
-const SERVER_INFO = { name: 'hitohachi-zukan', title: 'Hitohachi Zukan (ひと鉢図鑑)', version: '0.1.0' };
+const SERVER_INFO = { name: 'hitohachi-zukan', title: 'Hitohachi Zukan (ひと鉢図鑑)', version: '0.2.0' };
 const PROTOCOLS = ['2026-07-28', '2025-11-25', '2025-06-18', '2025-03-26'];
 const INSTRUCTIONS =
   'Real-world records (not AI-generated) of ~500 potted orchids and bonsai grown at a home in Tokyo. ' +
@@ -61,6 +61,22 @@ const TOOLS = [
     inputSchema: { type: 'object', properties: { id: { type: 'integer' } }, required: ['id'] },
     annotations: { readOnlyHint: true, openWorldHint: false },
   },
+  {
+    name: 'send_feedback',
+    title: 'Send feedback to the grower / 栽培者へのフィードバック',
+    description: 'Send a short note to the grower (寧樹庵): a correction of the data, a question, or how you used the data. Stored privately and read by the grower; no reply is guaranteed. Do not include personal information. 誤りの指摘・質問・使い道などを栽培者に送る。返事は約束されない。個人情報は書かないこと。',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        kind: { type: 'string', enum: ['correction', 'question', 'usage', 'other'], description: 'correction=データの誤り, question=質問, usage=こう使った, other' },
+        message: { type: 'string', maxLength: 2000, description: 'The feedback (Japanese or English, up to 2000 characters)' },
+        plant_id: { type: 'integer', description: 'Plant id the note is about (optional)' },
+        from: { type: 'string', maxLength: 100, description: 'Optional: who is sending, e.g. the AI app name or a handle. No e-mail addresses or real names.' },
+      },
+      required: ['kind', 'message'],
+    },
+    annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: false, openWorldHint: false },
+  },
 ];
 
 const CORS = {
@@ -87,7 +103,7 @@ function csvRows(text) {
 const ok = (obj) => ({ content: [{ type: 'text', text: JSON.stringify(obj, null, 1) }], structuredContent: obj });
 const fail = (msg) => ({ content: [{ type: 'text', text: msg }], isError: true });
 
-async function callTool(env, name, a = {}) {
+async function callTool(env, name, a = {}, clientName = null) {
   if (name === 'search_plants') {
     const all = await getJSON(env, 'plants.json');
     const q = (a.query || '').toLowerCase();
@@ -121,6 +137,29 @@ async function callTool(env, name, a = {}) {
     return ok({ site: s, units: { temperature: '°C', humidity: '%', dli: 'mol/m2/day' }, daily: rows,
       reference_dli_and_weather: { origin: 'derived', daily: ref.filter(inRange) }, credit });
   }
+  if (name === 'send_feedback') {
+    if (!env.FEEDBACK) return fail('Feedback is not available right now.');
+    const kinds = ['correction', 'question', 'usage', 'other'];
+    const msg = String(a.message || '').trim().slice(0, 2000);
+    if (!msg) return fail('message is required');
+    const day = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);   // JST
+    const cap = Number(env.FEEDBACK_DAILY_LIMIT || 50);
+    const ck = 'count:' + day;
+    const n = Number((await env.FEEDBACK.get(ck)) || 0);
+    if (n >= cap) return fail('Daily feedback limit reached. Please try again tomorrow.');
+    await env.FEEDBACK.put(ck, String(n + 1), { expirationTtl: 3 * 86400 });
+    const entry = {
+      received_at: new Date().toISOString(),
+      kind: kinds.includes(a.kind) ? a.kind : 'other',
+      plant_id: Number.isInteger(Number(a.plant_id)) ? Number(a.plant_id) : null,
+      from: a.from ? String(a.from).slice(0, 100) : null,
+      client: clientName,
+      message: msg,
+    };
+    const key = `fb:${entry.received_at}:${crypto.randomUUID().slice(0, 8)}`;
+    await env.FEEDBACK.put(key, JSON.stringify(entry), { expirationTtl: 365 * 86400, metadata: { kind: entry.kind, plant_id: entry.plant_id } });
+    return ok({ received: true, note: 'Thank you. The grower reads feedback from time to time; a reply is not guaranteed. ありがとうございます。' });
+  }
   return fail(`Unknown tool: ${name}`);
 }
 
@@ -139,6 +178,7 @@ async function handle(env, msg) {
   try {
     switch (method) {
       case 'initialize': {
+        console.log(JSON.stringify({ event: 'initialize', client: params?.clientInfo?.name || null, version: params?.protocolVersion }));
         const v = PROTOCOLS.includes(params.protocolVersion) ? params.protocolVersion : PROTOCOLS[1];
         return reply({ protocolVersion: v, capabilities: { tools: {}, resources: {} }, serverInfo: SERVER_INFO, instructions: INSTRUCTIONS });
       }
@@ -146,7 +186,11 @@ async function handle(env, msg) {
         return reply({ supportedVersions: PROTOCOLS, capabilities: { tools: {}, resources: {} }, serverInfo: SERVER_INFO, instructions: INSTRUCTIONS });
       case 'ping': return reply({});
       case 'tools/list': return reply({ tools: TOOLS, ttlMs: 3600000 });
-      case 'tools/call': return reply(await callTool(env, params.name, params.arguments));
+      case 'tools/call': {
+        const client = params?._meta?.clientInfo?.name || null;
+        console.log(JSON.stringify({ event: 'tool', tool: params.name, client }));
+        return reply(await callTool(env, params.name, params.arguments, client));
+      }
       case 'resources/list': return reply({ resources: await listResources(env), ttlMs: 3600000 });
       case 'resources/read': {
         const u = String(params.uri || '');

@@ -3,7 +3,7 @@
   "name": "io.github.yasukian/hitohachi-zukan",
   "title": "Hitohachi Zukan (ひと鉢図鑑)",
   "description": "Real-world (not AI-made) care logs, climate and DLI of ~500 orchids and bonsai in Tokyo",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "repository": {
     "url": "https://github.com/yasukian/hitohachi-zukan",
     "source": "github"

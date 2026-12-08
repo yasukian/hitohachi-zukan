@@ -4,3 +4,12 @@ compatibility_date = "2026-12-01"
 
 [vars]
 DATA_BASE_URL = "https://yasukian.github.io/hitohachi-zukan/"
+FEEDBACK_DAILY_LIMIT = "50"
+
+# フィードバックの保存先（非公開）。id を書かなければ、初回のデプロイで自動的に作られる。
+[[kv_namespaces]]
+binding = "FEEDBACK"
+
+# 使われ方のログ（Cloudflare の Observability で数日分を見られる）
+[observability]
+enabled = true

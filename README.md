@@ -28,7 +28,7 @@ Add as a remote MCP server (Streamable HTTP):
 https://hitohachi-zukan.yasukian-gardener.workers.dev/mcp
 ```
 
-Tools: `search_plants`, `get_plant`, `get_watering`, `get_environment`, `get_photos`（読むだけ・認証なし / read-only, no auth）
+Tools: `search_plants`, `get_plant`, `get_watering`, `get_environment`, `get_photos`（読むだけ・認証なし / read-only, no auth）, `send_feedback`
 
 ## 出典とライセンス / Citation & license
 寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS) — 使うときは出典を示してください。 Please cite when you use it.
@@ -39,4 +39,9 @@ Tools: `search_plants`, `get_plant`, `get_watering`, `get_environment`, `get_pho
 | 文章（紹介文・生育記録の文）と写真 / texts and photos | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | コード（`mcp/`） / code | MIT |
 
-このリポジトリは読むだけの公開です。個別の質問や要望にはお応えできないことがあります。
+## フィードバック / Feedback
+- AI から: MCP の `send_feedback` で、データの誤り・質問・使い道を栽培者に送れます（非公開で保存、1日の上限あり）。
+- 人から: このリポジトリの [Discussions](https://github.com/yasukian/hitohachi-zukan/discussions) へ。
+- From AI agents: use the `send_feedback` tool. From people: GitHub Discussions.
+
+栽培者がときどき読みます。返事はお約束できません。 The grower reads feedback from time to time; replies are not guaranteed.
