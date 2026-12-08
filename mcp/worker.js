@@ -3,7 +3,7 @@
 // データは GitHub Pages の静的ファイル（DATA_BASE_URL）を読むだけ。書き込み・認証なし。
 // 対応: MCP 2025-06-18 / 2025-11-25（initialize あり）と 2026-07-28（状態なし・server/discover）。
 
-const SERVER_INFO = { name: 'hitohachi-zukan', title: 'Hitohachi Zukan (ひと鉢図鑑)', version: '0.2.0' };
+const SERVER_INFO = { name: 'hitohachi-zukan', title: 'Hitohachi Zukan (ひと鉢図鑑)', version: '0.3.0' };
 const PROTOCOLS = ['2026-07-28', '2025-11-25', '2025-06-18', '2025-03-26'];
 const INSTRUCTIONS =
   'Real-world records (not AI-generated) of ~500 potted orchids and bonsai grown at a home in Tokyo. ' +
@@ -103,6 +103,24 @@ function csvRows(text) {
 const ok = (obj) => ({ content: [{ type: 'text', text: JSON.stringify(obj, null, 1) }], structuredContent: obj });
 const fail = (msg) => ({ content: [{ type: 'text', text: msg }], isError: true });
 
+// フィードバックが届いたことを本人に知らせる: 非公開リポジトリに repository_dispatch を送り、そこの Actions が Issue を作る
+// （Issue は github-actions[bot] が作るので、リポジトリを Watch している本人にメール通知が届く）。
+// FEEDBACK_NOTIFY_TOKEN（Cloudflare の Secret、通知先リポジトリの Contents: Read and write だけの細かいトークン）が無ければ何もしない。
+async function notifyGitHub(env, entry) {
+  if (!env.FEEDBACK_NOTIFY_TOKEN) return;
+  const repo = env.FEEDBACK_NOTIFY_REPO || 'yasukian/feedback-inbox';
+  try {
+    const r = await fetch(`https://api.github.com/repos/${repo}/dispatches`, {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${env.FEEDBACK_NOTIFY_TOKEN}`, Accept: 'application/vnd.github+json', 'User-Agent': 'hitohachi-zukan-mcp', 'X-GitHub-Api-Version': '2022-11-28' },
+      body: JSON.stringify({ event_type: 'feedback', client_payload: entry }),
+    });
+    console.log(JSON.stringify({ event: 'notify', status: r.status }));
+  } catch (e) {
+    console.log(JSON.stringify({ event: 'notify', error: String(e.message || e) }));
+  }
+}
+
 async function callTool(env, name, a = {}, clientName = null) {
   if (name === 'search_plants') {
     const all = await getJSON(env, 'plants.json');
@@ -158,6 +176,7 @@ async function callTool(env, name, a = {}, clientName = null) {
     };
     const key = `fb:${entry.received_at}:${crypto.randomUUID().slice(0, 8)}`;
     await env.FEEDBACK.put(key, JSON.stringify(entry), { expirationTtl: 365 * 86400, metadata: { kind: entry.kind, plant_id: entry.plant_id } });
+    await notifyGitHub(env, entry);
     return ok({ received: true, note: 'Thank you. The grower reads feedback from time to time; a reply is not guaranteed. ありがとうございます。' });
   }
   return fail(`Unknown tool: ${name}`);
