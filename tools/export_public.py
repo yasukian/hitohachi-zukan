@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 """ひと鉢図鑑の data.json から、公開用の静的データ一式（試作）を書き出す。
-使い方: python3 -I export_public.py <図鑑の data.json> <出力フォルダ>
+使い方: SCRUB_RULES=<scrub_rules.json> python3 -I export_public.py <図鑑の data.json> <出力フォルダ>
 - 写真はまだ書き出さない（顔・著作権・場所の点検が済んでから）。
-- 自由記述の「職場」は「自宅の外」に置き換える（本人 2026-12-08 決定）。
+- 自由記述の一部の語は、手元の scrub_rules.json に従って言い換える。
 - 値ごとに出どころ（origin）を付ける: measured（計器の実測）/ observed（本人の観察・作業記録）
   / derived（実測からの計算値）/ ai_written（Claude が書いた文）。
 """
@@ -19,10 +19,15 @@ BASE_URL = "https://yasukian.github.io/hitohachi-zukan/"
 CITE = f'寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), {ASOF} 版, {BASE_URL}（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）'
 CREDIT = {'source': CITE, 'author': AUTHOR, 'license_numeric_data': LICENSE, 'license_text_and_photos': LICENSE_TEXT}
 
+# 公開前の言い換え（[元の語, 置き換え] の並び）。中身はリポジトリに入れず、手元のファイルに置く。
+_rules = os.environ.get('SCRUB_RULES')
+if not _rules or not os.path.exists(_rules):
+    sys.exit('SCRUB_RULES（言い換えの規則ファイル）を指定してください')
+SCRUB = json.load(open(_rules, encoding='utf-8'))
+
 def scrub(s):
     if not isinstance(s, str): return s
-    s = s.replace('職場での展示', '自宅の外での展示').replace('職場で展示', '自宅の外で展示')
-    s = s.replace('職場へ移動', '自宅の外へ移動').replace('職場で', '自宅の外で').replace('職場の', '').replace('職場', '自宅の外')
+    for a, b in SCRUB: s = s.replace(a, b)
     return s
 
 def deep(x):
