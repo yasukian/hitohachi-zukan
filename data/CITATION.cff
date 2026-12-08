@@ -7,5 +7,6 @@ version: "2026-12-08"
 date-released: "2026-12-08"
 license: [CC-BY-4.0, CC-BY-SA-4.0]
 url: "https://yasukian.github.io/hitohachi-zukan/"
+doi: "10.5281/zenodo.24967476"
 type: dataset
 keywords: [orchid, bonsai, cyber-physical system, watering, DLI]

@@ -16,7 +16,8 @@ AUTHOR = '寧樹庵 (Yasukian)'
 LICENSE = 'CC-BY-4.0'            # 数値データ（本人 2026-12-08 決定）
 LICENSE_TEXT = 'CC-BY-SA-4.0'    # 文章と写真
 BASE_URL = "https://yasukian.github.io/hitohachi-zukan/"
-CITE = f'寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), {ASOF} 版, {BASE_URL}（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）'
+DOI = '10.5281/zenodo.24967476'   # Zenodo（2026-12-08 のリリース v2026.12.08 で発行）
+CITE = f'寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), {ASOF} 版, {BASE_URL}, https://doi.org/{DOI}（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）'
 CREDIT = {'source': CITE, 'author': AUTHOR, 'license_numeric_data': LICENSE, 'license_text_and_photos': LICENSE_TEXT}
 
 # 公開前の言い換え（[元の語, 置き換え] の並び）。中身はリポジトリに入れず、手元のファイルに置く。
@@ -183,7 +184,7 @@ for s in sites:
                       'description': f"{s['name']} の日別の気温・湿度（SwitchBot 温湿度計の記録を日ごとに集計） / daily temperature & humidity",
                       'instrument': 'SwitchBot 温湿度計', 'licenses': [{'name': LICENSE}], 'schema': {'fields': env_fields}})
 pkg = {
-    'name': 'hitohachi-zukan', 'title': TITLE, 'version': ASOF,
+    'name': 'hitohachi-zukan', 'id': f'https://doi.org/{DOI}', 'title': TITLE, 'version': ASOF,
     'description': ('東京の個人宅で育てているラン・盆栽約500鉢の実測・実記録データ。灌水・施肥・植替え・開花の記録、置き場ごとの温湿度、推定DLI。'
                     ' Real-world records (not AI-generated) of ~500 potted orchids and bonsai grown at a home in Tokyo: watering, fertilizer, repotting, flowering, '
                     'daily temperature/humidity per location and estimated daily light integral. Introductory texts marked ai_written were written by Claude.'),
@@ -215,6 +216,7 @@ version: "{ASOF}"
 date-released: "{ASOF}"
 license: [{LICENSE}, {LICENSE_TEXT}]
 url: "{BASE_URL}"
+doi: "{DOI}"
 type: dataset
 keywords: [orchid, bonsai, cyber-physical system, watering, DLI]
 """)
@@ -242,7 +244,7 @@ print(len(rows), 'plants;', len(sites), 'sites')
 # index.html（人向けの入口＋schema.org Dataset の JSON-LD）
 ld = {
     '@context': 'https://schema.org', '@type': 'Dataset', 'name': TITLE, 'description': pkg['description'],
-    'url': BASE_URL, 'version': ASOF, 'license': 'https://creativecommons.org/licenses/by/4.0/',
+    'url': BASE_URL, 'identifier': f'https://doi.org/{DOI}', 'sameAs': f'https://doi.org/{DOI}', 'version': ASOF, 'license': 'https://creativecommons.org/licenses/by/4.0/',
     'creator': {'@type': 'Person', 'name': AUTHOR}, 'keywords': pkg['keywords'],
     'isAccessibleForFree': True, 'spatialCoverage': 'Tokyo, Japan',
     'measurementTechnique': ['SwitchBot 温湿度計による気温・湿度の記録', 'DANOPLUS 照度計の実測からのDLI推定', '栽培者による灌水・作業・観察の記録'],

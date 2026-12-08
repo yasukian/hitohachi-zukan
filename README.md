@@ -31,7 +31,9 @@ https://hitohachi-zukan.yasukian-gardener.workers.dev/mcp
 Tools: `search_plants`, `get_plant`, `get_watering`, `get_environment`, `get_photos`（読むだけ・認証なし / read-only, no auth）, `send_feedback`
 
 ## 出典とライセンス / Citation & license
-寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS) — 使うときは出典を示してください。 Please cite when you use it.
+寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), https://doi.org/10.5281/zenodo.24967476 — 使うときは出典を示してください。 Please cite when you use it.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24967476.svg)](https://doi.org/10.5281/zenodo.24967476)
 
 | 対象 / Scope | ライセンス / License |
 | --- | --- |
