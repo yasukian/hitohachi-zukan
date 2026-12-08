@@ -1,14 +1,13 @@
 # data/ を Hugging Face のデータセットに写す（main の data が変わったとき、または手動）
-# 前提: リポジトリの Secrets に HF_TOKEN、Variables に HF_REPO（例: yasukian/hitohachi-zukan）
+# 前提: リポジトリの Secrets に HF_TOKEN。送り先は Variables の HF_REPO、無ければ yasukian/hitohachi-zukan
 name: Sync to Hugging Face
 on:
   push:
     branches: [main]
-    paths: ['data/**']
+    paths: ['data/**', 'hf/**', '.github/workflows/sync-huggingface.yml']
   workflow_dispatch:
 jobs:
   sync:
-    if: ${{ vars.HF_REPO != '' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
@@ -19,8 +18,9 @@ jobs:
       - name: Upload
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
-          HF_REPO: ${{ vars.HF_REPO }}
+          HF_REPO: ${{ vars.HF_REPO || 'yasukian/hitohachi-zukan' }}
         run: |
+          if [ -z "$HF_TOKEN" ]; then echo 'HF_TOKEN が未登録なので何もしません'; exit 0; fi
           python - <<'PY'
           import os
           from huggingface_hub import HfApi
