@@ -1,0 +1,42 @@
+# ひと鉢図鑑 データ / Hitohachi Zukan dataset
+
+東京の個人宅で育てているラン・盆栽 約500鉢の**実測・実記録データ**と、それを AI から読むための MCP サーバーです。
+AI の自動生成ではありません。値にはすべて出どころ（`origin`）を付けています。
+
+Real-world records (not AI-generated) of ~500 potted orchids and bonsai grown at a home in Tokyo, Japan,
+and a read-only MCP server for AI agents.
+
+| origin | 意味 / meaning |
+| --- | --- |
+| `measured` | 計器の実測（SwitchBot 温湿度計、はかり、PPFD） / instrument measurement |
+| `observed` | 栽培者の観察・作業の記録（灌水、植替え、開花） / grower's own record |
+| `derived` | 実測からの計算値（DANOPLUS 照度計からの DLI 推定など） / computed from measurements |
+| `ai_written` | Claude が書いた紹介文・豆知識 / text written by Claude |
+
+## データ / Data
+- Web: https://yasukian.github.io/hitohachi-zukan/
+- `data/plants.csv`, `data/plants.json` — 個体の一覧 / one row per pot
+- `data/plants/<id>.json` — 1鉢の記録 / full record of one pot
+- `data/environment/` — 置き場ごとの日別の気温・湿度、基準DLI、東京の天気 / daily climate per location
+- `data/datapackage.json` — [Frictionless Data Package](https://datapackage.org/)：列の意味・単位・ライセンス・来歴
+
+## MCP サーバー / MCP server
+Claude などの MCP 対応アプリに、次の URL をリモート MCP サーバー（Streamable HTTP）として登録してください。
+Add as a remote MCP server (Streamable HTTP):
+
+```
+https://hitohachi-zukan-mcp.<cloudflare-subdomain>.workers.dev/mcp
+```
+
+Tools: `search_plants`, `get_plant`, `get_watering`, `get_environment`, `get_photos`（読むだけ・認証なし / read-only, no auth）
+
+## 出典とライセンス / Citation & license
+寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS) — 使うときは出典を示してください。 Please cite when you use it.
+
+| 対象 / Scope | ライセンス / License |
+| --- | --- |
+| 数値データ（温湿度・DLI・灌水日・重さなどの値、表の項目） / numeric data | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| 文章（紹介文・生育記録の文）と写真 / texts and photos | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| コード（`mcp/`） / code | MIT |
+
+このリポジトリは読むだけの公開です。個別の質問や要望にはお応えできないことがあります。

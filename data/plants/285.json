@@ -1,0 +1,230 @@
+{
+ "id": 285,
+ "name": "Dendrobium farmeri 板付け",
+ "scientific_name": "Dendrobium farmeri 板付け",
+ "category": "洋ラン",
+ "kind": "デンドロビウム",
+ "family": "ラン科",
+ "genus": "Dendrobium 属（セッコク属）",
+ "origin_region": "アジアからオセアニア",
+ "acquired": "2026-02-10",
+ "location": "室内のラン棚（吊り下げ）",
+ "substrate": "板付け（土なし）",
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "デンドロビウムの原種のひと鉢。2026年2月に迎え、301日が経つ。ふるさとはアジアからオセアニア。これまでに50件の世話と観察を記録した。",
+  "trivia": [
+   "デンドロビウムはギリシャ語で「木の上に生きるもの」。その名のとおり樹上に着生する。",
+   "日本にも野生種のセッコクがあり、江戸時代には「長生蘭」と呼ばれて葉の変わりものが珍重された。",
+   "ランの種はほこりのように小さく、養分をほとんど持たない。自然界では、菌から栄養をもらって初めて芽を出す。"
+  ]
+ },
+ "current_status": {
+  "origin": "observed",
+  "date": "2026-04-12",
+  "text": "新芽確認"
+ },
+ "flowering": {
+  "origin": "observed",
+  "events": []
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "events": [
+   {
+    "date": "2026-02-10",
+    "type": "迎え入れ",
+    "note": ""
+   },
+   {
+    "date": "2026-03-21",
+    "type": "観察",
+    "note": "変化なし"
+   },
+   {
+    "date": "2026-04-12",
+    "type": "観察",
+    "note": "新芽確認"
+   }
+  ]
+ },
+ "watering": {
+  "origin": "observed",
+  "window_days": 56,
+  "events": [
+   {
+    "date": "2026-10-15",
+    "action": "misted"
+   },
+   {
+    "date": "2026-10-16",
+    "action": "misted"
+   },
+   {
+    "date": "2026-10-17",
+    "action": "misted"
+   },
+   {
+    "date": "2026-10-19",
+    "action": "misted"
+   },
+   {
+    "date": "2026-10-20",
+    "action": "misted"
+   },
+   {
+    "date": "2026-10-21",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-22",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-30",
+    "action": "watered"
+   }
+  ],
+  "count_30d": 0,
+  "mean_interval_days_30d": null,
+  "last": "2026-10-30"
+ },
+ "fertilizer": {
+  "origin": "observed",
+  "records": {
+   "liq": [
+    {
+     "a": "2026-06-10",
+     "b": "2026-06-15",
+     "n": 3,
+     "r": 3,
+     "t": "ガビオタ 4000倍＋HB-101 10000倍"
+    }
+   ],
+   "ev": [
+    [
+     "2026-06-05",
+     "施肥",
+     "モルコート1g"
+    ],
+    [
+     "2026-09-30",
+     "施肥解除",
+     "モルコートを除去"
+    ]
+   ]
+  }
+ },
+ "ppfd": {
+  "origin": "measured",
+  "date": "2026-12-03",
+  "umol_m2_s": 383.0
+ },
+ "light": {
+  "origin": "derived",
+  "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "unit": "mol/m2/day",
+  "daily": [
+   {
+    "date": "2026-11-14",
+    "dli": 2.8,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-15",
+    "dli": 0.75,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-16",
+    "dli": 6.3,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-17",
+    "dli": 2.25,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-18",
+    "dli": 15.5,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-19",
+    "dli": 16.9,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-20",
+    "dli": 17.2,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-21",
+    "dli": 16.9,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-22",
+    "dli": 15.5,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-23",
+    "dli": 16.1,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-24",
+    "dli": 5.12,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-25",
+    "dli": 16.0,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-26",
+    "dli": 14.8,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-27",
+    "dli": 16.9,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-28",
+    "dli": 5.66,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-29",
+    "dli": 12.3,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-30",
+    "dli": 15.1,
+    "rank": "C"
+   },
+   {
+    "date": "2026-12-01",
+    "dli": 14.8,
+    "rank": "C"
+   }
+  ],
+  "total": 210.8,
+  "mean": 11.71
+ },
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "author": "寧樹庵 (Yasukian)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0"
+ }
+}

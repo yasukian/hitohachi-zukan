@@ -1,0 +1,216 @@
+{
+ "id": 207,
+ "name": "日本水仙",
+ "category": "山野草・球根",
+ "kind": "雑木",
+ "family": "ヒガンバナ科",
+ "genus": "スイセン属",
+ "origin_region": "地中海沿岸",
+ "acquired": "2025-11-24",
+ "location": "2階ベランダの棚",
+ "pot": "駄温鉢 7号",
+ "substrate": "花と野菜の培養土5＋焼赤玉ベスト蘭極小粒3（クレイベスト焼成赤玉土をふるって極小粒にしたもの）＋桐生砂極小粒1＋骨粉0.5（その場で調製、比率は写真からの目測、骨粉は約5%）",
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "雑木のひと鉢。2025年11月に迎え、379日が経つ。ふるさとは地中海沿岸。これまでに22件の世話と観察を記録した。",
+  "trivia": [
+   "学名ナルキッソスは、水面に映る自分に恋をしたギリシャ神話の美少年の名である。",
+   "山野草は、野山に咲く姿をそのまま小さな鉢に写して楽しむ園芸である。"
+  ]
+ },
+ "current_status": {
+  "origin": "observed",
+  "date": "2026-11-07",
+  "text": "昨シーズン（2025〜2026年）は開花しなかった　3/21に状態不良・根腐れの疑い"
+ },
+ "flowering": {
+  "origin": "observed",
+  "events": []
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "events": [
+   {
+    "date": "2025-11-24",
+    "type": "迎え入れ",
+    "note": ""
+   },
+   {
+    "date": "2025-11-30",
+    "type": "植替え",
+    "note": "雑木用土　鉢底は鉢底用土　駄温鉢深3.5号　根剪定あり（弱）　根洗あり"
+   },
+   {
+    "date": "2026-03-21",
+    "type": "観察",
+    "note": "状態がよくない　根腐れか？"
+   },
+   {
+    "date": "2026-07-11",
+    "type": "鉢上げ",
+    "note": "8球"
+   },
+   {
+    "date": "2026-11-07",
+    "type": "観察",
+    "note": "乾燥保管中の球根　子球を含め大小約10球　数球の基部から白い根と緑の芽先が出始めている　腐れは見えない"
+   },
+   {
+    "date": "2026-11-07",
+    "type": "観察",
+    "note": "昨シーズン（2025〜2026年）は開花しなかった　3/21に状態不良・根腐れの疑い"
+   },
+   {
+    "date": "2026-11-21",
+    "type": "植替え",
+    "note": "駄温鉢7号に207　日本水仙（約8球）・221　スズラン水仙（1球）・227　ラッパ水仙（4球、子球付き）を寄せ植え　鉢底ネットと鉢底炭　鉢底は焼軽石中粒1＋ひゅうが土中粒2（ふるって微粉を除く）　用土は花と野菜の培養土5＋焼赤玉ベスト蘭極小粒3（クレイベスト焼成赤玉土をふるって極小粒にしたもの）＋桐生砂極小粒1＋骨粉…"
+   }
+  ]
+ },
+ "watering": {
+  "origin": "observed",
+  "window_days": 56,
+  "events": [
+   {
+    "date": "2026-11-21",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-22",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-23",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-24",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-25",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-26",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-27",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-30",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-01",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-02",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-05",
+    "action": "watered_with_fertilizer"
+   }
+  ],
+  "count_30d": 11,
+  "mean_interval_days_30d": 1.4,
+  "last": "2026-12-05"
+ },
+ "fertilizer": {
+  "origin": "observed",
+  "records": {
+   "liq": [
+    {
+     "a": "2026-12-05",
+     "b": "2026-12-05",
+     "n": 1,
+     "r": 1,
+     "t": "OATハウスA処方 0.4倍濃度",
+     "ec": [
+      1184,
+      1184
+     ],
+     "un": 1
+    }
+   ],
+   "ev": [
+    [
+     "2026-04-13",
+     "施肥",
+     "東商　超発酵油かす　おまかせ　小粒1個"
+    ]
+   ]
+  }
+ },
+ "light": {
+  "origin": "derived",
+  "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "unit": "mol/m2/day",
+  "daily": [
+   {
+    "date": "2026-11-22",
+    "dli": 10.3,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-23",
+    "dli": 10.8,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-24",
+    "dli": 3.41,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-25",
+    "dli": 10.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-26",
+    "dli": 9.84,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-27",
+    "dli": 11.2,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-28",
+    "dli": 3.77,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-29",
+    "dli": 8.19,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-30",
+    "dli": 10.1,
+    "rank": "C"
+   },
+   {
+    "date": "2026-12-01",
+    "dli": 9.98,
+    "rank": "C"
+   }
+  ],
+  "total": 88.2,
+  "mean": 8.82
+ },
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "author": "寧樹庵 (Yasukian)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0"
+ }
+}

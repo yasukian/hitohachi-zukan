@@ -1,0 +1,405 @@
+{
+ "id": 487,
+ "name": "Phalaenopsis pulcherrima (alba)",
+ "scientific_name": "Phalaenopsis pulcherrima f. alba",
+ "category": "洋ラン",
+ "kind": "胡蝶蘭",
+ "family": "ラン科",
+ "genus": "Phalaenopsis 属（旧 Doritis 属）",
+ "origin_region": "インドシナ半島からマレー半島、スマトラ、ボルネオ",
+ "acquired": "2026-09-21",
+ "location": "室内のラン棚（LEDの光）",
+ "pot": "ポリポット 2.5号",
+ "substrate": "バーク",
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "まっすぐ立ち上がる長い花茎の先に、小さな白い花を次々に咲かせる原種。ふつうの胡蝶蘭が木の上で暮らすのに対し、この種は砂地や岩の上に根を下ろす。本来は桃紫色の花で、この株は色素の抜けた白花の系統にあたる。11月17日には9輪のうち7輪が開いていた。",
+  "trivia": [
+   "種小名プルケリマは、ラテン語で「もっとも美しい」という意味。",
+   "長くドリティス属という別の属に分類されていた。胡蝶蘭との交配種が「ドリテノプシス」と呼ばれたのはその名残である。",
+   "花は下から順に咲き進み、花茎は咲きながら伸びつづける。1本の花茎を数か月楽しめる。"
+  ]
+ },
+ "current_status": {
+  "origin": "observed",
+  "date": "2026-12-06",
+  "text": "写真の所見　鉢の表面にカタバミのような雑草が生えている（未除去なら次回除く）。葉は明るい緑で張りがあり、細かい褐色の点が散る（この種の色素の点とみられる）。花茎の先で白花が1輪咲いている"
+ },
+ "flowering": {
+  "origin": "observed",
+  "events": [
+   {
+    "date": "2026-09-26",
+    "note": "開花中"
+   },
+   {
+    "date": "2026-11-04",
+    "note": "4輪開花中　花茎の先端に緑色のつぼみ1つ　花は白地で、唇弁と花の中心が淡い紫　花茎は支柱に固定　葉は緑色"
+   },
+   {
+    "date": "2026-11-11",
+    "note": "7輪中5輪開花中（11/4の4輪から増加）　花は白地で唇弁が淡い紫　つぼみ2つ（1つは唇弁の紫が見え開花間近、1つは緑色）　花茎は支柱に固定　花序にクモの糸のような細い糸が付着"
+   },
+   {
+    "date": "2026-11-17",
+    "note": "9輪中7輪開花中"
+   },
+   {
+    "date": "2026-12-06",
+    "note": "3輪中2輪開花中"
+   },
+   {
+    "date": "2026-12-06",
+    "note": "写真の所見　鉢の表面にカタバミのような雑草が生えている（未除去なら次回除く）。葉は明るい緑で張りがあり、細かい褐色の点が散る（この種の色素の点とみられる）。花茎の先で白花が1輪咲いている"
+   }
+  ]
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "events": [
+   {
+    "date": "2026-09-21",
+    "type": "迎え入れ",
+    "note": ""
+   },
+   {
+    "date": "2026-09-26",
+    "type": "観察",
+    "note": "開花中"
+   },
+   {
+    "date": "2026-11-04",
+    "type": "観察",
+    "note": "4輪開花中　花茎の先端に緑色のつぼみ1つ　花は白地で、唇弁と花の中心が淡い紫　花茎は支柱に固定　葉は緑色"
+   },
+   {
+    "date": "2026-11-11",
+    "type": "観察",
+    "note": "7輪中5輪開花中（11/4の4輪から増加）　花は白地で唇弁が淡い紫　つぼみ2つ（1つは唇弁の紫が見え開花間近、1つは緑色）　花茎は支柱に固定　花序にクモの糸のような細い糸が付着"
+   },
+   {
+    "date": "2026-11-17",
+    "type": "観察",
+    "note": "9輪中7輪開花中"
+   },
+   {
+    "date": "2026-12-06",
+    "type": "観察",
+    "note": "3輪中2輪開花中"
+   },
+   {
+    "date": "2026-12-06",
+    "type": "観察",
+    "note": "写真の所見　鉢の表面にカタバミのような雑草が生えている（未除去なら次回除く）。葉は明るい緑で張りがあり、細かい褐色の点が散る（この種の色素の点とみられる）。花茎の先で白花が1輪咲いている"
+   }
+  ]
+ },
+ "watering": {
+  "origin": "observed",
+  "window_days": 56,
+  "events": [
+   {
+    "date": "2026-10-16",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-19",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-20",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-21",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-22",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-24",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-27",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-31",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-02",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-03",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-04",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-05",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-06",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-07",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-08",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-09",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-10",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-11",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-12",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-14",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-16",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-19",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-21",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-25",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-27",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-29",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-02",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-04",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-12-06",
+    "action": "watered"
+   }
+  ],
+  "count_30d": 14,
+  "mean_interval_days_30d": 2.2,
+  "last": "2026-12-06"
+ },
+ "fertilizer": {
+  "origin": "observed",
+  "records": {
+   "liq": [
+    {
+     "a": "2026-09-26",
+     "b": "2026-10-05",
+     "n": 9,
+     "r": 9,
+     "t": "ガビオタ 4000倍＋HB-101 10000倍"
+    },
+    {
+     "a": "2026-10-07",
+     "b": "2026-10-16",
+     "n": 5,
+     "r": 5,
+     "t": "ガビオタ 5000倍＋HB-101 10000倍"
+    },
+    {
+     "a": "2026-10-19",
+     "b": "2026-11-27",
+     "n": 14,
+     "r": 14,
+     "t": "ガビオタ 5000倍＋硫酸マグネシウム 16666倍＋HB-101 10000倍"
+    },
+    {
+     "a": "2026-12-04",
+     "b": "2026-12-04",
+     "n": 1,
+     "r": 1,
+     "t": "OATハウスA処方 0.4倍濃度",
+     "ec": [
+      1392,
+      1392
+     ],
+     "un": 1
+    }
+   ],
+   "rule": "3回に1回"
+  }
+ },
+ "ppfd": {
+  "origin": "measured",
+  "date": "2026-12-07",
+  "umol_m2_s": 157.0
+ },
+ "light": {
+  "origin": "derived",
+  "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "unit": "mol/m2/day",
+  "daily": [
+   {
+    "date": "2026-11-08",
+    "dli": 9.6,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-09",
+    "dli": 9.6,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-10",
+    "dli": 9.6,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-11",
+    "dli": 9.6,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-12",
+    "dli": 9.6,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-13",
+    "dli": 9.6,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-14",
+    "dli": 9.6,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-15",
+    "dli": 9.6,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-16",
+    "dli": 9.6,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-17",
+    "dli": 9.6,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-18",
+    "dli": 9.6,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-19",
+    "dli": 9.6,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-20",
+    "dli": 9.64,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-21",
+    "dli": 9.86,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-22",
+    "dli": 9.86,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-23",
+    "dli": 9.86,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-24",
+    "dli": 9.32,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-25",
+    "dli": 7.09,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-26",
+    "dli": 7.09,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-27",
+    "dli": 7.09,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-28",
+    "dli": 7.09,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-29",
+    "dli": 7.09,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-30",
+    "dli": 7.09,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-01",
+    "dli": 7.09,
+    "rank": "B"
+   }
+  ],
+  "total": 213.4,
+  "mean": 8.89
+ },
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "author": "寧樹庵 (Yasukian)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0"
+ }
+}

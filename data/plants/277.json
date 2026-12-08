@@ -1,0 +1,535 @@
+{
+ "id": 277,
+ "name": "Cattleya walkeriana coerulea 'Stone Field' x tipo 'Cinquentenario' (coerulea x coerulea) ST-184",
+ "scientific_name": "Cattleya walkeriana f. coerulea",
+ "category": "洋ラン",
+ "kind": "カトレア",
+ "family": "ラン科",
+ "genus": "Cattleya 属",
+ "origin_region": "ブラジル中部の高原",
+ "acquired": "2026-01-12",
+ "location": "室内のラン棚（LEDの光）",
+ "pot": "素焼鉢 3号",
+ "substrate": "水苔",
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "ブラジルの高原に自生する小型のカトレア。丸くふくらんだバルブに厚い葉を1枚ずつ載せ、株の大きさのわりに大きく、香りの強い花を咲かせる。セルレアは青みを帯びた色変わりの系統を指す。この株は2026年1月に迎えてから一度も咲いていなかったが、11月21日に初めて8cmの花芽を確認した。鉢の重さを量って水やりの時期を決める「代表鉢」のひとつでもある。",
+  "trivia": [
+   "ワルケリアナの花茎は、葉のない専用の短い茎から伸びることが多い。カトレアのなかでも珍しい咲き方である。",
+   "名前は、19世紀にブラジルで植物採集を手伝ったエドワード・ウォーカーにちなむ。",
+   "愛好家が多く、日本でも専門の品評会が開かれる。咲かせるのが難しいとされ、初めての開花は格別とされる。"
+  ]
+ },
+ "current_status": {
+  "origin": "observed",
+  "date": "2026-12-04",
+  "text": "花房確認　花芽確定　　10cm"
+ },
+ "flowering": {
+  "origin": "observed",
+  "events": [
+   {
+    "date": "2026-11-21",
+    "note": "花芽確認　8cm"
+   },
+   {
+    "date": "2026-12-04",
+    "note": "花房確認　花芽確定　　10cm"
+   }
+  ]
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "events": [
+   {
+    "date": "2026-01-12",
+    "type": "迎え入れ",
+    "note": ""
+   },
+   {
+    "date": "2026-01-12",
+    "type": "植替え",
+    "note": "鉢底は発泡スチロール　用土は水苔　素焼鉢3号"
+   },
+   {
+    "date": "2026-03-21",
+    "type": "観察",
+    "note": "新芽が出る"
+   },
+   {
+    "date": "2026-04-15",
+    "type": "観察",
+    "note": "新芽2cm"
+   },
+   {
+    "date": "2026-05-27",
+    "type": "観察",
+    "note": "生長点のある長い根を6本確認"
+   },
+   {
+    "date": "2026-08-11",
+    "type": "剪定",
+    "note": "雑草の除去"
+   },
+   {
+    "date": "2026-10-27",
+    "type": "観察",
+    "note": "新芽確認　1cm"
+   },
+   {
+    "date": "2026-10-28",
+    "type": "観察",
+    "note": "丸いバルブは灰緑色で、表面に細かい縦筋とこげ茶のしみがある　大きい葉は緑色で黒い小点が散在　上部の葉の先端が褐色に傷んで欠けている　白い気根が鉢の外へ長く垂れている　水苔の表面にカタバミが生えている"
+   },
+   {
+    "date": "2026-11-06",
+    "type": "観察",
+    "note": "白い気根が鉢の外へ長く伸び、枝分かれしている　葉は緑色、2枚の葉先が傷んで欠けている　丸いバルブに縦じわあり　10/27に確認した新芽が伸びて葉が開いている"
+   },
+   {
+    "date": "2026-11-21",
+    "type": "観察",
+    "note": "花芽確認　8cm"
+   },
+   {
+    "date": "2026-11-27",
+    "type": "観察",
+    "note": "新芽が伸張中　8cm"
+   },
+   {
+    "date": "2026-12-04",
+    "type": "観察",
+    "note": "花房確認　花芽確定　　10cm"
+   }
+  ]
+ },
+ "watering": {
+  "origin": "observed",
+  "window_days": 56,
+  "events": [
+   {
+    "date": "2026-10-14",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-15",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-16",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-17",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-19",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-20",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-21",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-22",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-24",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-25",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-26",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-27",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-03",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-04",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-06",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-07",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-08",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-11",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-12",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-15",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-21",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-25",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-27",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-12-02",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-06",
+    "action": "watered"
+   }
+  ],
+  "count_30d": 8,
+  "mean_interval_days_30d": 4.0,
+  "last": "2026-12-06"
+ },
+ "fertilizer": {
+  "origin": "observed",
+  "records": {
+   "liq": [
+    {
+     "a": "2026-02-17",
+     "b": "2026-02-17",
+     "n": 1,
+     "r": 1,
+     "t": "ハイポネックス 10000倍",
+     "h": [
+      "どぼづけ"
+     ]
+    },
+    {
+     "a": "2026-04-23",
+     "b": "2026-06-05",
+     "n": 19,
+     "r": 19,
+     "t": "ハイポネックス 3000倍"
+    },
+    {
+     "a": "2026-06-10",
+     "b": "2026-06-21",
+     "n": 3,
+     "r": 3,
+     "t": "ガビオタ 2000倍＋HB-101 5000倍"
+    },
+    {
+     "a": "2026-06-17",
+     "b": "2026-08-03",
+     "n": 19,
+     "r": 19,
+     "t": "ガビオタ 4000倍＋HB-101 10000倍"
+    },
+    {
+     "a": "2026-06-28",
+     "b": "2026-07-08",
+     "n": 2,
+     "r": 2,
+     "t": "ガビオタ 2000倍＋HB-101 10000倍"
+    },
+    {
+     "a": "2026-07-03",
+     "b": "2026-07-03",
+     "n": 1,
+     "r": 1,
+     "t": "ガビオタ 4000倍＋HB-101 10000倍＋リキダス 1000倍"
+    },
+    {
+     "a": "2026-07-23",
+     "b": "2026-08-09",
+     "n": 4,
+     "r": 4,
+     "t": "ガビオタ 2000倍＋HB-101 5000倍"
+    },
+    {
+     "a": "2026-09-12",
+     "b": "2026-10-05",
+     "n": 10,
+     "r": 10,
+     "t": "ガビオタ 4000倍＋HB-101 10000倍"
+    },
+    {
+     "a": "2026-10-07",
+     "b": "2026-10-16",
+     "n": 7,
+     "r": 7,
+     "t": "ガビオタ 5000倍＋HB-101 10000倍"
+    },
+    {
+     "a": "2026-10-17",
+     "b": "2026-11-27",
+     "n": 16,
+     "r": 16,
+     "t": "ガビオタ 5000倍＋硫酸マグネシウム 16666倍＋HB-101 10000倍"
+    }
+   ],
+   "ev": [
+    [
+     "2026-04-15",
+     "施肥",
+     "モルコート　1g"
+    ]
+   ],
+   "rule": "3回に1回"
+  }
+ },
+ "pot_weight": {
+  "origin": "measured",
+  "unit": "g",
+  "records": [
+   {
+    "date": "2026-11-12",
+    "time": "12:06",
+    "grams": 362,
+    "note": "灌水後"
+   },
+   {
+    "date": "2026-11-13",
+    "time": "16:44",
+    "grams": 314,
+    "note": "測定"
+   },
+   {
+    "date": "2026-11-14",
+    "time": "21:30",
+    "grams": 281,
+    "note": "測定"
+   },
+   {
+    "date": "2026-11-15",
+    "time": "20:53",
+    "grams": 275,
+    "note": "測定"
+   },
+   {
+    "date": "2026-11-17",
+    "time": "11:07",
+    "grams": 287,
+    "note": "灌水前"
+   },
+   {
+    "date": "2026-11-17",
+    "time": "11:10",
+    "grams": 410,
+    "note": "灌水後"
+   },
+   {
+    "date": "2026-11-18",
+    "time": "00:59",
+    "grams": 375,
+    "note": "測定"
+   },
+   {
+    "date": "2026-11-19",
+    "time": "01:18",
+    "grams": 332,
+    "note": "測定"
+   },
+   {
+    "date": "2026-11-20",
+    "time": "01:25",
+    "grams": 298,
+    "note": "測定"
+   },
+   {
+    "date": "2026-11-21",
+    "time": "02:27",
+    "grams": 280,
+    "note": "灌水前"
+   },
+   {
+    "date": "2026-11-21",
+    "time": "02:35",
+    "grams": 391,
+    "note": "灌水後"
+   },
+   {
+    "date": "2026-11-22",
+    "time": "02:57",
+    "grams": 368,
+    "note": "測定"
+   },
+   {
+    "date": "2026-11-27",
+    "time": "00:24",
+    "grams": 281,
+    "note": "灌水前"
+   },
+   {
+    "date": "2026-12-06",
+    "time": "01:43",
+    "grams": 274,
+    "note": "灌水前"
+   }
+  ]
+ },
+ "ppfd": {
+  "origin": "measured",
+  "date": "2026-11-24",
+  "umol_m2_s": 608.0
+ },
+ "light": {
+  "origin": "derived",
+  "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "unit": "mol/m2/day",
+  "daily": [
+   {
+    "date": "2026-11-08",
+    "dli": 18.8,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-09",
+    "dli": 18.8,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-10",
+    "dli": 18.8,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-11",
+    "dli": 18.8,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-12",
+    "dli": 18.8,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-13",
+    "dli": 18.8,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-14",
+    "dli": 18.8,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-15",
+    "dli": 18.8,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-16",
+    "dli": 18.8,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-17",
+    "dli": 18.8,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-18",
+    "dli": 18.8,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-19",
+    "dli": 18.8,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-20",
+    "dli": 18.8,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-21",
+    "dli": 18.8,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-22",
+    "dli": 18.8,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-23",
+    "dli": 18.8,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-24",
+    "dli": 19.2,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-25",
+    "dli": 26.3,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-26",
+    "dli": 26.3,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-27",
+    "dli": 26.3,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-28",
+    "dli": 26.3,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-29",
+    "dli": 26.3,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-30",
+    "dli": 26.3,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-01",
+    "dli": 26.3,
+    "rank": "B"
+   }
+  ],
+  "total": 503.0,
+  "mean": 20.96
+ },
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "author": "寧樹庵 (Yasukian)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0"
+ }
+}

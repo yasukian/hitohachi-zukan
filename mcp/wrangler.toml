@@ -1,0 +1,6 @@
+name = "hitohachi-zukan-mcp"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+DATA_BASE_URL = "https://yasukian.github.io/hitohachi-zukan/"

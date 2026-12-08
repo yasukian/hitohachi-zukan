@@ -1,0 +1,183 @@
+{
+ "id": 535,
+ "name": "Phalaenopsis Fortune Saltzman",
+ "scientific_name": "Phalaenopsis Fortune Saltzman",
+ "category": "洋ラン",
+ "kind": "胡蝶蘭",
+ "family": "ラン科",
+ "genus": "Phalaenopsis 属",
+ "origin_region": "東南アジアの熱帯（原種の自生地）",
+ "acquired": "2026-11-20",
+ "location": "室内のラン棚（LEDの光）",
+ "pot": "ポリポット 2.5号（長鉢）",
+ "substrate": "水苔",
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "胡蝶蘭の交配種のひと鉢。2026年11月に迎え、18日が経つ。ふるさとは東南アジアの熱帯（原種の自生地）。花芽やつぼみがあり、開花を待っている。これまでに15件の世話と観察を記録した。",
+  "trivia": [
+   "学名ファレノプシスは、ギリシャ語で「蛾に似たもの」の意味。和名は蝶に、学名は蛾に見立てている。",
+   "胡蝶蘭は夜に気孔を開いて二酸化炭素を取り込み、昼は閉じて水分を守る。乾いた樹上で暮らすための工夫である。",
+   "ランの種はほこりのように小さく、養分をほとんど持たない。自然界では、菌から栄養をもらって初めて芽を出す。"
+  ]
+ },
+ "current_status": {
+  "origin": "observed",
+  "date": "2026-11-20",
+  "text": "花芽確認　15cm"
+ },
+ "flowering": {
+  "origin": "observed",
+  "events": [
+   {
+    "date": "2026-11-20",
+    "note": "透明ポリポット・水苔　葉6枚ほどは濃緑で張りあり　花茎1本（先端は芽の状態）　気根が数本鉢上に出ている"
+   },
+   {
+    "date": "2026-11-20",
+    "note": "花芽確認　15cm"
+   }
+  ]
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "events": [
+   {
+    "date": "2026-11-20",
+    "type": "迎え入れ",
+    "note": ""
+   },
+   {
+    "date": "2026-11-20",
+    "type": "観察",
+    "note": "透明ポリポット・水苔　葉6枚ほどは濃緑で張りあり　花茎1本（先端は芽の状態）　気根が数本鉢上に出ている"
+   },
+   {
+    "date": "2026-11-20",
+    "type": "観察",
+    "note": "花芽確認　15cm"
+   }
+  ]
+ },
+ "watering": {
+  "origin": "observed",
+  "window_days": 56,
+  "events": [
+   {
+    "date": "2026-11-21",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-25",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-27",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-12-02",
+    "action": "watered"
+   }
+  ],
+  "count_30d": 3,
+  "mean_interval_days_30d": 5.5,
+  "last": "2026-12-02"
+ },
+ "fertilizer": {
+  "origin": "observed",
+  "records": {
+   "liq": [
+    {
+     "a": "2026-11-21",
+     "b": "2026-11-27",
+     "n": 2,
+     "r": 2,
+     "t": "ガビオタ 5000倍＋硫酸マグネシウム 16666倍＋HB-101 10000倍"
+    }
+   ],
+   "rule": "3回に1回"
+  }
+ },
+ "ppfd": {
+  "origin": "measured",
+  "date": "2026-12-07",
+  "umol_m2_s": 146.0
+ },
+ "light": {
+  "origin": "derived",
+  "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "unit": "mol/m2/day",
+  "daily": [
+   {
+    "date": "2026-11-20",
+    "dli": 2.12,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-21",
+    "dli": 13.1,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-22",
+    "dli": 13.1,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-23",
+    "dli": 13.1,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-24",
+    "dli": 11.8,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-25",
+    "dli": 6.22,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-26",
+    "dli": 6.22,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-27",
+    "dli": 6.22,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-28",
+    "dli": 6.22,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-29",
+    "dli": 6.22,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-30",
+    "dli": 6.22,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-01",
+    "dli": 6.22,
+    "rank": "B"
+   }
+  ],
+  "total": 96.7,
+  "mean": 8.06
+ },
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "author": "寧樹庵 (Yasukian)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0"
+ }
+}

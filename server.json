@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.yasukian/hitohachi-zukan",
+  "title": "Hitohachi Zukan (ひと鉢図鑑)",
+  "description": "Real-world (not AI-generated) care records, temperature/humidity and DLI of ~500 orchids and bonsai in Tokyo.",
+  "version": "0.1.0",
+  "repository": { "url": "https://github.com/yasukian/hitohachi-zukan", "source": "github" },
+  "remotes": [
+    { "type": "streamable-http", "url": "https://hitohachi-zukan-mcp.<cloudflare-subdomain>.workers.dev/mcp" }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+ "id": 536,
+ "name": "Cadetia funiformis",
+ "scientific_name": "Cadetia funiformis",
+ "category": "洋ラン",
+ "kind": "洋ラン",
+ "family": "ラン科",
+ "genus": "Cadetia 属",
+ "acquired": "2026-11-23",
+ "location": "室内のラン棚（LEDの光）",
+ "pot": "プラ鉢 2号",
+ "substrate": "水苔",
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "洋ランの原種のひと鉢。2026年11月に迎え、15日が経つ。いま花を咲かせている。これまでに21件の世話と観察を記録した。",
+  "trivia": [
+   "ランの種はほこりのように小さく、養分をほとんど持たない。自然界では、菌から栄養をもらって初めて芽を出す。"
+  ]
+ },
+ "current_status": {
+  "origin": "observed",
+  "date": "2026-11-24",
+  "text": "3輪中2輪開花中"
+ },
+ "flowering": {
+  "origin": "observed",
+  "events": [
+   {
+    "date": "2026-11-23",
+    "note": "ごく小さな株（葉は十数枚、緑色で張りあり）　白い小花2輪開花中　葉の落ちた茎が数本　基部に褐色の枯れ鞘　水苔の表面に緑のコケ　プラ鉢を素焼鉢に入れた二重鉢"
+   },
+   {
+    "date": "2026-11-24",
+    "note": "3輪中2輪開花中"
+   }
+  ]
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "events": [
+   {
+    "date": "2026-11-23",
+    "type": "迎え入れ",
+    "note": ""
+   },
+   {
+    "date": "2026-11-23",
+    "type": "観察",
+    "note": "ごく小さな株（葉は十数枚、緑色で張りあり）　白い小花2輪開花中　葉の落ちた茎が数本　基部に褐色の枯れ鞘　水苔の表面に緑のコケ　プラ鉢を素焼鉢に入れた二重鉢"
+   },
+   {
+    "date": "2026-11-24",
+    "type": "観察",
+    "note": "3輪中2輪開花中"
+   }
+  ]
+ },
+ "watering": {
+  "origin": "observed",
+  "window_days": 56,
+  "events": [
+   {
+    "date": "2026-11-23",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-25",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-26",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-27",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-29",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-02",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-04",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-12-05",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-06",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-07",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-12-08",
+    "action": "watered"
+   }
+  ],
+  "count_30d": 10,
+  "mean_interval_days_30d": 1.7,
+  "last": "2026-12-08"
+ },
+ "fertilizer": {
+  "origin": "observed",
+  "records": {
+   "liq": [
+    {
+     "a": "2026-11-26",
+     "b": "2026-11-27",
+     "n": 2,
+     "r": 2,
+     "t": "ガビオタ 5000倍＋硫酸マグネシウム 16666倍＋HB-101 10000倍"
+    },
+    {
+     "a": "2026-12-04",
+     "b": "2026-12-07",
+     "n": 2,
+     "r": 2,
+     "t": "OATハウスA処方 0.4倍濃度",
+     "ec": [
+      1062,
+      1392
+     ],
+     "un": 1
+    }
+   ],
+   "rule": "3回に1回"
+  }
+ },
+ "ppfd": {
+  "origin": "measured",
+  "date": "2026-11-24",
+  "umol_m2_s": 84.6
+ },
+ "light": {
+  "origin": "derived",
+  "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "unit": "mol/m2/day",
+  "daily": [
+   {
+    "date": "2026-11-24",
+    "dli": 0.53,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-25",
+    "dli": 4.61,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-26",
+    "dli": 4.61,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-27",
+    "dli": 4.61,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-28",
+    "dli": 4.61,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-29",
+    "dli": 4.61,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-30",
+    "dli": 4.61,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-01",
+    "dli": 4.61,
+    "rank": "B"
+   }
+  ],
+  "total": 32.8,
+  "mean": 4.1
+ },
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "author": "寧樹庵 (Yasukian)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0"
+ }
+}

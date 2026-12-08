@@ -1,0 +1,474 @@
+{
+ "id": 360,
+ "name": "Sophrocattleya Fairyland 'Kurara'",
+ "scientific_name": "Sophrocattleya Fairyland 'Kurara'",
+ "category": "洋ラン",
+ "kind": "カトレアの仲間",
+ "family": "ラン科",
+ "genus": "Sophrocattleya 属（人工属）",
+ "origin_region": "園芸交配種（親の属は中南米原産）",
+ "acquired": "2026-04-18",
+ "location": "室内のラン棚（LEDの光）",
+ "pot": "素焼鉢 2.5号",
+ "substrate": "水苔",
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "カトレアの仲間の交配種のひと鉢。2026年4月に迎え、234日が経つ。いま花を咲かせている。これまでに120件の世話と観察を記録した。",
+  "trivia": [
+   "カトレアの仲間は属どうしの交配ができる。長い属名は、親になった属の名前をつなげたものである。",
+   "カトレアの名は、19世紀の英国の園芸家ウィリアム・カトレイにちなむ。",
+   "ランの種はほこりのように小さく、養分をほとんど持たない。自然界では、菌から栄養をもらって初めて芽を出す。"
+  ]
+ },
+ "current_status": {
+  "origin": "observed",
+  "date": "2026-12-02",
+  "text": "黄色の花が3輪開花　葉はやや細く、一部に赤紫の色づき"
+ },
+ "flowering": {
+  "origin": "observed",
+  "events": [
+   {
+    "date": "2026-09-26",
+    "note": "シースの中の花芽を確認"
+   },
+   {
+    "date": "2026-10-09",
+    "note": "シースの中の花芽確認"
+   },
+   {
+    "date": "2026-10-27",
+    "note": "シースのカバーは枯れている　作落ちの可能性あり"
+   },
+   {
+    "date": "2026-11-02",
+    "note": "バルブ頂部のシースが白っぽく乾いて裂けている（作落ちの可能性が高い）　別の芽の葉の間に先端が褐色の小さなシース1つ　ほぼ全葉が赤紫色を帯び、葉先の黄変・枯れ込みが複数　古いバルブの葉1枚が黄変し中央に黒褐色の斑　右側に緑色の新芽1つ"
+   },
+   {
+    "date": "2026-12-02",
+    "note": "2輪中2輪開花"
+   },
+   {
+    "date": "2026-12-02",
+    "note": "3輪中1輪開花"
+   },
+   {
+    "date": "2026-12-02",
+    "note": "黄色の花が3輪開花　葉はやや細く、一部に赤紫の色づき"
+   }
+  ]
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "events": [
+   {
+    "date": "2026-04-18",
+    "type": "迎え入れ",
+    "note": ""
+   },
+   {
+    "date": "2026-04-19",
+    "type": "植替え",
+    "note": "鉢から出して元の用土を完全に除去して干す"
+   },
+   {
+    "date": "2026-04-23",
+    "type": "植替え",
+    "note": "素焼鉢2.5号（底穴大）　ガーデンタワーS　水苔　堅植え"
+   },
+   {
+    "date": "2026-09-26",
+    "type": "観察",
+    "note": "シースの中の花芽を確認"
+   },
+   {
+    "date": "2026-10-09",
+    "type": "観察",
+    "note": "シースの中の花芽確認"
+   },
+   {
+    "date": "2026-10-27",
+    "type": "観察",
+    "note": "シースのカバーは枯れている　作落ちの可能性あり"
+   },
+   {
+    "date": "2026-11-02",
+    "type": "観察",
+    "note": "バルブ頂部のシースが白っぽく乾いて裂けている（作落ちの可能性が高い）　別の芽の葉の間に先端が褐色の小さなシース1つ　ほぼ全葉が赤紫色を帯び、葉先の黄変・枯れ込みが複数　古いバルブの葉1枚が黄変し中央に黒褐色の斑　右側に緑色の新芽1つ"
+   },
+   {
+    "date": "2026-12-02",
+    "type": "観察",
+    "note": "2輪中2輪開花"
+   },
+   {
+    "date": "2026-12-02",
+    "type": "観察",
+    "note": "3輪中1輪開花"
+   },
+   {
+    "date": "2026-12-02",
+    "type": "観察",
+    "note": "黄色の花が3輪開花　葉はやや細く、一部に赤紫の色づき"
+   }
+  ]
+ },
+ "watering": {
+  "origin": "observed",
+  "window_days": 56,
+  "events": [
+   {
+    "date": "2026-10-14",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-15",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-16",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-17",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-19",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-20",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-21",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-22",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-24",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-25",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-26",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-01",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-02",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-03",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-04",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-06",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-07",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-08",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-11",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-15",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-19",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-21",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-25",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-27",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-12-02",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-03",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-05",
+    "action": "watered_with_fertilizer"
+   }
+  ],
+  "count_30d": 10,
+  "mean_interval_days_30d": 3.0,
+  "last": "2026-12-05"
+ },
+ "fertilizer": {
+  "origin": "observed",
+  "records": {
+   "liq": [
+    {
+     "a": "2026-05-05",
+     "b": "2026-06-05",
+     "n": 12,
+     "r": 13,
+     "t": "ハイポネックス 3000倍"
+    },
+    {
+     "a": "2026-05-16",
+     "b": "2026-05-16",
+     "n": 1,
+     "r": 1,
+     "t": "ハイポネックス 2000倍"
+    },
+    {
+     "a": "2026-06-10",
+     "b": "2026-06-21",
+     "n": 3,
+     "r": 3,
+     "t": "ガビオタ 2000倍＋HB-101 5000倍"
+    },
+    {
+     "a": "2026-06-16",
+     "b": "2026-08-03",
+     "n": 15,
+     "r": 15,
+     "t": "ガビオタ 4000倍＋HB-101 10000倍"
+    },
+    {
+     "a": "2026-06-28",
+     "b": "2026-07-08",
+     "n": 2,
+     "r": 2,
+     "t": "ガビオタ 2000倍＋HB-101 10000倍"
+    },
+    {
+     "a": "2026-07-03",
+     "b": "2026-07-03",
+     "n": 1,
+     "r": 1,
+     "t": "ガビオタ 4000倍＋HB-101 10000倍＋リキダス 1000倍"
+    },
+    {
+     "a": "2026-07-23",
+     "b": "2026-08-09",
+     "n": 4,
+     "r": 4,
+     "t": "ガビオタ 2000倍＋HB-101 5000倍"
+    },
+    {
+     "a": "2026-09-12",
+     "b": "2026-10-05",
+     "n": 10,
+     "r": 10,
+     "t": "ガビオタ 4000倍＋HB-101 10000倍"
+    },
+    {
+     "a": "2026-10-07",
+     "b": "2026-10-16",
+     "n": 7,
+     "r": 7,
+     "t": "ガビオタ 5000倍＋HB-101 10000倍"
+    },
+    {
+     "a": "2026-10-17",
+     "b": "2026-11-27",
+     "n": 19,
+     "r": 19,
+     "t": "ガビオタ 5000倍＋硫酸マグネシウム 16666倍＋HB-101 10000倍",
+     "h": [
+      "霧吹き",
+      ""
+     ]
+    },
+    {
+     "a": "2026-12-05",
+     "b": "2026-12-05",
+     "n": 1,
+     "r": 1,
+     "t": "OATハウスA処方 0.4倍濃度",
+     "ec": [
+      1184,
+      1184
+     ],
+     "un": 1
+    }
+   ],
+   "nn": [
+    "2026-05-19",
+    "2026-06-24",
+    2
+   ],
+   "rule": "毎回"
+  }
+ },
+ "ppfd": {
+  "origin": "measured",
+  "date": "2026-11-24",
+  "umol_m2_s": 500.0
+ },
+ "light": {
+  "origin": "derived",
+  "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "unit": "mol/m2/day",
+  "daily": [
+   {
+    "date": "2026-11-08",
+    "dli": 21.6,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-09",
+    "dli": 21.6,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-10",
+    "dli": 21.6,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-11",
+    "dli": 21.6,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-12",
+    "dli": 21.6,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-13",
+    "dli": 21.6,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-14",
+    "dli": 21.6,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-15",
+    "dli": 21.6,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-16",
+    "dli": 21.6,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-17",
+    "dli": 21.6,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-18",
+    "dli": 21.6,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-19",
+    "dli": 21.6,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-20",
+    "dli": 21.6,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-21",
+    "dli": 21.6,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-22",
+    "dli": 21.6,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-23",
+    "dli": 21.6,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-24",
+    "dli": 21.6,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-25",
+    "dli": 21.6,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-26",
+    "dli": 21.6,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-27",
+    "dli": 21.6,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-28",
+    "dli": 21.6,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-29",
+    "dli": 21.6,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-30",
+    "dli": 21.6,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-01",
+    "dli": 21.6,
+    "rank": "B"
+   }
+  ],
+  "total": 518.4,
+  "mean": 21.6
+ },
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "author": "寧樹庵 (Yasukian)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0"
+ }
+}

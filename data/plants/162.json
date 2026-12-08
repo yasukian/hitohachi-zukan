@@ -1,0 +1,284 @@
+{
+ "id": 162,
+ "name": "五葉松 瑞祥 接ぎ木",
+ "category": "松柏",
+ "kind": "松柏",
+ "family": "マツ科",
+ "genus": "マツ属",
+ "origin_region": "日本の山地",
+ "acquired": "2025-10-18",
+ "location": "2階ベランダの棚",
+ "pot": "4号の鉢",
+ "substrate": "松柏用土",
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "松柏のひと鉢。2025年10月に迎え、416日が経つ。ふるさとは日本の山地。これまでに30件の世話と観察を記録した。",
+  "trivia": [
+   "針のような葉が5本ずつ束になる。黒松や赤松は2本ずつなので、葉を数えれば見分けられる。",
+   "松柏は一年じゅう緑を保つことから、長寿と不変の象徴とされてきた。"
+  ]
+ },
+ "current_status": {
+  "origin": "observed",
+  "date": "2026-03-21",
+  "text": "変化無し　鉢が暖かい"
+ },
+ "flowering": {
+  "origin": "observed",
+  "events": []
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "events": [
+   {
+    "date": "2025-10-18",
+    "type": "迎え入れ",
+    "note": ""
+   },
+   {
+    "date": "2025-10-18",
+    "type": "剪定",
+    "note": "枯葉ととやの除去"
+   },
+   {
+    "date": "2025-10-19",
+    "type": "植替え",
+    "note": "松柏用土　鉢底は鉢底用土　立体底網（小）　山野草鉢3.5号　根剪定（弱）　根洗あり　消毒なし"
+   },
+   {
+    "date": "2025-11-14",
+    "type": "剪定",
+    "note": "古葉除去、30分　芽は全てロウソク芽で、しかも頂端部以外から芽が出ているのは他の五葉松には見られない、葉鞘がほとんどない、枝全体が緑色、頂端のロウソク芽は6本で長く、どの五葉松よりもロウソク芽が長い"
+   },
+   {
+    "date": "2025-12-24",
+    "type": "剪定",
+    "note": "枯葉の除去"
+   },
+   {
+    "date": "2026-03-21",
+    "type": "観察",
+    "note": "変化無し　鉢が暖かい"
+   }
+  ]
+ },
+ "watering": {
+  "origin": "observed",
+  "window_days": 56,
+  "events": [
+   {
+    "date": "2026-11-06",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-11",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-12",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-16",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-18",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-19",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-20",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-21",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-22",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-23",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-24",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-25",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-26",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-27",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-30",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-01",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-02",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-05",
+    "action": "watered_with_fertilizer"
+   }
+  ],
+  "count_30d": 17,
+  "mean_interval_days_30d": 1.5,
+  "last": "2026-12-05"
+ },
+ "fertilizer": {
+  "origin": "observed",
+  "records": {
+   "liq": [
+    {
+     "a": "2026-12-05",
+     "b": "2026-12-05",
+     "n": 1,
+     "r": 1,
+     "t": "OATハウスA処方 0.4倍濃度",
+     "ec": [
+      1184,
+      1184
+     ],
+     "un": 1
+    }
+   ],
+   "ev": [
+    [
+     "2026-04-04",
+     "施肥",
+     "バイオゴールド　2個"
+    ],
+    [
+     "2026-06-14",
+     "施肥交換",
+     ""
+    ]
+   ]
+  }
+ },
+ "light": {
+  "origin": "derived",
+  "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "unit": "mol/m2/day",
+  "daily": [
+   {
+    "date": "2026-11-14",
+    "dli": 3.09,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-15",
+    "dli": 0.96,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-16",
+    "dli": 21.8,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-17",
+    "dli": 2.71,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-18",
+    "dli": 18.6,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-19",
+    "dli": 20.3,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-20",
+    "dli": 20.7,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-21",
+    "dli": 20.4,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-22",
+    "dli": 18.6,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-23",
+    "dli": 19.4,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-24",
+    "dli": 6.16,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-25",
+    "dli": 19.3,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-26",
+    "dli": 17.8,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-27",
+    "dli": 20.3,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-28",
+    "dli": 6.81,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-29",
+    "dli": 14.8,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-30",
+    "dli": 18.1,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-01",
+    "dli": 17.9,
+    "rank": "B"
+   }
+  ],
+  "total": 267.8,
+  "mean": 14.88
+ },
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "author": "寧樹庵 (Yasukian)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0"
+ }
+}

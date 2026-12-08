@@ -1,0 +1,280 @@
+{
+ "id": 49,
+ "name": "メギ",
+ "category": "雑木・花もの",
+ "kind": "雑木",
+ "acquired": "2025-07-19",
+ "location": "庭の盆栽棚",
+ "pot": "化粧鉢 2.5号",
+ "substrate": "雑木用土",
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "雑木のひと鉢。2025年7月に迎え、507日が経つ。これまでに29件の世話と観察を記録した。",
+  "trivia": [
+   "雑木盆栽は、芽吹き、新緑、紅葉、葉を落とした冬木立と、四季の移ろいを一鉢で味わう。"
+  ]
+ },
+ "current_status": {
+  "origin": "observed",
+  "date": "2026-03-21",
+  "text": "葉が茂る"
+ },
+ "flowering": {
+  "origin": "observed",
+  "events": []
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "events": [
+   {
+    "date": "2025-07-19",
+    "type": "迎え入れ",
+    "note": ""
+   },
+   {
+    "date": "2025-08-08",
+    "type": "剪定",
+    "note": "枯葉の除去、雑草の除去"
+   },
+   {
+    "date": "2025-08-11",
+    "type": "植替え",
+    "note": "雑木用土　駄温鉢浅3.5号　根剪定あり　根洗あり"
+   },
+   {
+    "date": "2026-03-01",
+    "type": "観察",
+    "note": "芽動きあり、若葉多数"
+   },
+   {
+    "date": "2026-03-21",
+    "type": "観察",
+    "note": "葉が茂る"
+   },
+   {
+    "date": "2026-06-13",
+    "type": "剪定",
+    "note": "徒長枝切り戻し　トップジンMペースト塗布"
+   },
+   {
+    "date": "2026-07-08",
+    "type": "剪定",
+    "note": "徒長枝の除去"
+   }
+  ]
+ },
+ "watering": {
+  "origin": "observed",
+  "window_days": 56,
+  "events": [
+   {
+    "date": "2026-11-08",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-09",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-10",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-11",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-16",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-18",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-19",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-20",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-21",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-23",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-26",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-27",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-30",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-01",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-05",
+    "action": "watered_with_fertilizer"
+   }
+  ],
+  "count_30d": 15,
+  "mean_interval_days_30d": 1.9,
+  "last": "2026-12-05"
+ },
+ "fertilizer": {
+  "origin": "observed",
+  "records": {
+   "liq": [
+    {
+     "a": "2025-09-12",
+     "b": "2025-09-12",
+     "n": 1,
+     "r": 2,
+     "t": "ハイポネックス原液 2000倍＋HB-101 3000倍＋メネデール 300倍"
+    },
+    {
+     "a": "2026-12-05",
+     "b": "2026-12-05",
+     "n": 1,
+     "r": 1,
+     "t": "OATハウスA処方 0.4倍濃度",
+     "ec": [
+      1184,
+      1184
+     ],
+     "un": 1
+    }
+   ],
+   "ev": [
+    [
+     "2025-08-14",
+     "施肥",
+     "プロミック　草花・鉢花用 3個"
+    ],
+    [
+     "2026-04-04",
+     "施肥",
+     "東商　超発酵油かす　おまかせ　小粒1個"
+    ]
+   ]
+  }
+ },
+ "light": {
+  "origin": "derived",
+  "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "unit": "mol/m2/day",
+  "daily": [
+   {
+    "date": "2026-11-14",
+    "dli": 1.24,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-15",
+    "dli": 0.31,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-16",
+    "dli": 2.51,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-17",
+    "dli": 0.31,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-18",
+    "dli": 2.15,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-19",
+    "dli": 2.34,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-20",
+    "dli": 2.39,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-21",
+    "dli": 2.35,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-22",
+    "dli": 2.15,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-23",
+    "dli": 2.24,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-24",
+    "dli": 0.71,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-25",
+    "dli": 2.23,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-26",
+    "dli": 2.05,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-27",
+    "dli": 2.34,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-28",
+    "dli": 0.79,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-29",
+    "dli": 1.71,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-30",
+    "dli": 2.09,
+    "rank": "C"
+   },
+   {
+    "date": "2026-12-01",
+    "dli": 1.91,
+    "rank": "C"
+   }
+  ],
+  "total": 31.8,
+  "mean": 1.77
+ },
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "author": "寧樹庵 (Yasukian)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0"
+ }
+}

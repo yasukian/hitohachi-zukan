@@ -1,0 +1,267 @@
+{
+ "id": 332,
+ "name": "Dendrobium loddigesii",
+ "scientific_name": "Dendrobium loddigesii",
+ "category": "洋ラン",
+ "kind": "デンドロビウム",
+ "family": "ラン科",
+ "genus": "Dendrobium 属（セッコク属）",
+ "origin_region": "アジアからオセアニア",
+ "acquired": "2026-03-28",
+ "location": "2階ベランダの棚",
+ "pot": "素焼鉢 2.5号",
+ "substrate": "変えず、鉢を交換",
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "デンドロビウムの原種のひと鉢。2026年3月に迎え、255日が経つ。ふるさとはアジアからオセアニア。これまでに44件の世話と観察を記録した。",
+  "trivia": [
+   "デンドロビウムはギリシャ語で「木の上に生きるもの」。その名のとおり樹上に着生する。",
+   "日本にも野生種のセッコクがあり、江戸時代には「長生蘭」と呼ばれて葉の変わりものが珍重された。",
+   "ランの種はほこりのように小さく、養分をほとんど持たない。自然界では、菌から栄養をもらって初めて芽を出す。"
+  ]
+ },
+ "current_status": {
+  "origin": "observed",
+  "date": "2026-06-05",
+  "text": "高芽が無数にある"
+ },
+ "flowering": {
+  "origin": "observed",
+  "events": [
+   {
+    "date": "2026-04-09",
+    "note": "開花"
+   },
+   {
+    "date": "2026-04-12",
+    "note": "満開"
+   },
+   {
+    "date": "2026-04-17",
+    "note": "開花中　新芽多数　高芽2カ所"
+   }
+  ]
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "events": [
+   {
+    "date": "2026-03-28",
+    "type": "迎え入れ",
+    "note": ""
+   },
+   {
+    "date": "2026-04-09",
+    "type": "観察",
+    "note": "開花"
+   },
+   {
+    "date": "2026-04-12",
+    "type": "観察",
+    "note": "満開"
+   },
+   {
+    "date": "2026-04-17",
+    "type": "観察",
+    "note": "開花中　新芽多数　高芽2カ所"
+   },
+   {
+    "date": "2026-04-18",
+    "type": "植替え",
+    "note": "用土は変えず、鉢を交換　2.5号素焼鉢　鉢底なし"
+   },
+   {
+    "date": "2026-06-05",
+    "type": "観察",
+    "note": "高芽が無数にある"
+   },
+   {
+    "date": "2026-07-09",
+    "type": "剪定",
+    "note": "雑草の除去　シダの除去　鉢の洗浄"
+   }
+  ]
+ },
+ "watering": {
+  "origin": "observed",
+  "window_days": 56,
+  "events": [
+   {
+    "date": "2026-10-15",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-16",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-17",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-19",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-20",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-21",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-22",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-24",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-25",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-27",
+    "action": "watered"
+   }
+  ],
+  "count_30d": 0,
+  "mean_interval_days_30d": null,
+  "last": "2026-10-27"
+ },
+ "fertilizer": {
+  "origin": "observed",
+  "records": {
+   "liq": [
+    {
+     "a": "2026-06-10",
+     "b": "2026-06-15",
+     "n": 3,
+     "r": 3,
+     "t": "ガビオタ 4000倍＋HB-101 10000倍"
+    }
+   ],
+   "ev": [
+    [
+     "2026-06-05",
+     "施肥",
+     "モルコート1g"
+    ],
+    [
+     "2026-09-30",
+     "施肥解除",
+     "モルコートを除去"
+    ]
+   ]
+  }
+ },
+ "light": {
+  "origin": "derived",
+  "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "unit": "mol/m2/day",
+  "daily": [
+   {
+    "date": "2026-11-14",
+    "dli": 2.78,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-15",
+    "dli": 0.75,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-16",
+    "dli": 6.37,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-17",
+    "dli": 2.65,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-18",
+    "dli": 18.2,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-19",
+    "dli": 19.8,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-20",
+    "dli": 20.2,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-21",
+    "dli": 19.9,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-22",
+    "dli": 18.2,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-23",
+    "dli": 19.0,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-24",
+    "dli": 6.02,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-25",
+    "dli": 18.9,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-26",
+    "dli": 17.4,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-27",
+    "dli": 19.8,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-28",
+    "dli": 6.66,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-29",
+    "dli": 14.4,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-30",
+    "dli": 17.7,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-01",
+    "dli": 17.5,
+    "rank": "B"
+   }
+  ],
+  "total": 246.2,
+  "mean": 13.68
+ },
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "author": "寧樹庵 (Yasukian)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0"
+ }
+}

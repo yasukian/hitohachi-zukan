@@ -1,0 +1,511 @@
+{
+ "id": 333,
+ "name": "Dendrochilum cobbianum",
+ "scientific_name": "Dendrochilum cobbianum",
+ "category": "洋ラン",
+ "kind": "デンドロキラム",
+ "family": "ラン科",
+ "genus": "Dendrochilum 属",
+ "origin_region": "フィリピン（山地の樹上や岩の上）",
+ "acquired": "2026-03-28",
+ "location": "室内のラン棚（LEDの光）",
+ "pot": "プレステラ75 2号",
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "細い花茎がアーチを描いて垂れ、白から淡い黄色の小花が2列にびっしり並ぶ。その姿から英語では「鎖のラン」と呼ばれる。フィリピンの山地にだけ自生する固有種で、花にはやさしい香りがある。この株は11月17日に、2本の花茎で66輪を数えた。",
+  "trivia": [
+   "花茎はゆるくねじれながら伸びるため、小花がらせんを描いて並ぶ。金の鎖や首飾りにたとえられる。",
+   "デンドロキラム属は東南アジアの山地を中心に約280種。その多くがフィリピンとボルネオに集まっている。",
+   "ひとつの花は1cmに満たないが、数十輪がいっせいに開くので株全体が香る。"
+  ]
+ },
+ "current_status": {
+  "origin": "observed",
+  "date": "2026-11-17",
+  "text": "66輪中66輪開花中"
+ },
+ "flowering": {
+  "origin": "observed",
+  "events": [
+   {
+    "date": "2026-09-26",
+    "note": "花茎が伸びている"
+   },
+   {
+    "date": "2026-10-09",
+    "note": "花茎3本確認"
+   },
+   {
+    "date": "2026-10-14",
+    "note": "3本出ている花茎のうち最初にでたものは枯れているように見える"
+   },
+   {
+    "date": "2026-11-04",
+    "note": "約65輪開花中（花穂2本：左は約45輪でほぼ全体が開花、右は上半分の約20輪が開花し下半分はつぼみ）　10/14に枯れて見えた最初の花茎は白く枯れている　葉は濃い緑色で張りあり　株元に枯れた葉鞘あり"
+   },
+   {
+    "date": "2026-11-11",
+    "note": "約65輪中約65輪開花中（花穂2本とも先端まで開花。輪数は11/4の約65輪からの推定）　花は淡い黄色　中央に枯れた細い花茎1本　葉は濃い緑色で張りあり"
+   },
+   {
+    "date": "2026-11-12",
+    "note": "66輪中66輪開花中"
+   },
+   {
+    "date": "2026-11-17",
+    "note": "66輪中66輪開花中"
+   }
+  ]
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "events": [
+   {
+    "date": "2026-03-28",
+    "type": "迎え入れ",
+    "note": ""
+   },
+   {
+    "date": "2026-07-09",
+    "type": "剪定",
+    "note": "薄皮の除去　コケの除去"
+   },
+   {
+    "date": "2026-09-26",
+    "type": "観察",
+    "note": "花茎が伸びている"
+   },
+   {
+    "date": "2026-10-09",
+    "type": "観察",
+    "note": "花茎3本確認"
+   },
+   {
+    "date": "2026-10-14",
+    "type": "観察",
+    "note": "3本出ている花茎のうち最初にでたものは枯れているように見える"
+   },
+   {
+    "date": "2026-11-04",
+    "type": "観察",
+    "note": "約65輪開花中（花穂2本：左は約45輪でほぼ全体が開花、右は上半分の約20輪が開花し下半分はつぼみ）　10/14に枯れて見えた最初の花茎は白く枯れている　葉は濃い緑色で張りあり　株元に枯れた葉鞘あり"
+   },
+   {
+    "date": "2026-11-11",
+    "type": "観察",
+    "note": "約65輪中約65輪開花中（花穂2本とも先端まで開花。輪数は11/4の約65輪からの推定）　花は淡い黄色　中央に枯れた細い花茎1本　葉は濃い緑色で張りあり"
+   },
+   {
+    "date": "2026-11-12",
+    "type": "観察",
+    "note": "66輪中66輪開花中"
+   },
+   {
+    "date": "2026-11-17",
+    "type": "観察",
+    "note": "66輪中66輪開花中"
+   },
+   {
+    "date": "2026-12-04",
+    "type": "剪定",
+    "note": "花期終了につき花茎を切除"
+   }
+  ]
+ },
+ "watering": {
+  "origin": "observed",
+  "window_days": 56,
+  "events": [
+   {
+    "date": "2026-10-15",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-16",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-17",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-19",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-20",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-21",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-22",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-24",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-25",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-26",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-27",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-29",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-30",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-31",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-01",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-02",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-03",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-04",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-05",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-06",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-07",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-08",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-09",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-10",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-11",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-12",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-13",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-14",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-15",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-16",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-17",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-19",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-20",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-21",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-22",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-23",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-25",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-26",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-27",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-29",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-02",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-03",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-04",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-12-05",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-12-06",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-12-07",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-12-08",
+    "action": "watered_with_fertilizer"
+   }
+  ],
+  "count_30d": 26,
+  "mean_interval_days_30d": 1.2,
+  "last": "2026-12-08"
+ },
+ "fertilizer": {
+  "origin": "observed",
+  "records": {
+   "liq": [
+    {
+     "a": "2026-06-10",
+     "b": "2026-06-15",
+     "n": 3,
+     "r": 3,
+     "t": "ガビオタ 4000倍＋HB-101 10000倍"
+    },
+    {
+     "a": "2026-10-26",
+     "b": "2026-11-27",
+     "n": 25,
+     "r": 25,
+     "t": "ガビオタ 5000倍＋硫酸マグネシウム 16666倍＋HB-101 10000倍",
+     "h": [
+      "霧吹き",
+      ""
+     ]
+    },
+    {
+     "a": "2026-12-04",
+     "b": "2026-12-07",
+     "n": 4,
+     "r": 5,
+     "t": "OATハウスA処方 0.4倍濃度",
+     "ec": [
+      1062,
+      1392
+     ],
+     "un": 1
+    },
+    {
+     "a": "2026-12-08",
+     "b": "2026-12-08",
+     "n": 1,
+     "r": 1,
+     "t": "OATハウスA処方 1/5濃度",
+     "ec": [
+      639,
+      639
+     ],
+     "un": 1
+    }
+   ],
+   "ev": [
+    [
+     "2026-06-05",
+     "施肥",
+     "モルコート1g"
+    ]
+   ],
+   "rule": "毎回"
+  }
+ },
+ "ppfd": {
+  "origin": "measured",
+  "date": "2026-12-06",
+  "umol_m2_s": 191.9
+ },
+ "light": {
+  "origin": "derived",
+  "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "unit": "mol/m2/day",
+  "daily": [
+   {
+    "date": "2026-11-08",
+    "dli": 10.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-09",
+    "dli": 10.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-10",
+    "dli": 10.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-11",
+    "dli": 10.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-12",
+    "dli": 10.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-13",
+    "dli": 10.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-14",
+    "dli": 10.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-15",
+    "dli": 10.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-16",
+    "dli": 10.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-17",
+    "dli": 10.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-18",
+    "dli": 10.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-19",
+    "dli": 10.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-20",
+    "dli": 10.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-21",
+    "dli": 10.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-22",
+    "dli": 10.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-23",
+    "dli": 10.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-24",
+    "dli": 10.1,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-25",
+    "dli": 7.36,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-26",
+    "dli": 7.36,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-27",
+    "dli": 7.36,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-28",
+    "dli": 7.36,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-29",
+    "dli": 7.36,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-30",
+    "dli": 7.36,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-01",
+    "dli": 7.36,
+    "rank": "B"
+   }
+  ],
+  "total": 232.0,
+  "mean": 9.66
+ },
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "author": "寧樹庵 (Yasukian)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0"
+ }
+}

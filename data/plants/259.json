@@ -1,0 +1,493 @@
+{
+ "id": 259,
+ "name": "Dialaeliocattleya Multiplicity 'Cherry Angel'",
+ "scientific_name": "Dialaeliocattleya Multiplicity 'Cherry Angel'",
+ "category": "洋ラン",
+ "kind": "カトレアの仲間",
+ "family": "ラン科",
+ "genus": "Dialaeliocattleya 属（人工属）",
+ "origin_region": "園芸交配種（親の属は中南米原産）",
+ "acquired": "2026-01-11",
+ "location": "リビングで観賞中",
+ "pot": "プラ鉢 3号",
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "カトレアの仲間に、中米の小型ラン（旧ディアクリウム属）を掛け合わせて生まれた交配種。株は小ぶりで、淡い桃色の花びらと、白い唇弁の奥の黄色が上品に映える。この株は2026年1月に迎えた直後に咲き、同じ年の11月にふたたび3輪を咲かせた。鉢のまわりに白い根がたくさん伸びているのは、よく育っているしるしである。",
+  "trivia": [
+   "ラン科は花を咲かせる植物のなかで最大級の科で、約2万8千種が知られる。野生のランだけで、鳥類の種数のおよそ2倍半にあたる。",
+   "カトレアの名は、19世紀の英国の園芸家ウィリアム・カトレイにちなむ。彼の温室で咲いた株をもとに属が名づけられた。",
+   "根の白い部分は「ベラメン」と呼ばれるスポンジ状の層。雨や霧をすばやく吸い込み、ぬれると緑色に透ける。"
+  ]
+ },
+ "current_status": {
+  "origin": "observed",
+  "date": "2026-12-03",
+  "text": "2輪開花（淡いピンク）、ほかの新芽の先につぼみ　白い根が多数、鉢の外まで伸びる"
+ },
+ "flowering": {
+  "origin": "observed",
+  "events": [
+   {
+    "date": "2026-01-14",
+    "note": "開花"
+   },
+   {
+    "date": "2026-02-09",
+    "note": "満開キープ"
+   },
+   {
+    "date": "2026-02-13",
+    "note": "花終了　花芽を切る"
+   },
+   {
+    "date": "2026-09-26",
+    "note": "シースの中の花芽を確認"
+   },
+   {
+    "date": "2026-10-27",
+    "note": "花芽確認　5cm"
+   },
+   {
+    "date": "2026-11-02",
+    "note": "茎の先から花茎2〜3本が伸び、先端の蕾の塊は緑色で張りあり（10/27の花芽5cmから伸長）　別の茎の頂部に赤褐色の新しいシース（または新葉）1つ　白い気根が鉢の周囲に多数伸び根は良好"
+   },
+   {
+    "date": "2026-11-11",
+    "note": "3輪中2輪開花中　花は淡い桃色で唇弁は白く喉が黄色　別の茎の頂部に緑色で先端が紫色のつぼみ1つ　葉は緑色で張りあり　白い気根が鉢の周囲に多数伸びている　リビングで観賞中"
+   },
+   {
+    "date": "2026-11-17",
+    "note": "3輪中3輪開花中"
+   },
+   {
+    "date": "2026-12-03",
+    "note": "2輪開花（淡いピンク）、ほかの新芽の先につぼみ　白い根が多数、鉢の外まで伸びる"
+   }
+  ]
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "events": [
+   {
+    "date": "2026-01-11",
+    "type": "迎え入れ",
+    "note": ""
+   },
+   {
+    "date": "2026-01-14",
+    "type": "観察",
+    "note": "開花"
+   },
+   {
+    "date": "2026-01-19",
+    "type": "展示",
+    "note": "自宅の外での展示のため移動・展示（1/26まで）"
+   },
+   {
+    "date": "2026-02-09",
+    "type": "観察",
+    "note": "満開キープ"
+   },
+   {
+    "date": "2026-02-13",
+    "type": "観察",
+    "note": "花終了　花芽を切る"
+   },
+   {
+    "date": "2026-03-21",
+    "type": "観察",
+    "note": "新芽成長中"
+   },
+   {
+    "date": "2026-04-15",
+    "type": "観察",
+    "note": "新芽2cm"
+   },
+   {
+    "date": "2026-04-17",
+    "type": "観察",
+    "note": "新芽1つ確認　1.5cm"
+   },
+   {
+    "date": "2026-05-07",
+    "type": "観察",
+    "note": "新芽、葉が展開　5cm"
+   },
+   {
+    "date": "2026-05-28",
+    "type": "観察",
+    "note": "根張りが強い　新芽9cm　新根確認"
+   },
+   {
+    "date": "2026-05-28",
+    "type": "剪定",
+    "note": "古い根を除去"
+   },
+   {
+    "date": "2026-07-15",
+    "type": "剪定",
+    "note": "雑草の除去　枯根の除去　薄皮の除去"
+   },
+   {
+    "date": "2026-09-26",
+    "type": "観察",
+    "note": "シースの中の花芽を確認"
+   },
+   {
+    "date": "2026-10-27",
+    "type": "観察",
+    "note": "花芽確認　5cm"
+   },
+   {
+    "date": "2026-11-02",
+    "type": "観察",
+    "note": "茎の先から花茎2〜3本が伸び、先端の蕾の塊は緑色で張りあり（10/27の花芽5cmから伸長）　別の茎の頂部に赤褐色の新しいシース（または新葉）1つ　白い気根が鉢の周囲に多数伸び根は良好"
+   },
+   {
+    "date": "2026-11-11",
+    "type": "観察",
+    "note": "3輪中2輪開花中　花は淡い桃色で唇弁は白く喉が黄色　別の茎の頂部に緑色で先端が紫色のつぼみ1つ　葉は緑色で張りあり　白い気根が鉢の周囲に多数伸びている　リビングで観賞中"
+   },
+   {
+    "date": "2026-11-17",
+    "type": "観察",
+    "note": "3輪中3輪開花中"
+   },
+   {
+    "date": "2026-12-03",
+    "type": "観察",
+    "note": "2輪開花（淡いピンク）、ほかの新芽の先につぼみ　白い根が多数、鉢の外まで伸びる"
+   }
+  ]
+ },
+ "watering": {
+  "origin": "observed",
+  "window_days": 56,
+  "events": [
+   {
+    "date": "2026-10-14",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-15",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-16",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-17",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-19",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-20",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-21",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-22",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-24",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-25",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-26",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-27",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-29",
+    "action": "misted"
+   },
+   {
+    "date": "2026-10-31",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-01",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-02",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-03",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-04",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-05",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-06",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-07",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-08",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-09",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-10",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-11",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-12",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-13",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-14",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-15",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-16",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-17",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-18",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-19",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-21",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-22",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-24",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-25",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-26",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-27",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-29",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-30",
+    "action": "misted"
+   },
+   {
+    "date": "2026-12-02",
+    "action": "misted"
+   },
+   {
+    "date": "2026-12-03",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-04",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-12-05",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-06",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-12-07",
+    "action": "watered"
+   }
+  ],
+  "count_30d": 22,
+  "mean_interval_days_30d": 1.4,
+  "last": "2026-12-07"
+ },
+ "fertilizer": {
+  "origin": "observed",
+  "records": {
+   "liq": [
+    {
+     "a": "2026-05-04",
+     "b": "2026-06-05",
+     "n": 22,
+     "r": 24,
+     "t": "ハイポネックス 3000倍"
+    },
+    {
+     "a": "2026-05-16",
+     "b": "2026-05-16",
+     "n": 1,
+     "r": 1,
+     "t": "ハイポネックス 2000倍"
+    },
+    {
+     "a": "2026-06-09",
+     "b": "2026-06-09",
+     "n": 1,
+     "r": 1,
+     "t": "ガビオタ 6000倍＋HB-101 60000倍"
+    },
+    {
+     "a": "2026-06-10",
+     "b": "2026-06-14",
+     "n": 2,
+     "r": 2,
+     "t": "ガビオタ 2000倍＋HB-101 5000倍"
+    },
+    {
+     "a": "2026-06-12",
+     "b": "2026-06-13",
+     "n": 2,
+     "r": 2,
+     "t": "ガビオタneo 4000倍"
+    },
+    {
+     "a": "2026-09-26",
+     "b": "2026-10-05",
+     "n": 10,
+     "r": 10,
+     "t": "ガビオタ 4000倍＋HB-101 10000倍"
+    },
+    {
+     "a": "2026-10-07",
+     "b": "2026-10-16",
+     "n": 7,
+     "r": 7,
+     "t": "ガビオタ 5000倍＋HB-101 10000倍"
+    },
+    {
+     "a": "2026-10-17",
+     "b": "2026-11-19",
+     "n": 18,
+     "r": 18,
+     "t": "ガビオタ 5000倍＋硫酸マグネシウム 16666倍＋HB-101 10000倍",
+     "h": [
+      "霧吹き",
+      ""
+     ]
+    },
+    {
+     "a": "2026-12-04",
+     "b": "2026-12-06",
+     "n": 2,
+     "r": 2,
+     "t": "OATハウスA処方 0.4倍濃度",
+     "h": [
+      "霧吹き",
+      ""
+     ],
+     "ec": [
+      1178,
+      1392
+     ],
+     "un": 1
+    }
+   ],
+   "ev": [
+    [
+     "2026-04-15",
+     "施肥",
+     "モルコート　1g"
+    ]
+   ],
+   "nn": [
+    "2026-05-19",
+    "2026-05-19",
+    1
+   ],
+   "rule": "3回に1回"
+  }
+ },
+ "light": {
+  "origin": "derived",
+  "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "unit": "mol/m2/day",
+  "daily": [
+   {
+    "date": "2026-11-08",
+    "dli": 18.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-09",
+    "dli": 18.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-10",
+    "dli": 18.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-11",
+    "dli": 16.8,
+    "rank": "C"
+   }
+  ],
+  "total": 72.9,
+  "mean": 18.23
+ },
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "author": "寧樹庵 (Yasukian)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0"
+ }
+}

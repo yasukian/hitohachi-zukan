@@ -1,0 +1,222 @@
+# -*- coding: utf-8 -*-
+"""ひと鉢図鑑の data.json から、公開用の静的データ一式（試作）を書き出す。
+使い方: python3 -I export_public.py <図鑑の data.json> <出力フォルダ>
+- 写真はまだ書き出さない（顔・著作権・場所の点検が済んでから）。
+- 自由記述の「職場」は「自宅の外」に置き換える（本人 2026-12-08 決定）。
+- 値ごとに出どころ（origin）を付ける: measured（計器の実測）/ observed（本人の観察・作業記録）
+  / derived（実測からの計算値）/ ai_written（Claude が書いた文）。
+"""
+import json, csv, os, sys, hashlib, re, datetime
+
+SRC, OUT = sys.argv[1], sys.argv[2]
+d = json.load(open(SRC, encoding='utf-8'))
+ASOF = d['asof']
+TITLE = 'ひと鉢図鑑 Hitohachi Zukan — orchid & bonsai growing records'
+AUTHOR = '寧樹庵 (Yasukian)'
+LICENSE = 'CC-BY-4.0'            # 数値データ（本人 2026-12-08 決定）
+LICENSE_TEXT = 'CC-BY-SA-4.0'    # 文章と写真
+BASE_URL = "https://yasukian.github.io/hitohachi-zukan/"
+CITE = f'寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), {ASOF} 版, {BASE_URL}（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）'
+CREDIT = {'source': CITE, 'author': AUTHOR, 'license_numeric_data': LICENSE, 'license_text_and_photos': LICENSE_TEXT}
+
+def scrub(s):
+    if not isinstance(s, str): return s
+    s = s.replace('職場での展示', '自宅の外での展示').replace('職場で展示', '自宅の外で展示')
+    s = s.replace('職場へ移動', '自宅の外へ移動').replace('職場で', '自宅の外で').replace('職場の', '').replace('職場', '自宅の外')
+    return s
+
+def deep(x):
+    if isinstance(x, str): return scrub(x)
+    if isinstance(x, list): return [deep(y) for y in x]
+    if isinstance(x, dict): return {k: deep(v) for k, v in x.items()}
+    return x
+
+os.makedirs(OUT + '/plants', exist_ok=True)
+os.makedirs(OUT + '/environment', exist_ok=True)
+CAT = {k: v['name'] for k, v in d['G'].items()}
+WCODE = {'0': None, '1': 'watered', '2': 'watered_with_fertilizer', '3': 'misted'}
+asof = datetime.date.fromisoformat(ASOF)
+
+rows = []
+for i in d['I']:
+    i = deep(i)
+    n = i['n']
+    # 灌水: 直近56日の日別コード
+    wd = i.get('w', {}).get('d', '')
+    watering = []
+    for k, c in enumerate(wd):
+        if c != '0':
+            day = (asof - datetime.timedelta(days=len(wd) - 1 - k)).isoformat()
+            watering.append({'date': day, 'action': WCODE.get(c, c)})
+    ev = i.get('ev')
+    light = None
+    if ev:
+        d0 = datetime.date.fromisoformat(d['E']['d0'])
+        light = {
+            'origin': 'derived',
+            'method': '照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ',
+            'unit': 'mol/m2/day',
+            'daily': [{'date': (d0 + datetime.timedelta(days=k)).isoformat(), 'dli': v, 'rank': ev['r'][k]}
+                      for k, v in enumerate(ev['v']) if v is not None],
+            'total': ev.get('sum'), 'mean': ev.get('mean'),
+        }
+    plant = {
+        'id': n,
+        'name': i['nm'],
+        'scientific_name': i.get('la'),
+        'category': CAT.get(i['c'], i['c']),
+        'kind': i.get('kl'), 'family': i.get('fam'), 'genus': i.get('gen'), 'origin_region': i.get('org'),
+        'acquired': i.get('buy'),
+        'location': i.get('loc'),
+        'pot': i.get('pot'), 'substrate': i.get('soil'),
+        'description': {'origin': 'ai_written', 'license': LICENSE_TEXT, 'text': i.get('intro'), 'trivia': i.get('tri')},
+        'current_status': {'origin': 'observed', 'date': (i.get('now') or [None, None])[0], 'text': (i.get('now') or [None, None])[1]},
+        'flowering': {'origin': 'observed', 'events': [{'date': a, 'note': b} for a, b in i.get('fl', [])]},
+        'history': {'origin': 'observed', 'license_of_notes': LICENSE_TEXT, 'events': [{'date': a, 'type': b, 'note': c} for a, b, c in i.get('tl', [])]},
+        'watering': {'origin': 'observed', 'window_days': len(wd), 'events': watering,
+                     'count_30d': i.get('w', {}).get('n30'), 'mean_interval_days_30d': i.get('w', {}).get('iv'),
+                     'last': i.get('w', {}).get('last')},
+        'fertilizer': {'origin': 'observed', 'records': i.get('fz')},
+        'pot_weight': {'origin': 'measured', 'unit': 'g', 'records': [{'date': a, 'time': b, 'grams': c, 'note': e} for a, b, c, e in i.get('wt', [])]} if i.get('wt') else None,
+        'ppfd': {'origin': 'measured', 'date': i['ppfd'][0], 'umol_m2_s': i['ppfd'][1]} if i.get('ppfd') else None,
+        'light': light,
+        'photos': [],   # 点検後に追加
+        'credit': CREDIT,
+    }
+    plant = {k: v for k, v in plant.items() if v not in (None, [], {})}
+    json.dump(plant, open(f'{OUT}/plants/{n}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    rows.append({'id': n, 'name': i['nm'], 'scientific_name': i.get('la') or '', 'category': CAT.get(i['c'], i['c']),
+                 'kind': i.get('kl') or '', 'family': i.get('fam') or '', 'genus': i.get('gen') or '',
+                 'acquired': i.get('buy') or '', 'location': i.get('loc') or '', 'pot': i.get('pot') or '',
+                 'substrate': i.get('soil') or '', 'watering_count_30d': i.get('w', {}).get('n30', ''),
+                 'mean_watering_interval_days': i.get('w', {}).get('iv', ''), 'last_watered': i.get('w', {}).get('last', '')})
+
+PCOLS = list(rows[0].keys())
+with open(OUT + '/plants.csv', 'w', newline='', encoding='utf-8') as f:
+    w = csv.DictWriter(f, PCOLS); w.writeheader(); w.writerows(rows)
+json.dump({'credit': CREDIT, 'as_of': ASOF, 'plants': rows}, open(OUT + '/plants.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+
+# 環境: 置き場ごとの日別温湿度（SwitchBot、実測の日別集計）＋ 基準DLI と東京の天気
+E = d['E']; d0 = datetime.date.fromisoformat(E['d0'])
+ECOLS = ['date', 't_min_c', 't_max_c', 't_mean_c', 'rh_min_pct', 'rh_max_pct', 'rh_mean_pct', 't_day_mean_c', 't_night_mean_c', 'full_day_coverage']
+sites = []
+for k, s in E['S'].items():
+    fn = f'environment/site_{k}.csv'
+    with open(OUT + '/' + fn, 'w', newline='', encoding='utf-8') as f:
+        w = csv.writer(f); w.writerow(ECOLS)
+        for j, r in enumerate(s['d']):
+            if r: w.writerow([(d0 + datetime.timedelta(days=j)).isoformat()] + ['' if v is None else v for v in r])
+    sites.append({'id': k, 'name': s['nm'], 'path': fn})
+with open(OUT + '/environment/reference_dli_weather.csv', 'w', newline='', encoding='utf-8') as f:
+    w = csv.writer(f); w.writerow(['date', 'reference_dli_mol_m2_day', 'rank', 'weather_tokyo_jma'])
+    for j, v in enumerate(E['base']['v']):
+        w.writerow([(d0 + datetime.timedelta(days=j)).isoformat(), v, E['base']['r'][j], E['base']['wx'][j]])
+
+# datapackage.json（Frictionless Data Package v1）
+def field(name, typ, desc, unit=None):
+    f = {'name': name, 'type': typ, 'description': desc}
+    if unit: f['unit'] = unit
+    return f
+env_fields = [field('date', 'date', '日付 (JST)'), field('t_min_c', 'number', '日最低気温', '°C'), field('t_max_c', 'number', '日最高気温', '°C'),
+              field('t_mean_c', 'number', '日平均気温', '°C'), field('rh_min_pct', 'integer', '日最低湿度', '%'), field('rh_max_pct', 'integer', '日最高湿度', '%'),
+              field('rh_mean_pct', 'integer', '日平均湿度', '%'), field('t_day_mean_c', 'number', '6〜18時の平均気温', '°C'),
+              field('t_night_mean_c', 'number', '18〜6時の平均気温', '°C'), field('full_day_coverage', 'integer', '22時間以上記録がある日は1')]
+resources = [
+    {'name': 'plants', 'path': 'plants.csv', 'format': 'csv', 'origin': 'observed', 'licenses': [{'name': LICENSE}],
+     'description': '個体の一覧 / list of plants (one row per pot)',
+     'schema': {'fields': [field(c, 'string', c) for c in PCOLS]}},
+    {'name': 'reference-dli-weather', 'path': 'environment/reference_dli_weather.csv', 'format': 'csv', 'origin': 'derived',
+     'description': '基準の日DLI（DANOPLUS の実測から推定）と気象庁の東京の天気概況', 'licenses': [{'name': LICENSE}]},
+]
+for s in sites:
+    resources.append({'name': 'environment-' + s['id'], 'path': s['path'], 'format': 'csv', 'origin': 'measured',
+                      'description': f"{s['name']} の日別の気温・湿度（SwitchBot 温湿度計の記録を日ごとに集計） / daily temperature & humidity",
+                      'instrument': 'SwitchBot 温湿度計', 'licenses': [{'name': LICENSE}], 'schema': {'fields': env_fields}})
+pkg = {
+    'name': 'hitohachi-zukan', 'title': TITLE, 'version': ASOF,
+    'description': ('東京の個人宅で育てているラン・盆栽約500鉢の実測・実記録データ。灌水・施肥・植替え・開花の記録、置き場ごとの温湿度、推定DLI。'
+                    ' Real-world records (not AI-generated) of ~500 potted orchids and bonsai grown at a home in Tokyo: watering, fertilizer, repotting, flowering, '
+                    'daily temperature/humidity per location and estimated daily light integral. Introductory texts marked ai_written were written by Claude.'),
+    'licenses': [{'name': LICENSE, 'path': 'https://creativecommons.org/licenses/by/4.0/', 'title': 'Creative Commons Attribution 4.0 (numeric data / 数値データ)'},
+                 {'name': LICENSE_TEXT, 'path': 'https://creativecommons.org/licenses/by-sa/4.0/', 'title': 'Creative Commons Attribution-ShareAlike 4.0 (texts and photos / 文章・写真)'}],
+    'contributors': [{'title': AUTHOR, 'role': 'author'}],
+    'keywords': ['orchid', 'bonsai', 'cyber-physical system', 'plant cultivation', 'watering', 'DLI', 'temperature', 'humidity', 'ラン', '盆栽'],
+    'created': datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).isoformat(timespec='seconds'),
+    'citation': CITE,
+    'provenance': {
+        'origin_values': {'measured': '計器の実測', 'observed': '本人の観察・作業の記録', 'derived': '実測からの計算値', 'ai_written': 'Claude が書いた文'},
+        'instruments': ['SwitchBot 温湿度計（置き場ごと）', 'DANOPLUS 照度計（DLI 推定の元）', '電子はかり（鉢の重さ）'],
+        'weather': '気象庁 東京の天気概況',
+        'process': '記録Excel（正本）→ 図鑑の作り直しの道具（build2.py・env.py）→ 本スクリプトで公開用に書き出し',
+    },
+    'resources': resources,
+}
+# 各ファイルの指紋
+for r in pkg['resources']:
+    r['hash'] = 'sha256:' + hashlib.sha256(open(OUT + '/' + r['path'], 'rb').read()).hexdigest()
+json.dump(pkg, open(OUT + '/datapackage.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+
+open(OUT + '/CITATION.cff', 'w', encoding='utf-8').write(f"""cff-version: 1.2.0
+message: "このデータを使うときは、次のとおり出典を示してください / Please cite as below."
+title: "{TITLE}"
+authors:
+  - name: "{AUTHOR}"
+version: "{ASOF}"
+date-released: "{ASOF}"
+license: [{LICENSE}, {LICENSE_TEXT}]
+url: "{BASE_URL}"
+type: dataset
+keywords: [orchid, bonsai, cyber-physical system, watering, DLI]
+""")
+
+open(OUT + '/llms.txt', 'w', encoding='utf-8').write(f"""# {TITLE}
+
+> Real-world, hand-recorded and instrument-measured data (not AI-generated) on ~500 potted orchids and bonsai grown at a home in Tokyo, Japan.
+> 東京の個人宅で育てているラン・盆栽の実測・実記録データ。出典を示せば自由に使えます（数値 {LICENSE}、文章・写真 {LICENSE_TEXT}）。
+
+Cite as: {CITE}
+
+Every value carries an `origin`: measured (instrument), observed (grower's own record), derived (computed from measurements), ai_written (texts written by Claude). Do not present ai_written texts as measurements.
+
+## Data
+- [plants.csv / plants.json](plants.csv): one row per pot
+- plants/{{id}}.json: full record of one pot (history, watering, fertilizer, light)
+- environment/site_*.csv: daily temperature & humidity per location (SwitchBot)
+- environment/reference_dli_weather.csv: reference DLI and Tokyo weather
+- [datapackage.json](datapackage.json): schema, units, license, provenance (Frictionless Data Package)
+""")
+
+open(OUT + '/robots.txt', 'w').write('User-agent: *\nAllow: /\n')
+print(len(rows), 'plants;', len(sites), 'sites')
+
+# index.html（人向けの入口＋schema.org Dataset の JSON-LD）
+ld = {
+    '@context': 'https://schema.org', '@type': 'Dataset', 'name': TITLE, 'description': pkg['description'],
+    'url': BASE_URL, 'version': ASOF, 'license': 'https://creativecommons.org/licenses/by/4.0/',
+    'creator': {'@type': 'Person', 'name': AUTHOR}, 'keywords': pkg['keywords'],
+    'isAccessibleForFree': True, 'spatialCoverage': 'Tokyo, Japan',
+    'measurementTechnique': ['SwitchBot 温湿度計による気温・湿度の記録', 'DANOPLUS 照度計の実測からのDLI推定', '栽培者による灌水・作業・観察の記録'],
+    'variableMeasured': ['air temperature (°C)', 'relative humidity (%)', 'daily light integral (mol/m2/day)', 'watering events', 'pot weight (g)'],
+    'distribution': [{'@type': 'DataDownload', 'encodingFormat': 'text/csv', 'contentUrl': BASE_URL + 'plants.csv'},
+                     {'@type': 'DataDownload', 'encodingFormat': 'application/json', 'contentUrl': BASE_URL + 'datapackage.json'}],
+    'citation': CITE,
+}
+import html as _h
+open(OUT + '/index.html', 'w', encoding='utf-8').write(f"""<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{_h.escape(TITLE)}</title>
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
+<style>body{{font-family:system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem;line-height:1.7;color:#222}}code{{background:#f3f3f3;padding:0 .3em}}</style></head>
+<body><h1>ひと鉢図鑑 データ</h1>
+<p>東京の個人宅で育てているラン・盆栽 約{len(rows)}鉢の<strong>実測・実記録データ</strong>です（AIの自動生成ではありません。紹介文だけは Claude が書いたもので、<code>ai_written</code> と印を付けています）。</p>
+<p>Real-world records (not AI-generated) of potted orchids and bonsai grown in Tokyo. Every value carries an <code>origin</code>: measured / observed / derived / ai_written.</p>
+<h2>使い方 / Use</h2><ul>
+<li><a href="plants.csv">plants.csv</a>・<a href="plants.json">plants.json</a> — 個体の一覧</li>
+<li><code>plants/&lt;id&gt;.json</code> — 1鉢の記録（例: <a href="plants/259.json">259</a>）</li>
+<li><code>environment/</code> — 置き場ごとの日別の気温・湿度、基準DLIと東京の天気</li>
+<li><a href="datapackage.json">datapackage.json</a> — 列の意味・単位・ライセンス・来歴</li>
+<li><a href="llms.txt">llms.txt</a> — AI 向けの案内 / guide for AI agents</li></ul>
+<h2>出典 / Cite</h2><p>{_h.escape(CITE)}</p>
+<p>ライセンス: 数値データは <a href="https://creativecommons.org/licenses/by/4.0/deed.ja">CC BY 4.0</a>、文章（紹介文・生育記録の文）と写真は <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja">CC BY-SA 4.0</a>（版 {ASOF}）</p>
+</body></html>
+""")

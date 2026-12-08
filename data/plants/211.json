@@ -1,0 +1,419 @@
+{
+ "id": 211,
+ "name": "ピンギキュラ waser 1",
+ "category": "そのほか",
+ "kind": "食虫植物",
+ "family": "タヌキモ科",
+ "genus": "ムシトリスミレ属",
+ "origin_region": "中米の山地など",
+ "acquired": "2025-11-24",
+ "location": "室内のラン棚（LEDの光）",
+ "pot": "プレステラ90 3号",
+ "substrate": "羽蝶蘭用土＋苦土石灰",
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "食虫植物のひと鉢。2025年11月に迎え、379日が経つ。ふるさとは中米の山地など。これまでに80件の世話と観察を記録した。",
+  "trivia": [
+   "葉の表面の粘液で小さな虫を捕らえる食虫植物。花はスミレに似るが、スミレの仲間ではない。"
+  ]
+ },
+ "current_status": {
+  "origin": "observed",
+  "date": "2026-04-03",
+  "text": "花芽発芽"
+ },
+ "flowering": {
+  "origin": "observed",
+  "events": [
+   {
+    "date": "2026-04-03",
+    "note": "花芽発芽"
+   }
+  ]
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "events": [
+   {
+    "date": "2025-11-24",
+    "type": "迎え入れ",
+    "note": ""
+   },
+   {
+    "date": "2025-12-06",
+    "type": "剪定",
+    "note": "溶けた葉を除去"
+   },
+   {
+    "date": "2025-12-07",
+    "type": "植替え",
+    "note": "羽蝶蘭用土＋苦土石灰　鉢底は鉢底用土　プリステラ90黒"
+   },
+   {
+    "date": "2025-12-25",
+    "type": "観察",
+    "note": "中心に新芽を僅かに確認出来る程度で、ほぼ枯渇に近い"
+   },
+   {
+    "date": "2026-03-21",
+    "type": "観察",
+    "note": "絶滅寸前から復活して株が大きくなった"
+   },
+   {
+    "date": "2026-04-03",
+    "type": "観察",
+    "note": "花芽発芽"
+   }
+  ]
+ },
+ "watering": {
+  "origin": "observed",
+  "window_days": 56,
+  "events": [
+   {
+    "date": "2026-10-14",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-15",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-16",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-17",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-19",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-20",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-21",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-22",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-23",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-24",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-25",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-26",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-27",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-29",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-31",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-01",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-02",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-03",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-04",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-05",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-06",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-07",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-08",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-09",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-10",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-11",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-12",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-13",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-14",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-15",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-17",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-19",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-20",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-21",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-22",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-25",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-26",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-28",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-29",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-02",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-03",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-04",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-05",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-06",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-07",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-08",
+    "action": "watered"
+   }
+  ],
+  "count_30d": 23,
+  "mean_interval_days_30d": 1.4,
+  "last": "2026-12-08"
+ },
+ "fertilizer": {
+  "origin": "observed",
+  "records": {
+   "liq": [
+    {
+     "a": "2026-06-05",
+     "b": "2026-06-05",
+     "n": 1,
+     "r": 1,
+     "t": "ハイポネックス 3000倍"
+    }
+   ],
+   "rule": "なし"
+  }
+ },
+ "ppfd": {
+  "origin": "measured",
+  "date": "2026-12-05",
+  "umol_m2_s": 256.0
+ },
+ "light": {
+  "origin": "derived",
+  "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "unit": "mol/m2/day",
+  "daily": [
+   {
+    "date": "2026-11-08",
+    "dli": 11.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-09",
+    "dli": 11.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-10",
+    "dli": 11.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-11",
+    "dli": 11.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-12",
+    "dli": 11.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-13",
+    "dli": 11.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-14",
+    "dli": 11.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-15",
+    "dli": 11.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-16",
+    "dli": 11.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-17",
+    "dli": 11.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-18",
+    "dli": 11.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-19",
+    "dli": 11.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-20",
+    "dli": 11.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-21",
+    "dli": 11.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-22",
+    "dli": 11.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-23",
+    "dli": 11.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-24",
+    "dli": 9.84,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-25",
+    "dli": 5.84,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-26",
+    "dli": 5.84,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-27",
+    "dli": 5.84,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-28",
+    "dli": 5.84,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-29",
+    "dli": 5.84,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-30",
+    "dli": 5.84,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-01",
+    "dli": 5.84,
+    "rank": "B"
+   }
+  ],
+  "total": 238.3,
+  "mean": 9.93
+ },
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "author": "寧樹庵 (Yasukian)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0"
+ }
+}

@@ -1,0 +1,401 @@
+{
+ "id": 353,
+ "name": "Rhyncholaeliocattleya Pink Empress '目盛'",
+ "scientific_name": "Rhyncholaeliocattleya Pink Empress '目盛'",
+ "category": "洋ラン",
+ "kind": "カトレアの仲間",
+ "family": "ラン科",
+ "genus": "Rhyncholaeliocattleya 属（人工属）",
+ "origin_region": "園芸交配種（親の属は中南米原産）",
+ "acquired": "2026-04-12",
+ "location": "室内のラン棚（LEDの光）",
+ "pot": "プラ鉢 5号（平鉢）",
+ "substrate": "水苔",
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "カトレアの仲間の交配種のひと鉢。2026年4月に迎え、240日が経つ。花芽やつぼみがあり、開花を待っている。これまでに65件の世話と観察を記録した。",
+  "trivia": [
+   "カトレアの仲間は属どうしの交配ができる。長い属名は、親になった属の名前をつなげたものである。",
+   "カトレアの名は、19世紀の英国の園芸家ウィリアム・カトレイにちなむ。",
+   "ランの種はほこりのように小さく、養分をほとんど持たない。自然界では、菌から栄養をもらって初めて芽を出す。"
+  ]
+ },
+ "current_status": {
+  "origin": "observed",
+  "date": "2026-11-02",
+  "text": "バルブ頂部に二重シースあり、外側の長いシースは淡褐色の紙状に乾いているが、内側に緑色で大きく膨らんだ張りのあるシースを確認（健全）　株元の根茎から新芽1つ、緑色で先端付近に紫褐色の斑点　葉は濃緑で張りあり"
+ },
+ "flowering": {
+  "origin": "observed",
+  "events": [
+   {
+    "date": "2026-09-26",
+    "note": "シースを確認"
+   },
+   {
+    "date": "2026-11-02",
+    "note": "バルブ頂部に二重シースあり、外側の長いシースは淡褐色の紙状に乾いているが、内側に緑色で大きく膨らんだ張りのあるシースを確認（健全）　株元の根茎から新芽1つ、緑色で先端付近に紫褐色の斑点　葉は濃緑で張りあり"
+   }
+  ]
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "events": [
+   {
+    "date": "2026-04-12",
+    "type": "迎え入れ",
+    "note": ""
+   },
+   {
+    "date": "2026-05-07",
+    "type": "観察",
+    "note": "新芽確認"
+   },
+   {
+    "date": "2026-06-24",
+    "type": "観察",
+    "note": "リードバルブ　10ｃｍ"
+   },
+   {
+    "date": "2026-09-26",
+    "type": "観察",
+    "note": "シースを確認"
+   },
+   {
+    "date": "2026-11-02",
+    "type": "観察",
+    "note": "バルブ頂部に二重シースあり、外側の長いシースは淡褐色の紙状に乾いているが、内側に緑色で大きく膨らんだ張りのあるシースを確認（健全）　株元の根茎から新芽1つ、緑色で先端付近に紫褐色の斑点　葉は濃緑で張りあり"
+   }
+  ]
+ },
+ "watering": {
+  "origin": "observed",
+  "window_days": 56,
+  "events": [
+   {
+    "date": "2026-10-14",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-15",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-16",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-17",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-19",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-20",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-21",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-22",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-24",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-25",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-26",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-27",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-31",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-01",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-02",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-03",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-04",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-05",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-06",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-07",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-08",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-09",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-10",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-11",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-12",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-16",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-21",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-25",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-27",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-12-02",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-06",
+    "action": "watered_with_fertilizer"
+   }
+  ],
+  "count_30d": 10,
+  "mean_interval_days_30d": 3.1,
+  "last": "2026-12-06"
+ },
+ "fertilizer": {
+  "origin": "observed",
+  "records": {
+   "liq": [
+    {
+     "a": "2026-07-29",
+     "b": "2026-07-29",
+     "n": 1,
+     "r": 1,
+     "t": "ガビオタ 2000倍＋HB-101 5000倍"
+    },
+    {
+     "a": "2026-09-26",
+     "b": "2026-10-05",
+     "n": 10,
+     "r": 10,
+     "t": "ガビオタ 4000倍＋HB-101 10000倍"
+    },
+    {
+     "a": "2026-10-07",
+     "b": "2026-10-16",
+     "n": 7,
+     "r": 7,
+     "t": "ガビオタ 5000倍＋HB-101 10000倍"
+    },
+    {
+     "a": "2026-10-17",
+     "b": "2026-11-27",
+     "n": 17,
+     "r": 17,
+     "t": "ガビオタ 5000倍＋硫酸マグネシウム 16666倍＋HB-101 10000倍"
+    },
+    {
+     "a": "2026-12-06",
+     "b": "2026-12-06",
+     "n": 1,
+     "r": 1,
+     "t": "OATハウスA処方 0.4倍濃度",
+     "ec": [
+      1178,
+      1178
+     ],
+     "un": 1
+    }
+   ],
+   "ev": [
+    [
+     "2026-04-13",
+     "施肥",
+     "バイオゴールド2粒"
+    ]
+   ],
+   "rule": "3回に1回"
+  }
+ },
+ "ppfd": {
+  "origin": "measured",
+  "date": "2026-11-24",
+  "umol_m2_s": 334.0
+ },
+ "light": {
+  "origin": "derived",
+  "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "unit": "mol/m2/day",
+  "daily": [
+   {
+    "date": "2026-11-08",
+    "dli": 11.5,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-09",
+    "dli": 11.5,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-10",
+    "dli": 11.5,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-11",
+    "dli": 11.5,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-12",
+    "dli": 11.5,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-13",
+    "dli": 11.5,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-14",
+    "dli": 11.5,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-15",
+    "dli": 11.5,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-16",
+    "dli": 11.5,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-17",
+    "dli": 11.5,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-18",
+    "dli": 11.5,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-19",
+    "dli": 11.5,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-20",
+    "dli": 11.5,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-21",
+    "dli": 11.5,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-22",
+    "dli": 11.5,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-23",
+    "dli": 11.5,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-24",
+    "dli": 11.7,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-25",
+    "dli": 14.4,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-26",
+    "dli": 14.4,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-27",
+    "dli": 14.4,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-28",
+    "dli": 14.4,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-29",
+    "dli": 14.4,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-30",
+    "dli": 14.4,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-01",
+    "dli": 14.4,
+    "rank": "B"
+   }
+  ],
+  "total": 297.3,
+  "mean": 12.39
+ },
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "author": "寧樹庵 (Yasukian)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0"
+ }
+}

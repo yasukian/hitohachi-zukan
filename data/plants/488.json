@@ -1,0 +1,267 @@
+{
+ "id": 488,
+ "name": "プチトマト",
+ "category": "そのほか",
+ "kind": "野菜",
+ "acquired": "2026-09-21",
+ "location": "室内のラン棚（LEDの光）",
+ "pot": "駄温鉢 4号",
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "野菜のひと鉢。2026年9月に迎え、78日が経つ。これまでに36件の世話と観察を記録した。",
+  "trivia": null
+ },
+ "current_status": {
+  "origin": "observed",
+  "date": "2026-12-04",
+  "text": "488 の挿し木苗（ミニトマトの剪定枝を水苔で発根中、管理番号なし、棚）を写真で確認。下葉から黄化（葉全体、細かい斑点あり＝ハダニの食害の可能性）、青い実1つと花1つ、生長点は緑"
+ },
+ "flowering": {
+  "origin": "observed",
+  "events": []
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "events": [
+   {
+    "date": "2026-09-21",
+    "type": "迎え入れ",
+    "note": ""
+   },
+   {
+    "date": "2026-10-15",
+    "type": "観察",
+    "note": "全体的に枯れ込んできているが、一部の葉はまだ元気"
+   },
+   {
+    "date": "2026-12-04",
+    "type": "観察",
+    "note": "葉の裏にダニを確認（多数。ダニの付いた葉はぽろっと取れる）"
+   },
+   {
+    "date": "2026-12-04",
+    "type": "観察",
+    "note": "488 の挿し木苗（ミニトマトの剪定枝を水苔で発根中、管理番号なし、棚）を写真で確認。下葉から黄化（葉全体、細かい斑点あり＝ハダニの食害の可能性）、青い実1つと花1つ、生長点は緑"
+   }
+  ]
+ },
+ "watering": {
+  "origin": "observed",
+  "window_days": 56,
+  "events": [
+   {
+    "date": "2026-11-15",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-16",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-17",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-19",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-20",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-21",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-22",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-25",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-26",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-27",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-29",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-02",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-03",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-04",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-12-05",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-12-06",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-12-07",
+    "action": "watered_with_fertilizer"
+   }
+  ],
+  "count_30d": 17,
+  "mean_interval_days_30d": 1.4,
+  "last": "2026-12-07"
+ },
+ "fertilizer": {
+  "origin": "observed",
+  "records": {
+   "liq": [
+    {
+     "a": "2026-11-15",
+     "b": "2026-11-27",
+     "n": 8,
+     "r": 8,
+     "t": "ガビオタ 5000倍＋硫酸マグネシウム 16666倍＋HB-101 10000倍",
+     "h": [
+      "霧吹き",
+      ""
+     ]
+    },
+    {
+     "a": "2026-12-04",
+     "b": "2026-12-07",
+     "n": 4,
+     "r": 4,
+     "t": "OATハウスA処方 0.4倍濃度",
+     "ec": [
+      1062,
+      1392
+     ],
+     "un": 1
+    }
+   ]
+  }
+ },
+ "ppfd": {
+  "origin": "measured",
+  "date": "2026-12-05",
+  "umol_m2_s": 108.6
+ },
+ "light": {
+  "origin": "derived",
+  "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "unit": "mol/m2/day",
+  "daily": [
+   {
+    "date": "2026-11-14",
+    "dli": 4.74,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-15",
+    "dli": 7.36,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-16",
+    "dli": 7.36,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-17",
+    "dli": 7.36,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-18",
+    "dli": 7.36,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-19",
+    "dli": 7.36,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-20",
+    "dli": 7.36,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-21",
+    "dli": 7.36,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-22",
+    "dli": 7.36,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-23",
+    "dli": 7.36,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-24",
+    "dli": 7.36,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-25",
+    "dli": 7.36,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-26",
+    "dli": 7.36,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-27",
+    "dli": 7.36,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-28",
+    "dli": 7.36,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-29",
+    "dli": 7.36,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-30",
+    "dli": 7.36,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-01",
+    "dli": 7.36,
+    "rank": "B"
+   }
+  ],
+  "total": 129.9,
+  "mean": 7.22
+ },
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "author": "寧樹庵 (Yasukian)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0"
+ }
+}

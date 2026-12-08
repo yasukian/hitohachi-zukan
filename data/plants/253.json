@@ -1,0 +1,286 @@
+{
+ "id": 253,
+ "name": "テリミトラ メガカリプトラ",
+ "category": "山野草・球根",
+ "kind": "山野草",
+ "acquired": "2026-01-11",
+ "location": "室内のラン棚（LEDの光）",
+ "pot": "プレステラ90 3号",
+ "substrate": "山野草用土9＋ベラボン細粒1（その場で混合）",
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "山野草のひと鉢。2026年1月に迎え、331日が経つ。これまでに36件の世話と観察を記録した。",
+  "trivia": [
+   "山野草は、野山に咲く姿をそのまま小さな鉢に写して楽しむ園芸である。"
+  ]
+ },
+ "current_status": {
+  "origin": "observed",
+  "date": "2026-12-03",
+  "text": "新芽1本が約6〜7cmに伸びた（12/01 は3cm）　緑で張りあり　表面の山苔は乾いた黄褐色"
+ },
+ "flowering": {
+  "origin": "observed",
+  "events": [
+   {
+    "date": "2026-02-09",
+    "note": "花芽がハッキリと伸びてきた"
+   },
+   {
+    "date": "2026-02-22",
+    "note": "5/8輪開花"
+   },
+   {
+    "date": "2026-02-22",
+    "note": "朝開花して夕方には萼が閉じる"
+   },
+   {
+    "date": "2026-02-23",
+    "note": "8/8輪開花"
+   },
+   {
+    "date": "2026-03-06",
+    "note": "花期終了"
+   }
+  ]
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "events": [
+   {
+    "date": "2026-01-11",
+    "type": "迎え入れ",
+    "note": ""
+   },
+   {
+    "date": "2026-02-09",
+    "type": "観察",
+    "note": "花芽がハッキリと伸びてきた"
+   },
+   {
+    "date": "2026-02-22",
+    "type": "観察",
+    "note": "5/8輪開花"
+   },
+   {
+    "date": "2026-02-22",
+    "type": "観察",
+    "note": "朝開花して夕方には萼が閉じる"
+   },
+   {
+    "date": "2026-02-23",
+    "type": "観察",
+    "note": "8/8輪開花"
+   },
+   {
+    "date": "2026-03-06",
+    "type": "観察",
+    "note": "花期終了"
+   },
+   {
+    "date": "2026-03-21",
+    "type": "観察",
+    "note": "花は終わり"
+   },
+   {
+    "date": "2026-07-11",
+    "type": "鉢上げ",
+    "note": "2球　うち親株1球"
+   },
+   {
+    "date": "2026-11-07",
+    "type": "観察",
+    "note": "乾燥保管中の塊茎　生きた塊茎1個は硬く締まり先端から白緑色の新芽が約3cm伸びる　もう1個は乾いて縮んだ古い塊茎の殻"
+   },
+   {
+    "date": "2026-11-21",
+    "type": "植替え",
+    "note": "プレステラ90（黒）　鉢底は鉢底用土　山野草用土9＋ベラボン細粒1（その場で混合）　表面を山苔で覆う　新芽の伸びた塊茎1個を芽の先が表面に出る深さに植え付け　いったん山野草用土だけで植えた後、ベラボンを混ぜた用土で植え直し　根剪定なし　根洗なし　薬剤なし"
+   },
+   {
+    "date": "2026-11-27",
+    "type": "観察",
+    "note": "新芽発芽　2cm"
+   },
+   {
+    "date": "2026-12-01",
+    "type": "観察",
+    "note": "新芽伸張中　3cm"
+   },
+   {
+    "date": "2026-12-03",
+    "type": "観察",
+    "note": "新芽1本が約6〜7cmに伸びた（12/01 は3cm）　緑で張りあり　表面の山苔は乾いた黄褐色"
+   }
+  ]
+ },
+ "watering": {
+  "origin": "observed",
+  "window_days": 56,
+  "events": [
+   {
+    "date": "2026-11-21",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-22",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-23",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-25",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-26",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-27",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-29",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-02",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-03",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-05",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-12-06",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-12-07",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-12-08",
+    "action": "watered_with_fertilizer"
+   }
+  ],
+  "count_30d": 11,
+  "mean_interval_days_30d": 1.7,
+  "last": "2026-12-08"
+ },
+ "fertilizer": {
+  "origin": "observed",
+  "records": {
+   "liq": [
+    {
+     "a": "2026-12-05",
+     "b": "2026-12-07",
+     "n": 3,
+     "r": 4,
+     "t": "OATハウスA処方 0.4倍濃度",
+     "ec": [
+      1062,
+      1184
+     ],
+     "un": 1
+    },
+    {
+     "a": "2026-12-08",
+     "b": "2026-12-08",
+     "n": 1,
+     "r": 1,
+     "t": "OATハウスA処方 1/5濃度",
+     "ec": [
+      639,
+      639
+     ],
+     "un": 1
+    }
+   ]
+  }
+ },
+ "ppfd": {
+  "origin": "measured",
+  "date": "2026-12-05",
+  "umol_m2_s": 313.0
+ },
+ "light": {
+  "origin": "derived",
+  "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "unit": "mol/m2/day",
+  "daily": [
+   {
+    "date": "2026-11-21",
+    "dli": 0.06,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-22",
+    "dli": 3.7,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-23",
+    "dli": 3.7,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-24",
+    "dli": 3.7,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-25",
+    "dli": 3.7,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-26",
+    "dli": 3.7,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-27",
+    "dli": 3.7,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-28",
+    "dli": 3.7,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-29",
+    "dli": 3.7,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-30",
+    "dli": 3.7,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-01",
+    "dli": 3.7,
+    "rank": "B"
+   }
+  ],
+  "total": 37.1,
+  "mean": 3.37
+ },
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "author": "寧樹庵 (Yasukian)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0"
+ }
+}

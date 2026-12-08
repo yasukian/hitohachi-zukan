@@ -1,0 +1,233 @@
+{
+ "id": 183,
+ "name": "クサソテツ",
+ "category": "そのほか",
+ "kind": "シダ",
+ "acquired": "2025-11-01",
+ "location": "庭の盆栽棚",
+ "pot": "プレステラ90 2.5号",
+ "substrate": "雑木用土",
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "シダのひと鉢。2025年11月に迎え、402日が経つ。これまでに20件の世話と観察を記録した。",
+  "trivia": null
+ },
+ "current_status": {
+  "origin": "observed",
+  "date": "2026-05-08",
+  "text": "2025.12に植替え後、枝が全て折れて、その後発芽したが、成長がなかった。解除前確認で枝が緑色であったため、様子を見ることに"
+ },
+ "flowering": {
+  "origin": "observed",
+  "events": []
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "events": [
+   {
+    "date": "2025-11-01",
+    "type": "迎え入れ",
+    "note": ""
+   },
+   {
+    "date": "2025-12-07",
+    "type": "植替え",
+    "note": "雑木用土　鉢底は鉢底用土　プリステラ90黒　根剪定なし、根洗あり"
+   },
+   {
+    "date": "2025-12-25",
+    "type": "観察",
+    "note": "新芽1本確認"
+   },
+   {
+    "date": "2026-03-21",
+    "type": "観察",
+    "note": "シダ棚管理"
+   },
+   {
+    "date": "2026-05-08",
+    "type": "観察",
+    "note": "2025.12に植替え後、枝が全て折れて、その後発芽したが、成長がなかった。解除前確認で枝が緑色であったため、様子を見ることに"
+   }
+  ]
+ },
+ "watering": {
+  "origin": "observed",
+  "window_days": 56,
+  "events": [
+   {
+    "date": "2026-11-16",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-18",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-19",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-20",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-21",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-23",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-26",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-27",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-30",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-01",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-05",
+    "action": "watered_with_fertilizer"
+   }
+  ],
+  "count_30d": 11,
+  "mean_interval_days_30d": 1.9,
+  "last": "2026-12-05"
+ },
+ "fertilizer": {
+  "origin": "observed",
+  "records": {
+   "liq": [
+    {
+     "a": "2026-12-05",
+     "b": "2026-12-05",
+     "n": 1,
+     "r": 1,
+     "t": "OATハウスA処方 0.4倍濃度",
+     "ec": [
+      1184,
+      1184
+     ],
+     "un": 1
+    }
+   ]
+  }
+ },
+ "light": {
+  "origin": "derived",
+  "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "unit": "mol/m2/day",
+  "daily": [
+   {
+    "date": "2026-11-14",
+    "dli": 0.57,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-15",
+    "dli": 0.15,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-16",
+    "dli": 1.17,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-17",
+    "dli": 0.15,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-18",
+    "dli": 1.0,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-19",
+    "dli": 1.09,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-20",
+    "dli": 1.11,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-21",
+    "dli": 1.1,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-22",
+    "dli": 1.0,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-23",
+    "dli": 1.05,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-24",
+    "dli": 0.33,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-25",
+    "dli": 1.04,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-26",
+    "dli": 0.96,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-27",
+    "dli": 1.09,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-28",
+    "dli": 0.37,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-29",
+    "dli": 0.8,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-30",
+    "dli": 0.98,
+    "rank": "C"
+   },
+   {
+    "date": "2026-12-01",
+    "dli": 0.88,
+    "rank": "C"
+   }
+  ],
+  "total": 14.8,
+  "mean": 0.82
+ },
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "author": "寧樹庵 (Yasukian)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0"
+ }
+}

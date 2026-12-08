@@ -1,0 +1,299 @@
+{
+ "id": 4,
+ "name": "五つ葉アケビ",
+ "category": "雑木・花もの",
+ "kind": "雑木",
+ "family": "アケビ科",
+ "genus": "アケビ属",
+ "origin_region": "日本、東アジア",
+ "acquired": "2025-06-08",
+ "location": "庭の盆栽棚",
+ "pot": "化粧鉢 2.5号（平鉢）",
+ "substrate": "雑木用土",
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "雑木のひと鉢。2025年6月に迎え、548日が経つ。ふるさとは日本、東アジア。これまでに33件の世話と観察を記録した。",
+  "trivia": [
+   "熟すと実が縦に割れる。「開け実」がなまってアケビになったといわれる。",
+   "雑木盆栽は、芽吹き、新緑、紅葉、葉を落とした冬木立と、四季の移ろいを一鉢で味わう。"
+  ]
+ },
+ "current_status": {
+  "origin": "observed",
+  "date": "2026-03-21",
+  "text": "前年葉残る　発芽あり"
+ },
+ "flowering": {
+  "origin": "observed",
+  "events": []
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "events": [
+   {
+    "date": "2025-06-08",
+    "type": "迎え入れ",
+    "note": ""
+   },
+   {
+    "date": "2025-07-09",
+    "type": "観察",
+    "note": "落実"
+   },
+   {
+    "date": "2025-09-26",
+    "type": "観察",
+    "note": "新芽・新葉複数確認、実が大きくなる"
+   },
+   {
+    "date": "2025-10-21",
+    "type": "ムロ入れ",
+    "note": "ムロ1号（種まきカバー51型＋育苗箱51型）"
+   },
+   {
+    "date": "2025-11-17",
+    "type": "展示",
+    "note": "自宅の外での展示のため移動・展示（11/21まで）"
+   },
+   {
+    "date": "2026-03-01",
+    "type": "観察",
+    "note": "若葉多数"
+   },
+   {
+    "date": "2026-03-21",
+    "type": "観察",
+    "note": "前年葉残る　発芽あり"
+   },
+   {
+    "date": "2026-07-05",
+    "type": "剪定",
+    "note": "枯葉の除去　徒長枝の除去"
+   },
+   {
+    "date": "2026-07-05",
+    "type": "剪定",
+    "note": "枯葉の除去　雑草の除去"
+   }
+  ]
+ },
+ "watering": {
+  "origin": "observed",
+  "window_days": 56,
+  "events": [
+   {
+    "date": "2026-11-12",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-16",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-18",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-19",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-20",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-21",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-23",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-25",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-26",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-27",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-30",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-01",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-05",
+    "action": "watered_with_fertilizer"
+   }
+  ],
+  "count_30d": 13,
+  "mean_interval_days_30d": 1.9,
+  "last": "2026-12-05"
+ },
+ "fertilizer": {
+  "origin": "observed",
+  "records": {
+   "liq": [
+    {
+     "a": "2026-12-05",
+     "b": "2026-12-05",
+     "n": 1,
+     "r": 1,
+     "t": "OATハウスA処方 0.4倍濃度",
+     "ec": [
+      1184,
+      1184
+     ],
+     "un": 1
+    }
+   ],
+   "ev": [
+    [
+     "2025-06-15",
+     "施肥",
+     "固形肥料まるやま1号"
+    ],
+    [
+     "2025-07-10",
+     "施肥",
+     "プロミック　草花・鉢花用"
+    ],
+    [
+     "2025-07-24",
+     "施肥解除",
+     "花芽分化期につき施肥解除"
+    ],
+    [
+     "2026-04-04",
+     "施肥",
+     "バイオゴールド　1個"
+    ],
+    [
+     "2026-04-13",
+     "施肥",
+     "バイオゴールド　3個"
+    ],
+    [
+     "2026-06-14",
+     "施肥交換",
+     ""
+    ]
+   ]
+  }
+ },
+ "light": {
+  "origin": "derived",
+  "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "unit": "mol/m2/day",
+  "daily": [
+   {
+    "date": "2026-11-14",
+    "dli": 1.27,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-15",
+    "dli": 0.33,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-16",
+    "dli": 2.74,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-17",
+    "dli": 0.83,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-18",
+    "dli": 5.73,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-19",
+    "dli": 6.25,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-20",
+    "dli": 6.37,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-21",
+    "dli": 6.27,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-22",
+    "dli": 5.67,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-23",
+    "dli": 2.39,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-24",
+    "dli": 0.76,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-25",
+    "dli": 2.37,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-26",
+    "dli": 2.19,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-27",
+    "dli": 2.5,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-28",
+    "dli": 0.84,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-29",
+    "dli": 1.82,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-30",
+    "dli": 2.23,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-01",
+    "dli": 2.05,
+    "rank": "B"
+   }
+  ],
+  "total": 52.6,
+  "mean": 2.92
+ },
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "author": "寧樹庵 (Yasukian)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0"
+ }
+}

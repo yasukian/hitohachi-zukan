@@ -1,0 +1,419 @@
+{
+ "id": 348,
+ "name": "Den. aphyllum (=Pierardi) 板付け",
+ "category": "洋ラン",
+ "kind": "デンドロビウム",
+ "family": "ラン科",
+ "acquired": "2026-04-10",
+ "location": "室内のラン棚（吊り下げ）",
+ "substrate": "板付け（土なし）",
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "デンドロビウムのひと鉢。2026年4月に迎え、242日が経つ。これまでに146件の世話と観察を記録した。",
+  "trivia": [
+   "ランの種はほこりのように小さく、養分をほとんど持たない。自然界では、菌から栄養をもらって初めて芽を出す。"
+  ]
+ },
+ "current_status": {
+  "origin": "observed",
+  "date": "2026-05-07",
+  "text": "新芽が順調に育成中"
+ },
+ "flowering": {
+  "origin": "observed",
+  "events": [
+   {
+    "date": "2026-04-12",
+    "note": "17輪開花中"
+   },
+   {
+    "date": "2026-04-23",
+    "note": "花期終了　高芽が残る"
+   }
+  ]
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "events": [
+   {
+    "date": "2026-04-10",
+    "type": "迎え入れ",
+    "note": ""
+   },
+   {
+    "date": "2026-04-12",
+    "type": "観察",
+    "note": "17輪開花中"
+   },
+   {
+    "date": "2026-04-23",
+    "type": "観察",
+    "note": "花期終了　高芽が残る"
+   },
+   {
+    "date": "2026-05-07",
+    "type": "観察",
+    "note": "新芽が順調に育成中"
+   }
+  ]
+ },
+ "watering": {
+  "origin": "observed",
+  "window_days": 56,
+  "events": [
+   {
+    "date": "2026-10-15",
+    "action": "misted"
+   },
+   {
+    "date": "2026-10-16",
+    "action": "misted"
+   },
+   {
+    "date": "2026-10-17",
+    "action": "misted"
+   },
+   {
+    "date": "2026-10-19",
+    "action": "misted"
+   },
+   {
+    "date": "2026-10-20",
+    "action": "misted"
+   },
+   {
+    "date": "2026-10-21",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-22",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-04",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-05",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-06",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-07",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-08",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-09",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-10",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-11",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-12",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-13",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-14",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-15",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-16",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-17",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-18",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-19",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-20",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-21",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-22",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-24",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-25",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-26",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-27",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-29",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-30",
+    "action": "misted"
+   },
+   {
+    "date": "2026-12-01",
+    "action": "misted"
+   },
+   {
+    "date": "2026-12-02",
+    "action": "misted"
+   },
+   {
+    "date": "2026-12-03",
+    "action": "misted"
+   }
+  ],
+  "count_30d": 11,
+  "mean_interval_days_30d": 2.1,
+  "last": "2026-11-29"
+ },
+ "fertilizer": {
+  "origin": "observed",
+  "records": {
+   "liq": [
+    {
+     "a": "2026-06-10",
+     "b": "2026-09-12",
+     "n": 42,
+     "r": 42,
+     "t": "ガビオタ 4000倍＋HB-101 10000倍",
+     "h": [
+      "霧吹き",
+      ""
+     ]
+    },
+    {
+     "a": "2026-06-12",
+     "b": "2026-06-13",
+     "n": 2,
+     "r": 2,
+     "t": "ガビオタneo 4000倍",
+     "h": [
+      "霧吹き"
+     ]
+    },
+    {
+     "a": "2026-06-21",
+     "b": "2026-06-21",
+     "n": 1,
+     "r": 1,
+     "t": "ガビオタ 2000倍＋HB-101 5000倍"
+    },
+    {
+     "a": "2026-06-28",
+     "b": "2026-06-28",
+     "n": 1,
+     "r": 1,
+     "t": "ガビオタ 2000倍＋HB-101 10000倍"
+    },
+    {
+     "a": "2026-07-03",
+     "b": "2026-07-03",
+     "n": 1,
+     "r": 1,
+     "t": "ガビオタ 4000倍＋HB-101 10000倍＋リキダス 1000倍"
+    },
+    {
+     "a": "2026-07-23",
+     "b": "2026-08-09",
+     "n": 2,
+     "r": 2,
+     "t": "ガビオタ 2000倍＋HB-101 5000倍"
+    },
+    {
+     "a": "2026-11-05",
+     "b": "2026-11-27",
+     "n": 18,
+     "r": 19,
+     "t": "ガビオタ 5000倍＋硫酸マグネシウム 16666倍＋HB-101 10000倍"
+    }
+   ],
+   "nn": [
+    "2026-06-26",
+    "2026-06-26",
+    1
+   ]
+  }
+ },
+ "ppfd": {
+  "origin": "measured",
+  "date": "2026-12-03",
+  "umol_m2_s": 451.0
+ },
+ "light": {
+  "origin": "derived",
+  "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "unit": "mol/m2/day",
+  "daily": [
+   {
+    "date": "2026-11-08",
+    "dli": 0.61,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-09",
+    "dli": 0.61,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-10",
+    "dli": 0.61,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-11",
+    "dli": 0.61,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-12",
+    "dli": 0.61,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-13",
+    "dli": 0.61,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-14",
+    "dli": 0.61,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-15",
+    "dli": 0.61,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-16",
+    "dli": 0.61,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-17",
+    "dli": 0.61,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-18",
+    "dli": 0.61,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-19",
+    "dli": 0.61,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-20",
+    "dli": 0.61,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-21",
+    "dli": 0.61,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-22",
+    "dli": 0.61,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-23",
+    "dli": 0.61,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-24",
+    "dli": 0.61,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-25",
+    "dli": 0.61,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-26",
+    "dli": 0.61,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-27",
+    "dli": 0.61,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-28",
+    "dli": 0.61,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-29",
+    "dli": 0.61,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-30",
+    "dli": 0.61,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-01",
+    "dli": 0.61,
+    "rank": "B"
+   }
+  ],
+  "total": 14.5,
+  "mean": 0.61
+ },
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "author": "寧樹庵 (Yasukian)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0"
+ }
+}

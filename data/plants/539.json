@@ -1,0 +1,171 @@
+{
+ "id": 539,
+ "name": "Phalaenopsis Champion Vivi #2",
+ "scientific_name": "Phalaenopsis Champion Vivi #2",
+ "category": "洋ラン",
+ "kind": "胡蝶蘭",
+ "family": "ラン科",
+ "genus": "Phalaenopsis 属",
+ "origin_region": "東南アジアの熱帯（原種の自生地）",
+ "acquired": "2026-11-23",
+ "location": "室内のラン棚（LEDの光）",
+ "pot": "ポリポット 2.5号（長鉢）",
+ "substrate": "水苔",
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "胡蝶蘭の交配種のひと鉢。2026年11月に迎え、15日が経つ。ふるさとは東南アジアの熱帯（原種の自生地）。花芽やつぼみがあり、開花を待っている。これまでに13件の世話と観察を記録した。",
+  "trivia": [
+   "学名ファレノプシスは、ギリシャ語で「蛾に似たもの」の意味。和名は蝶に、学名は蛾に見立てている。",
+   "胡蝶蘭は夜に気孔を開いて二酸化炭素を取り込み、昼は閉じて水分を守る。乾いた樹上で暮らすための工夫である。",
+   "ランの種はほこりのように小さく、養分をほとんど持たない。自然界では、菌から栄養をもらって初めて芽を出す。"
+  ]
+ },
+ "current_status": {
+  "origin": "observed",
+  "date": "2026-11-23",
+  "text": "葉11枚（実測）　最長葉15cm（実測）　花茎1本・長さ11.5cm（実測）・節2・先端に小さな蕾　葉張り約22cm・草丈（鉢縁〜最上葉先）約15cm（写真推定、誤差±15%程度）　古い葉の表面に白っぽい斑状の跡　最下葉1枚は細く黄緑色　鉢は上端径8cm・下端径5.5cm・高さ8.7cm（実測）"
+ },
+ "flowering": {
+  "origin": "observed",
+  "events": [
+   {
+    "date": "2026-11-23",
+    "note": "葉11枚（実測）　最長葉15cm（実測）　花茎1本・長さ11.5cm（実測）・節2・先端に小さな蕾　葉張り約22cm・草丈（鉢縁〜最上葉先）約15cm（写真推定、誤差±15%程度）　古い葉の表面に白っぽい斑状の跡　最下葉1枚は細く黄緑色　鉢…"
+   }
+  ]
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "events": [
+   {
+    "date": "2026-11-23",
+    "type": "迎え入れ",
+    "note": ""
+   },
+   {
+    "date": "2026-11-23",
+    "type": "観察",
+    "note": "葉11枚（実測）　最長葉15cm（実測）　花茎1本・長さ11.5cm（実測）・節2・先端に小さな蕾　葉張り約22cm・草丈（鉢縁〜最上葉先）約15cm（写真推定、誤差±15%程度）　古い葉の表面に白っぽい斑状の跡　最下葉1枚は細く黄緑色　鉢は上端径8cm・下端径5.5cm・高さ8.7cm（実測）"
+   }
+  ]
+ },
+ "watering": {
+  "origin": "observed",
+  "window_days": 56,
+  "events": [
+   {
+    "date": "2026-11-23",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-27",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-02",
+    "action": "watered"
+   }
+  ],
+  "count_30d": 3,
+  "mean_interval_days_30d": 4.5,
+  "last": "2026-12-02"
+ },
+ "fertilizer": {
+  "origin": "observed",
+  "records": {
+   "rule": "3回に1回"
+  }
+ },
+ "pot_weight": {
+  "origin": "measured",
+  "unit": "g",
+  "records": [
+   {
+    "date": "2026-11-25",
+    "time": "02:40",
+    "grams": 215,
+    "note": "測定"
+   },
+   {
+    "date": "2026-11-26",
+    "time": "01:05",
+    "grams": 201,
+    "note": "測定"
+   },
+   {
+    "date": "2026-12-05",
+    "time": "00:37",
+    "grams": 189,
+    "note": "測定"
+   },
+   {
+    "date": "2026-12-06",
+    "time": "02:27",
+    "grams": 177,
+    "note": "測定"
+   }
+  ]
+ },
+ "ppfd": {
+  "origin": "measured",
+  "date": "2026-11-24",
+  "umol_m2_s": 180.0
+ },
+ "light": {
+  "origin": "derived",
+  "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "unit": "mol/m2/day",
+  "daily": [
+   {
+    "date": "2026-11-24",
+    "dli": 2.3,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-25",
+    "dli": 9.82,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-26",
+    "dli": 9.82,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-27",
+    "dli": 9.82,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-28",
+    "dli": 9.82,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-29",
+    "dli": 9.82,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-30",
+    "dli": 9.82,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-01",
+    "dli": 9.82,
+    "rank": "B"
+   }
+  ],
+  "total": 71.0,
+  "mean": 8.88
+ },
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "author": "寧樹庵 (Yasukian)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0"
+ }
+}

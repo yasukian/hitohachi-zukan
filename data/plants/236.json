@@ -1,0 +1,250 @@
+{
+ "id": 236,
+ "name": "カンアオイ",
+ "category": "山野草・球根",
+ "kind": "雑木",
+ "acquired": "2025-12-26",
+ "location": "2階ベランダの棚",
+ "pot": "化粧鉢 3.5号（長鉢）",
+ "substrate": "雑木用土",
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "雑木のひと鉢。2025年12月に迎え、347日が経つ。これまでに30件の世話と観察を記録した。",
+  "trivia": [
+   "山野草は、野山に咲く姿をそのまま小さな鉢に写して楽しむ園芸である。"
+  ]
+ },
+ "current_status": {
+  "origin": "observed",
+  "date": "2026-03-21",
+  "text": "一部枯れてきているが、新芽もある"
+ },
+ "flowering": {
+  "origin": "observed",
+  "events": []
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "events": [
+   {
+    "date": "2025-12-26",
+    "type": "迎え入れ",
+    "note": ""
+   },
+   {
+    "date": "2025-12-31",
+    "type": "植替え",
+    "note": "用土は雑木用土　鉢底は鉢底用土＋日向砂（中）　プラ鉢ボタニープレーン3号　根洗なし　根剪定なし"
+   },
+   {
+    "date": "2026-03-21",
+    "type": "観察",
+    "note": "一部枯れてきているが、新芽もある"
+   },
+   {
+    "date": "2026-06-12",
+    "type": "剪定",
+    "note": "枯葉の除去"
+   }
+  ]
+ },
+ "watering": {
+  "origin": "observed",
+  "window_days": 56,
+  "events": [
+   {
+    "date": "2026-11-12",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-18",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-19",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-20",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-21",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-23",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-25",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-26",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-27",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-30",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-01",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-02",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-05",
+    "action": "watered_with_fertilizer"
+   }
+  ],
+  "count_30d": 13,
+  "mean_interval_days_30d": 1.9,
+  "last": "2026-12-05"
+ },
+ "fertilizer": {
+  "origin": "observed",
+  "records": {
+   "liq": [
+    {
+     "a": "2026-12-05",
+     "b": "2026-12-05",
+     "n": 1,
+     "r": 1,
+     "t": "OATハウスA処方 0.4倍濃度",
+     "ec": [
+      1184,
+      1184
+     ],
+     "un": 1
+    }
+   ],
+   "ev": [
+    [
+     "2026-04-04",
+     "施肥",
+     "東商　超発酵油かす　おまかせ　小粒1個"
+    ],
+    [
+     "2026-04-13",
+     "施肥",
+     "東商　超発酵油かす　おまかせ　小粒2個"
+    ]
+   ]
+  }
+ },
+ "light": {
+  "origin": "derived",
+  "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "unit": "mol/m2/day",
+  "daily": [
+   {
+    "date": "2026-11-14",
+    "dli": 0.57,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-15",
+    "dli": 0.19,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-16",
+    "dli": 1.51,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-17",
+    "dli": 0.19,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-18",
+    "dli": 1.29,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-19",
+    "dli": 1.41,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-20",
+    "dli": 1.43,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-21",
+    "dli": 1.41,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-22",
+    "dli": 1.29,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-23",
+    "dli": 1.34,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-24",
+    "dli": 0.43,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-25",
+    "dli": 1.56,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-26",
+    "dli": 17.4,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-27",
+    "dli": 19.8,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-28",
+    "dli": 6.66,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-29",
+    "dli": 14.4,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-30",
+    "dli": 17.7,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-01",
+    "dli": 17.5,
+    "rank": "B"
+   }
+  ],
+  "total": 106.1,
+  "mean": 5.9
+ },
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "author": "寧樹庵 (Yasukian)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0"
+ }
+}

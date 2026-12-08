@@ -1,0 +1,611 @@
+{
+ "name": "hitohachi-zukan",
+ "title": "ひと鉢図鑑 Hitohachi Zukan — orchid & bonsai growing records",
+ "version": "2026-12-08",
+ "description": "東京の個人宅で育てているラン・盆栽約500鉢の実測・実記録データ。灌水・施肥・植替え・開花の記録、置き場ごとの温湿度、推定DLI。 Real-world records (not AI-generated) of ~500 potted orchids and bonsai grown at a home in Tokyo: watering, fertilizer, repotting, flowering, daily temperature/humidity per location and estimated daily light integral. Introductory texts marked ai_written were written by Claude.",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "Creative Commons Attribution 4.0 (numeric data / 数値データ)"
+  },
+  {
+   "name": "CC-BY-SA-4.0",
+   "path": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 (texts and photos / 文章・写真)"
+  }
+ ],
+ "contributors": [
+  {
+   "title": "寧樹庵 (Yasukian)",
+   "role": "author"
+  }
+ ],
+ "keywords": [
+  "orchid",
+  "bonsai",
+  "cyber-physical system",
+  "plant cultivation",
+  "watering",
+  "DLI",
+  "temperature",
+  "humidity",
+  "ラン",
+  "盆栽"
+ ],
+ "created": "2026-12-08T14:49:15+09:00",
+ "citation": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+ "provenance": {
+  "origin_values": {
+   "measured": "計器の実測",
+   "observed": "本人の観察・作業の記録",
+   "derived": "実測からの計算値",
+   "ai_written": "Claude が書いた文"
+  },
+  "instruments": [
+   "SwitchBot 温湿度計（置き場ごと）",
+   "DANOPLUS 照度計（DLI 推定の元）",
+   "電子はかり（鉢の重さ）"
+  ],
+  "weather": "気象庁 東京の天気概況",
+  "process": "記録Excel（正本）→ 図鑑の作り直しの道具（build2.py・env.py）→ 本スクリプトで公開用に書き出し"
+ },
+ "resources": [
+  {
+   "name": "plants",
+   "path": "plants.csv",
+   "format": "csv",
+   "origin": "observed",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0"
+    }
+   ],
+   "description": "個体の一覧 / list of plants (one row per pot)",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string",
+      "description": "id"
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "name"
+     },
+     {
+      "name": "scientific_name",
+      "type": "string",
+      "description": "scientific_name"
+     },
+     {
+      "name": "category",
+      "type": "string",
+      "description": "category"
+     },
+     {
+      "name": "kind",
+      "type": "string",
+      "description": "kind"
+     },
+     {
+      "name": "family",
+      "type": "string",
+      "description": "family"
+     },
+     {
+      "name": "genus",
+      "type": "string",
+      "description": "genus"
+     },
+     {
+      "name": "acquired",
+      "type": "string",
+      "description": "acquired"
+     },
+     {
+      "name": "location",
+      "type": "string",
+      "description": "location"
+     },
+     {
+      "name": "pot",
+      "type": "string",
+      "description": "pot"
+     },
+     {
+      "name": "substrate",
+      "type": "string",
+      "description": "substrate"
+     },
+     {
+      "name": "watering_count_30d",
+      "type": "string",
+      "description": "watering_count_30d"
+     },
+     {
+      "name": "mean_watering_interval_days",
+      "type": "string",
+      "description": "mean_watering_interval_days"
+     },
+     {
+      "name": "last_watered",
+      "type": "string",
+      "description": "last_watered"
+     }
+    ]
+   },
+   "hash": "sha256:5d680d695bc577a41327ae4c1c8dde2277cbeb4ac42a1c3ab562021ff02e15ae"
+  },
+  {
+   "name": "reference-dli-weather",
+   "path": "environment/reference_dli_weather.csv",
+   "format": "csv",
+   "origin": "derived",
+   "description": "基準の日DLI（DANOPLUS の実測から推定）と気象庁の東京の天気概況",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0"
+    }
+   ],
+   "hash": "sha256:23d630919f6d1802260ec67880b2d60191e37af4b2a2471b66c3d9416db97a22"
+  },
+  {
+   "name": "environment-a",
+   "path": "environment/site_a.csv",
+   "format": "csv",
+   "origin": "measured",
+   "description": "室内のラン棚（床の上） の日別の気温・湿度（SwitchBot 温湿度計の記録を日ごとに集計） / daily temperature & humidity",
+   "instrument": "SwitchBot 温湿度計",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "date",
+      "type": "date",
+      "description": "日付 (JST)"
+     },
+     {
+      "name": "t_min_c",
+      "type": "number",
+      "description": "日最低気温",
+      "unit": "°C"
+     },
+     {
+      "name": "t_max_c",
+      "type": "number",
+      "description": "日最高気温",
+      "unit": "°C"
+     },
+     {
+      "name": "t_mean_c",
+      "type": "number",
+      "description": "日平均気温",
+      "unit": "°C"
+     },
+     {
+      "name": "rh_min_pct",
+      "type": "integer",
+      "description": "日最低湿度",
+      "unit": "%"
+     },
+     {
+      "name": "rh_max_pct",
+      "type": "integer",
+      "description": "日最高湿度",
+      "unit": "%"
+     },
+     {
+      "name": "rh_mean_pct",
+      "type": "integer",
+      "description": "日平均湿度",
+      "unit": "%"
+     },
+     {
+      "name": "t_day_mean_c",
+      "type": "number",
+      "description": "6〜18時の平均気温",
+      "unit": "°C"
+     },
+     {
+      "name": "t_night_mean_c",
+      "type": "number",
+      "description": "18〜6時の平均気温",
+      "unit": "°C"
+     },
+     {
+      "name": "full_day_coverage",
+      "type": "integer",
+      "description": "22時間以上記録がある日は1"
+     }
+    ]
+   },
+   "hash": "sha256:ca8e9aa0a8d9b7714db5a0d45cd07e0ea61fa4ca86bb2d063c2b77889efd3f46"
+  },
+  {
+   "name": "environment-b",
+   "path": "environment/site_b.csv",
+   "format": "csv",
+   "origin": "measured",
+   "description": "室内のラン棚（床から約160cmの高さ） の日別の気温・湿度（SwitchBot 温湿度計の記録を日ごとに集計） / daily temperature & humidity",
+   "instrument": "SwitchBot 温湿度計",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "date",
+      "type": "date",
+      "description": "日付 (JST)"
+     },
+     {
+      "name": "t_min_c",
+      "type": "number",
+      "description": "日最低気温",
+      "unit": "°C"
+     },
+     {
+      "name": "t_max_c",
+      "type": "number",
+      "description": "日最高気温",
+      "unit": "°C"
+     },
+     {
+      "name": "t_mean_c",
+      "type": "number",
+      "description": "日平均気温",
+      "unit": "°C"
+     },
+     {
+      "name": "rh_min_pct",
+      "type": "integer",
+      "description": "日最低湿度",
+      "unit": "%"
+     },
+     {
+      "name": "rh_max_pct",
+      "type": "integer",
+      "description": "日最高湿度",
+      "unit": "%"
+     },
+     {
+      "name": "rh_mean_pct",
+      "type": "integer",
+      "description": "日平均湿度",
+      "unit": "%"
+     },
+     {
+      "name": "t_day_mean_c",
+      "type": "number",
+      "description": "6〜18時の平均気温",
+      "unit": "°C"
+     },
+     {
+      "name": "t_night_mean_c",
+      "type": "number",
+      "description": "18〜6時の平均気温",
+      "unit": "°C"
+     },
+     {
+      "name": "full_day_coverage",
+      "type": "integer",
+      "description": "22時間以上記録がある日は1"
+     }
+    ]
+   },
+   "hash": "sha256:124ecc20298f16773c6d71edf873fe78d03f52b9bbc19376a212a13737bfc128"
+  },
+  {
+   "name": "environment-c",
+   "path": "environment/site_c.csv",
+   "format": "csv",
+   "origin": "measured",
+   "description": "庭の盆栽棚のあいだ の日別の気温・湿度（SwitchBot 温湿度計の記録を日ごとに集計） / daily temperature & humidity",
+   "instrument": "SwitchBot 温湿度計",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "date",
+      "type": "date",
+      "description": "日付 (JST)"
+     },
+     {
+      "name": "t_min_c",
+      "type": "number",
+      "description": "日最低気温",
+      "unit": "°C"
+     },
+     {
+      "name": "t_max_c",
+      "type": "number",
+      "description": "日最高気温",
+      "unit": "°C"
+     },
+     {
+      "name": "t_mean_c",
+      "type": "number",
+      "description": "日平均気温",
+      "unit": "°C"
+     },
+     {
+      "name": "rh_min_pct",
+      "type": "integer",
+      "description": "日最低湿度",
+      "unit": "%"
+     },
+     {
+      "name": "rh_max_pct",
+      "type": "integer",
+      "description": "日最高湿度",
+      "unit": "%"
+     },
+     {
+      "name": "rh_mean_pct",
+      "type": "integer",
+      "description": "日平均湿度",
+      "unit": "%"
+     },
+     {
+      "name": "t_day_mean_c",
+      "type": "number",
+      "description": "6〜18時の平均気温",
+      "unit": "°C"
+     },
+     {
+      "name": "t_night_mean_c",
+      "type": "number",
+      "description": "18〜6時の平均気温",
+      "unit": "°C"
+     },
+     {
+      "name": "full_day_coverage",
+      "type": "integer",
+      "description": "22時間以上記録がある日は1"
+     }
+    ]
+   },
+   "hash": "sha256:4c5f1e7c2f1ba744ee533e9d5759012c69db6b86cb02093825b3b3ea220d5b8e"
+  },
+  {
+   "name": "environment-d",
+   "path": "environment/site_d.csv",
+   "format": "csv",
+   "origin": "measured",
+   "description": "庭の簡易温室（ビニールの覆いの中） の日別の気温・湿度（SwitchBot 温湿度計の記録を日ごとに集計） / daily temperature & humidity",
+   "instrument": "SwitchBot 温湿度計",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "date",
+      "type": "date",
+      "description": "日付 (JST)"
+     },
+     {
+      "name": "t_min_c",
+      "type": "number",
+      "description": "日最低気温",
+      "unit": "°C"
+     },
+     {
+      "name": "t_max_c",
+      "type": "number",
+      "description": "日最高気温",
+      "unit": "°C"
+     },
+     {
+      "name": "t_mean_c",
+      "type": "number",
+      "description": "日平均気温",
+      "unit": "°C"
+     },
+     {
+      "name": "rh_min_pct",
+      "type": "integer",
+      "description": "日最低湿度",
+      "unit": "%"
+     },
+     {
+      "name": "rh_max_pct",
+      "type": "integer",
+      "description": "日最高湿度",
+      "unit": "%"
+     },
+     {
+      "name": "rh_mean_pct",
+      "type": "integer",
+      "description": "日平均湿度",
+      "unit": "%"
+     },
+     {
+      "name": "t_day_mean_c",
+      "type": "number",
+      "description": "6〜18時の平均気温",
+      "unit": "°C"
+     },
+     {
+      "name": "t_night_mean_c",
+      "type": "number",
+      "description": "18〜6時の平均気温",
+      "unit": "°C"
+     },
+     {
+      "name": "full_day_coverage",
+      "type": "integer",
+      "description": "22時間以上記録がある日は1"
+     }
+    ]
+   },
+   "hash": "sha256:d4a43470a0c3af8edec10b41d8b0fc26d052c054ed92e17ed55f1c8fe6f4bfbf"
+  },
+  {
+   "name": "environment-e",
+   "path": "environment/site_e.csv",
+   "format": "csv",
+   "origin": "measured",
+   "description": "2階ベランダの棚 の日別の気温・湿度（SwitchBot 温湿度計の記録を日ごとに集計） / daily temperature & humidity",
+   "instrument": "SwitchBot 温湿度計",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "date",
+      "type": "date",
+      "description": "日付 (JST)"
+     },
+     {
+      "name": "t_min_c",
+      "type": "number",
+      "description": "日最低気温",
+      "unit": "°C"
+     },
+     {
+      "name": "t_max_c",
+      "type": "number",
+      "description": "日最高気温",
+      "unit": "°C"
+     },
+     {
+      "name": "t_mean_c",
+      "type": "number",
+      "description": "日平均気温",
+      "unit": "°C"
+     },
+     {
+      "name": "rh_min_pct",
+      "type": "integer",
+      "description": "日最低湿度",
+      "unit": "%"
+     },
+     {
+      "name": "rh_max_pct",
+      "type": "integer",
+      "description": "日最高湿度",
+      "unit": "%"
+     },
+     {
+      "name": "rh_mean_pct",
+      "type": "integer",
+      "description": "日平均湿度",
+      "unit": "%"
+     },
+     {
+      "name": "t_day_mean_c",
+      "type": "number",
+      "description": "6〜18時の平均気温",
+      "unit": "°C"
+     },
+     {
+      "name": "t_night_mean_c",
+      "type": "number",
+      "description": "18〜6時の平均気温",
+      "unit": "°C"
+     },
+     {
+      "name": "full_day_coverage",
+      "type": "integer",
+      "description": "22時間以上記録がある日は1"
+     }
+    ]
+   },
+   "hash": "sha256:95c421b12e6eb03c5dfcac34376c1d583725571c3e99f19f6d221d859a338b5a"
+  },
+  {
+   "name": "environment-f",
+   "path": "environment/site_f.csv",
+   "format": "csv",
+   "origin": "measured",
+   "description": "のちに簡易温室にした庭の棚（ビニールを掛ける前） の日別の気温・湿度（SwitchBot 温湿度計の記録を日ごとに集計） / daily temperature & humidity",
+   "instrument": "SwitchBot 温湿度計",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "date",
+      "type": "date",
+      "description": "日付 (JST)"
+     },
+     {
+      "name": "t_min_c",
+      "type": "number",
+      "description": "日最低気温",
+      "unit": "°C"
+     },
+     {
+      "name": "t_max_c",
+      "type": "number",
+      "description": "日最高気温",
+      "unit": "°C"
+     },
+     {
+      "name": "t_mean_c",
+      "type": "number",
+      "description": "日平均気温",
+      "unit": "°C"
+     },
+     {
+      "name": "rh_min_pct",
+      "type": "integer",
+      "description": "日最低湿度",
+      "unit": "%"
+     },
+     {
+      "name": "rh_max_pct",
+      "type": "integer",
+      "description": "日最高湿度",
+      "unit": "%"
+     },
+     {
+      "name": "rh_mean_pct",
+      "type": "integer",
+      "description": "日平均湿度",
+      "unit": "%"
+     },
+     {
+      "name": "t_day_mean_c",
+      "type": "number",
+      "description": "6〜18時の平均気温",
+      "unit": "°C"
+     },
+     {
+      "name": "t_night_mean_c",
+      "type": "number",
+      "description": "18〜6時の平均気温",
+      "unit": "°C"
+     },
+     {
+      "name": "full_day_coverage",
+      "type": "integer",
+      "description": "22時間以上記録がある日は1"
+     }
+    ]
+   },
+   "hash": "sha256:b21bde93fa8edf17980aa2cb0740810f967cdd0f4adadf8221ba63318e976b54"
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "id": 563,
+ "name": "Pleurothallis linearifolia",
+ "scientific_name": "Pleurothallis linearifolia",
+ "category": "洋ラン",
+ "kind": "洋ラン",
+ "family": "ラン科",
+ "genus": "Pleurothallis 属",
+ "acquired": "2026-12-05",
+ "location": "室内のラン棚（LEDの光）",
+ "pot": "プラ鉢 2号",
+ "substrate": "水苔",
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "洋ランの原種のひと鉢。2026年12月に迎え、3日が経つ。いま花を咲かせている。これまでに8件の世話と観察を記録した。",
+  "trivia": [
+   "ランの種はほこりのように小さく、養分をほとんど持たない。自然界では、菌から栄養をもらって初めて芽を出す。"
+  ]
+ },
+ "current_status": {
+  "origin": "observed",
+  "date": "2026-12-06",
+  "text": "35輪中35輪開花中"
+ },
+ "flowering": {
+  "origin": "observed",
+  "events": [
+   {
+    "date": "2026-12-05",
+    "note": "入手当日の状態　開花中、白〜クリーム色の細い花が多数（20輪以上）、細い花茎に連なって垂れる　葉は黄緑色でやや淡い、張りあり　最長の葉1枚の縁に黒褐色の点が並ぶ　黄色くなった葉が1〜2枚　水苔の表面に緑の苔　札は「Pths linearif…"
+   },
+   {
+    "date": "2026-12-06",
+    "note": "35輪中35輪開花中"
+   }
+  ]
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "events": [
+   {
+    "date": "2026-12-05",
+    "type": "迎え入れ",
+    "note": ""
+   },
+   {
+    "date": "2026-12-05",
+    "type": "観察",
+    "note": "入手当日の状態　開花中、白〜クリーム色の細い花が多数（20輪以上）、細い花茎に連なって垂れる　葉は黄緑色でやや淡い、張りあり　最長の葉1枚の縁に黒褐色の点が並ぶ　黄色くなった葉が1〜2枚　水苔の表面に緑の苔　札は「Pths linearifolia」"
+   },
+   {
+    "date": "2026-12-06",
+    "type": "観察",
+    "note": "35輪中35輪開花中"
+   }
+  ]
+ },
+ "watering": {
+  "origin": "observed",
+  "window_days": 56,
+  "events": [
+   {
+    "date": "2026-12-06",
+    "action": "misted"
+   },
+   {
+    "date": "2026-12-07",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-12-08",
+    "action": "misted"
+   }
+  ],
+  "count_30d": 1,
+  "mean_interval_days_30d": null,
+  "last": "2026-12-07"
+ },
+ "fertilizer": {
+  "origin": "observed",
+  "records": {
+   "liq": [
+    {
+     "a": "2026-12-07",
+     "b": "2026-12-07",
+     "n": 1,
+     "r": 1,
+     "t": "OATハウスA処方 0.4倍濃度",
+     "h": [
+      "霧吹き"
+     ],
+     "ec": [
+      1062,
+      1062
+     ],
+     "un": 1
+    }
+   ],
+   "rule": "2回に1回"
+  }
+ },
+ "ppfd": {
+  "origin": "measured",
+  "date": "2026-12-06",
+  "umol_m2_s": 159.7
+ },
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "author": "寧樹庵 (Yasukian)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0"
+ }
+}

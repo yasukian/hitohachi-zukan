@@ -1,0 +1,472 @@
+{
+ "id": 485,
+ "name": "Vanda falcata x Phalaenopsis philippinensis = Vandaenopsis Orchad Classics",
+ "scientific_name": "Vanda falcata x Phalaenopsis philippinensis = Vandaenopsis Orchad Classics",
+ "category": "洋ラン",
+ "kind": "バンダの仲間",
+ "family": "ラン科",
+ "genus": "Vanda 属",
+ "origin_region": "熱帯アジア",
+ "acquired": "2026-09-21",
+ "location": "室内のラン棚（吊り下げ）",
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "バンダの仲間の原種のひと鉢。2026年9月に迎え、78日が経つ。ふるさとは熱帯アジア。これまでに118件の世話と観察を記録した。",
+  "trivia": [
+   "太い根を空中に垂らし、雨と湿った空気から水を得る。土を使わず、吊るして育てることが多い。",
+   "日本のフウランもこの仲間。江戸時代には「富貴蘭」の名で大名や旗本に愛された。",
+   "ランの種はほこりのように小さく、養分をほとんど持たない。自然界では、菌から栄養をもらって初めて芽を出す。"
+  ]
+ },
+ "current_status": {
+  "origin": "observed",
+  "date": "2026-11-14",
+  "text": "葉は淡い黄緑色で、中央に白っぽい縦すじ　下の葉1枚が淡黄緑色で垂れる　袋の中の根は黄緑色で褐色の小点があり、先端は黒褐色（10/31に袋の上部で伸びていた新根と思われ、長さは数cm。伸長中の先端は見えない）　別の細い根は黒褐色"
+ },
+ "flowering": {
+  "origin": "observed",
+  "events": []
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "events": [
+   {
+    "date": "2026-09-21",
+    "type": "迎え入れ",
+    "note": ""
+   },
+   {
+    "date": "2026-10-02",
+    "type": "植替え",
+    "note": "鉢なし　用土なし　ハンギング　根剪定（中）　根洗あり"
+   },
+   {
+    "date": "2026-10-31",
+    "type": "観察",
+    "note": "10/02の植替え時は下葉まで緑色だったが、下葉1枚が黄変　株元の新根は袋の上部で伸び、緑色で先端は黄緑（10/28の1cmより伸長）　袋の外に出た緑色の根は先端が褐色　袋の下の古い根は黒褐色（10/02時点で既に褐色）"
+   },
+   {
+    "date": "2026-11-14",
+    "type": "観察",
+    "note": "葉は淡い黄緑色で、中央に白っぽい縦すじ　下の葉1枚が淡黄緑色で垂れる　袋の中の根は黄緑色で褐色の小点があり、先端は黒褐色（10/31に袋の上部で伸びていた新根と思われ、長さは数cm。伸長中の先端は見えない）　別の細い根は黒褐色"
+   },
+   {
+    "date": "2026-11-22",
+    "type": "植替え",
+    "note": "時刻不明　苔玉仕立てに変更（底面給水の袋をやめる。12/05　本人の申告で追記）"
+   }
+  ]
+ },
+ "watering": {
+  "origin": "observed",
+  "window_days": 56,
+  "events": [
+   {
+    "date": "2026-10-14",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-15",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-16",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-17",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-19",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-20",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-21",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-22",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-23",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-24",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-26",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-27",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-10-29",
+    "action": "misted"
+   },
+   {
+    "date": "2026-10-30",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-31",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-01",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-02",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-03",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-04",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-05",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-06",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-07",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-08",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-09",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-10",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-11",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-12",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-13",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-14",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-15",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-16",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-17",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-18",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-19",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-20",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-21",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-22",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-23",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-24",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-25",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-26",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-27",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-11-29",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-30",
+    "action": "misted"
+   },
+   {
+    "date": "2026-12-01",
+    "action": "misted"
+   },
+   {
+    "date": "2026-12-02",
+    "action": "misted"
+   },
+   {
+    "date": "2026-12-03",
+    "action": "misted"
+   },
+   {
+    "date": "2026-12-04",
+    "action": "misted"
+   },
+   {
+    "date": "2026-12-05",
+    "action": "misted"
+   },
+   {
+    "date": "2026-12-06",
+    "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-12-07",
+    "action": "misted"
+   },
+   {
+    "date": "2026-12-08",
+    "action": "misted"
+   }
+  ],
+  "count_30d": 4,
+  "mean_interval_days_30d": 8.3,
+  "last": "2026-12-06"
+ },
+ "fertilizer": {
+  "origin": "observed",
+  "records": {
+   "liq": [
+    {
+     "a": "2026-09-26",
+     "b": "2026-10-06",
+     "n": 10,
+     "r": 11,
+     "t": "ガビオタ 4000倍＋HB-101 10000倍",
+     "h": [
+      "霧吹き"
+     ]
+    },
+    {
+     "a": "2026-10-07",
+     "b": "2026-10-16",
+     "n": 7,
+     "r": 7,
+     "t": "ガビオタ 5000倍＋HB-101 10000倍",
+     "h": [
+      "霧吹き"
+     ]
+    },
+    {
+     "a": "2026-10-17",
+     "b": "2026-11-27",
+     "n": 27,
+     "r": 27,
+     "t": "ガビオタ 5000倍＋硫酸マグネシウム 16666倍＋HB-101 10000倍",
+     "h": [
+      "霧吹き"
+     ]
+    },
+    {
+     "a": "2026-12-04",
+     "b": "2026-12-07",
+     "n": 4,
+     "r": 5,
+     "t": "OATハウスA処方 0.4倍濃度",
+     "h": [
+      "霧吹き"
+     ],
+     "ec": [
+      1062,
+      1392
+     ],
+     "un": 1
+    }
+   ],
+   "rule": "1日1回"
+  }
+ },
+ "ppfd": {
+  "origin": "measured",
+  "date": "2026-11-24",
+  "umol_m2_s": 225.0
+ },
+ "light": {
+  "origin": "derived",
+  "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "unit": "mol/m2/day",
+  "daily": [
+   {
+    "date": "2026-11-08",
+    "dli": 10.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-09",
+    "dli": 10.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-10",
+    "dli": 10.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-11",
+    "dli": 10.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-12",
+    "dli": 10.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-13",
+    "dli": 10.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-14",
+    "dli": 10.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-15",
+    "dli": 10.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-16",
+    "dli": 10.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-17",
+    "dli": 10.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-18",
+    "dli": 10.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-19",
+    "dli": 10.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-20",
+    "dli": 10.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-21",
+    "dli": 10.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-22",
+    "dli": 12.2,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-23",
+    "dli": 18.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-24",
+    "dli": 18.1,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-25",
+    "dli": 9.72,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-26",
+    "dli": 9.72,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-27",
+    "dli": 9.72,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-28",
+    "dli": 9.72,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-29",
+    "dli": 9.72,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-30",
+    "dli": 9.72,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-01",
+    "dli": 9.72,
+    "rank": "B"
+   }
+  ],
+  "total": 266.1,
+  "mean": 11.09
+ },
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "author": "寧樹庵 (Yasukian)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0"
+ }
+}

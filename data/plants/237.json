@@ -1,0 +1,298 @@
+{
+ "id": 237,
+ "name": "ナデシコ 秩父乙女",
+ "category": "山野草・球根",
+ "kind": "山野草",
+ "acquired": "2025-12-26",
+ "location": "2階ベランダの棚",
+ "pot": "2.5号の鉢",
+ "substrate": "山野草用土＋苦土石灰",
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "山野草のひと鉢。2025年12月に迎え、347日が経つ。これまでに31件の世話と観察を記録した。",
+  "trivia": [
+   "山野草は、野山に咲く姿をそのまま小さな鉢に写して楽しむ園芸である。"
+  ]
+ },
+ "current_status": {
+  "origin": "observed",
+  "date": "2026-04-06",
+  "text": "花芽確認"
+ },
+ "flowering": {
+  "origin": "observed",
+  "events": [
+   {
+    "date": "2026-02-14",
+    "note": "開花間近"
+   },
+   {
+    "date": "2026-03-21",
+    "note": "開花中"
+   },
+   {
+    "date": "2026-04-06",
+    "note": "花芽確認"
+   },
+   {
+    "date": "2026-04-21",
+    "note": "開花中"
+   }
+  ]
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "events": [
+   {
+    "date": "2025-12-26",
+    "type": "迎え入れ",
+    "note": ""
+   },
+   {
+    "date": "2025-12-31",
+    "type": "植替え",
+    "note": "用土は山野草用土＋苦土石灰　鉢底は鉢底用土　プレステラ90　根洗あり　根剪定（中）"
+   },
+   {
+    "date": "2026-01-29",
+    "type": "観察",
+    "note": "花の中心に髭状のものを確認"
+   },
+   {
+    "date": "2026-02-14",
+    "type": "観察",
+    "note": "開花間近"
+   },
+   {
+    "date": "2026-03-21",
+    "type": "観察",
+    "note": "開花中"
+   },
+   {
+    "date": "2026-04-06",
+    "type": "観察",
+    "note": "花芽確認"
+   },
+   {
+    "date": "2026-04-21",
+    "type": "観察",
+    "note": "開花中"
+   },
+   {
+    "date": "2026-05-12",
+    "type": "剪定",
+    "note": "枯葉の除去"
+   }
+  ]
+ },
+ "watering": {
+  "origin": "observed",
+  "window_days": 56,
+  "events": [
+   {
+    "date": "2026-11-12",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-16",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-17",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-18",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-19",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-20",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-21",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-22",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-23",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-24",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-25",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-26",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-27",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-30",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-01",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-02",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-05",
+    "action": "watered_with_fertilizer"
+   }
+  ],
+  "count_30d": 17,
+  "mean_interval_days_30d": 1.4,
+  "last": "2026-12-05"
+ },
+ "fertilizer": {
+  "origin": "observed",
+  "records": {
+   "liq": [
+    {
+     "a": "2026-12-05",
+     "b": "2026-12-05",
+     "n": 1,
+     "r": 1,
+     "t": "OATハウスA処方 0.4倍濃度",
+     "ec": [
+      1184,
+      1184
+     ],
+     "un": 1
+    }
+   ],
+   "ev": [
+    [
+     "2026-04-13",
+     "施肥",
+     "東商　超発酵油かす　おまかせ　小粒1個"
+    ]
+   ]
+  }
+ },
+ "light": {
+  "origin": "derived",
+  "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "unit": "mol/m2/day",
+  "daily": [
+   {
+    "date": "2026-11-14",
+    "dli": 0.56,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-15",
+    "dli": 0.15,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-16",
+    "dli": 6.83,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-17",
+    "dli": 2.1,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-18",
+    "dli": 14.5,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-19",
+    "dli": 15.8,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-20",
+    "dli": 16.1,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-21",
+    "dli": 15.8,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-22",
+    "dli": 14.5,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-23",
+    "dli": 15.1,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-24",
+    "dli": 4.78,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-25",
+    "dli": 15.0,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-26",
+    "dli": 13.8,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-27",
+    "dli": 15.8,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-28",
+    "dli": 5.29,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-29",
+    "dli": 11.5,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-30",
+    "dli": 14.1,
+    "rank": "C"
+   },
+   {
+    "date": "2026-12-01",
+    "dli": 13.8,
+    "rank": "C"
+   }
+  ],
+  "total": 195.4,
+  "mean": 10.86
+ },
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "author": "寧樹庵 (Yasukian)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0"
+ }
+}

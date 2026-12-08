@@ -1,0 +1,286 @@
+{
+ "id": 401,
+ "name": "斑入りイボタ 懸崖",
+ "category": "雑木・花もの",
+ "kind": "雑木",
+ "acquired": "2026-05-10",
+ "location": "2階ベランダの棚",
+ "pot": "化粧鉢 4号（平鉢）",
+ "substrate": "雑木用土",
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "雑木のひと鉢。2026年5月に迎え、212日が経つ。これまでに32件の世話と観察を記録した。",
+  "trivia": [
+   "雑木盆栽は、芽吹き、新緑、紅葉、葉を落とした冬木立と、四季の移ろいを一鉢で味わう。"
+  ]
+ },
+ "current_status": {
+  "origin": "observed",
+  "date": null,
+  "text": null
+ },
+ "flowering": {
+  "origin": "observed",
+  "events": []
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "events": [
+   {
+    "date": "2026-05-10",
+    "type": "迎え入れ",
+    "note": ""
+   },
+   {
+    "date": "2026-05-24",
+    "type": "植替え",
+    "note": "雑木用土　鉢底は鉢底用土　鉢交換なし　根剪定（強）　根洗あり"
+   },
+   {
+    "date": "2026-05-24",
+    "type": "剪定",
+    "note": "2芽まで切り戻し　大きな葉は片葉落とし　輪郭を揃える"
+   },
+   {
+    "date": "2026-07-05",
+    "type": "剪定",
+    "note": "枯葉の除去　徒長枝の除去"
+   },
+   {
+    "date": "2026-07-05",
+    "type": "剪定",
+    "note": "輪郭まで全体的に切り戻し"
+   },
+   {
+    "date": "2026-07-19",
+    "type": "剪定",
+    "note": "徒長枝の削除"
+   },
+   {
+    "date": "2026-08-11",
+    "type": "剪定",
+    "note": "徒長枝の削除"
+   }
+  ]
+ },
+ "watering": {
+  "origin": "observed",
+  "window_days": 56,
+  "events": [
+   {
+    "date": "2026-11-12",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-16",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-17",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-18",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-19",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-20",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-21",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-22",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-23",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-24",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-25",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-26",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-27",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-30",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-01",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-02",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-05",
+    "action": "watered_with_fertilizer"
+   }
+  ],
+  "count_30d": 17,
+  "mean_interval_days_30d": 1.4,
+  "last": "2026-12-05"
+ },
+ "fertilizer": {
+  "origin": "observed",
+  "records": {
+   "liq": [
+    {
+     "a": "2026-12-05",
+     "b": "2026-12-05",
+     "n": 1,
+     "r": 1,
+     "t": "OATハウスA処方 0.4倍濃度",
+     "ec": [
+      1184,
+      1184
+     ],
+     "un": 1
+    }
+   ],
+   "ev": [
+    [
+     "2026-05-10",
+     "施肥",
+     "バイオゴールド　7個"
+    ],
+    [
+     "2026-05-24",
+     "施肥解除",
+     "2026/6/23まで施肥解除"
+    ],
+    [
+     "2026-06-10",
+     "施肥",
+     "バイオゴールド　3個"
+    ]
+   ]
+  }
+ },
+ "light": {
+  "origin": "derived",
+  "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "unit": "mol/m2/day",
+  "daily": [
+   {
+    "date": "2026-11-14",
+    "dli": 1.26,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-15",
+    "dli": 0.31,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-16",
+    "dli": 2.97,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-17",
+    "dli": 2.92,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-18",
+    "dli": 20.1,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-19",
+    "dli": 21.9,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-20",
+    "dli": 22.3,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-21",
+    "dli": 21.9,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-22",
+    "dli": 20.0,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-23",
+    "dli": 20.9,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-24",
+    "dli": 6.63,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-25",
+    "dli": 20.8,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-26",
+    "dli": 19.1,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-27",
+    "dli": 21.9,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-28",
+    "dli": 7.34,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-29",
+    "dli": 15.9,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-30",
+    "dli": 19.5,
+    "rank": "A"
+   },
+   {
+    "date": "2026-12-01",
+    "dli": 19.2,
+    "rank": "A"
+   }
+  ],
+  "total": 265.0,
+  "mean": 14.72
+ },
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "author": "寧樹庵 (Yasukian)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0"
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "id": 137,
+ "name": "大文字草 紅司",
+ "category": "山野草・球根",
+ "kind": "山野草",
+ "acquired": "2025-10-04",
+ "location": "庭の簡易温室",
+ "pot": "3号の鉢",
+ "substrate": "山野草用土",
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "山野草のひと鉢。2025年10月に迎え、430日が経つ。これまでに18件の世話と観察を記録した。",
+  "trivia": [
+   "山野草は、野山に咲く姿をそのまま小さな鉢に写して楽しむ園芸である。"
+  ]
+ },
+ "current_status": {
+  "origin": "observed",
+  "date": "2026-04-06",
+  "text": "葉が茂る"
+ },
+ "flowering": {
+  "origin": "observed",
+  "events": []
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "events": [
+   {
+    "date": "2025-10-04",
+    "type": "迎え入れ",
+    "note": ""
+   },
+   {
+    "date": "2025-10-07",
+    "type": "植替え",
+    "note": "山野草用土　鉢底は鉢底用土　雪割草鉢3.3号　根剪定（中）　根洗なし"
+   },
+   {
+    "date": "2025-11-10",
+    "type": "展示",
+    "note": "自宅の外での展示のため移動・展示（11/13まで）"
+   },
+   {
+    "date": "2026-03-21",
+    "type": "観察",
+    "note": "前年葉残る"
+   },
+   {
+    "date": "2026-04-06",
+    "type": "観察",
+    "note": "葉が茂る"
+   },
+   {
+    "date": "2026-04-26",
+    "type": "剪定",
+    "note": "枯葉の除去"
+   }
+  ]
+ },
+ "watering": {
+  "origin": "observed",
+  "window_days": 56,
+  "events": [
+   {
+    "date": "2026-11-30",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-01",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-05",
+    "action": "watered_with_fertilizer"
+   }
+  ],
+  "count_30d": 3,
+  "mean_interval_days_30d": 2.5,
+  "last": "2026-12-05"
+ },
+ "fertilizer": {
+  "origin": "observed",
+  "records": {
+   "liq": [
+    {
+     "a": "2026-12-05",
+     "b": "2026-12-05",
+     "n": 1,
+     "r": 1,
+     "t": "OATハウスA処方 0.4倍濃度",
+     "ec": [
+      1184,
+      1184
+     ],
+     "un": 1
+    }
+   ],
+   "ev": [
+    [
+     "2026-04-13",
+     "施肥",
+     "東商　超発酵油かす　おまかせ　小粒1個"
+    ]
+   ]
+  }
+ },
+ "light": {
+  "origin": "derived",
+  "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "unit": "mol/m2/day",
+  "daily": [
+   {
+    "date": "2026-11-30",
+    "dli": 0.86,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-01",
+    "dli": 1.6,
+    "rank": "B"
+   }
+  ],
+  "total": 2.5,
+  "mean": 1.23
+ },
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "author": "寧樹庵 (Yasukian)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0"
+ }
+}

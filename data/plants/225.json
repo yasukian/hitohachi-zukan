@@ -1,0 +1,193 @@
+{
+ "id": 225,
+ "name": "ピンギキュラ モクテズマエ ロツンディフロラ ２",
+ "category": "そのほか",
+ "kind": "食虫植物",
+ "family": "タヌキモ科",
+ "genus": "ムシトリスミレ属",
+ "origin_region": "中米の山地など",
+ "acquired": "2025-12-06",
+ "location": "室内のラン棚（LEDの光）",
+ "pot": "プレステラ90 2.5号",
+ "substrate": "羽蝶蘭用土＋苦土石灰",
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "食虫植物のひと鉢。2025年12月に迎え、367日が経つ。ふるさとは中米の山地など。これまでに23件の世話と観察を記録した。",
+  "trivia": [
+   "葉の表面の粘液で小さな虫を捕らえる食虫植物。花はスミレに似るが、スミレの仲間ではない。"
+  ]
+ },
+ "current_status": {
+  "origin": "observed",
+  "date": "2026-04-12",
+  "text": "2輪開花中"
+ },
+ "flowering": {
+  "origin": "observed",
+  "events": [
+   {
+    "date": "2025-12-25",
+    "note": "開花が間近"
+   },
+   {
+    "date": "2026-01-20",
+    "note": "1輪落花"
+   },
+   {
+    "date": "2026-01-30",
+    "note": "花芽を1個確認"
+   },
+   {
+    "date": "2026-02-08",
+    "note": "花芽確認"
+   },
+   {
+    "date": "2026-02-09",
+    "note": "花芽確認"
+   },
+   {
+    "date": "2026-02-19",
+    "note": "1輪開花、つぼみ1輪確認"
+   },
+   {
+    "date": "2026-03-01",
+    "note": "2輪目開花"
+   },
+   {
+    "date": "2026-03-21",
+    "note": "3輪開花中　1輪開花直前"
+   },
+   {
+    "date": "2026-04-12",
+    "note": "2輪開花中"
+   }
+  ]
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "events": [
+   {
+    "date": "2025-12-06",
+    "type": "迎え入れ",
+    "note": ""
+   },
+   {
+    "date": "2025-12-06",
+    "type": "剪定",
+    "note": "溶けた葉を除去"
+   },
+   {
+    "date": "2025-12-07",
+    "type": "植替え",
+    "note": "羽蝶蘭用土＋苦土石灰　鉢底は鉢底用土　プリステラ90黒　根剪定なし、根洗あり、根は細かく細く短いので、山苔と接触させるだけ、鉢底給水のための山苔柱を中心に作る"
+   },
+   {
+    "date": "2025-12-25",
+    "type": "観察",
+    "note": "開花が間近"
+   },
+   {
+    "date": "2026-01-20",
+    "type": "観察",
+    "note": "1輪落花"
+   },
+   {
+    "date": "2026-01-30",
+    "type": "観察",
+    "note": "花が2輪とも終了"
+   },
+   {
+    "date": "2026-01-30",
+    "type": "観察",
+    "note": "花芽を1個確認"
+   },
+   {
+    "date": "2026-02-08",
+    "type": "観察",
+    "note": "花芽確認"
+   },
+   {
+    "date": "2026-02-09",
+    "type": "観察",
+    "note": "花芽確認"
+   },
+   {
+    "date": "2026-02-19",
+    "type": "観察",
+    "note": "1輪開花、つぼみ1輪確認"
+   },
+   {
+    "date": "2026-03-01",
+    "type": "観察",
+    "note": "2輪目開花"
+   },
+   {
+    "date": "2026-03-21",
+    "type": "観察",
+    "note": "3輪開花中　1輪開花直前"
+   },
+   {
+    "date": "2026-04-12",
+    "type": "観察",
+    "note": "2輪開花中"
+   }
+  ]
+ },
+ "watering": {
+  "origin": "observed",
+  "window_days": 56,
+  "events": [
+   {
+    "date": "2026-12-05",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-06",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-07",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-08",
+    "action": "watered_with_fertilizer"
+   }
+  ],
+  "count_30d": 4,
+  "mean_interval_days_30d": 1.0,
+  "last": "2026-12-08"
+ },
+ "fertilizer": {
+  "origin": "observed",
+  "records": {
+   "liq": [
+    {
+     "a": "2026-12-08",
+     "b": "2026-12-08",
+     "n": 1,
+     "r": 1,
+     "t": "OATハウスA処方 1/5濃度",
+     "ec": [
+      639,
+      639
+     ],
+     "un": 1
+    }
+   ]
+  }
+ },
+ "ppfd": {
+  "origin": "measured",
+  "date": "2026-12-05",
+  "umol_m2_s": 221.4
+ },
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "author": "寧樹庵 (Yasukian)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0"
+ }
+}

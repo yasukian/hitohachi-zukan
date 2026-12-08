@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "このデータを使うときは、次のとおり出典を示してください / Please cite as below."
+title: "ひと鉢図鑑 Hitohachi Zukan — orchid & bonsai growing records"
+authors:
+  - name: "寧樹庵 (Yasukian)"
+version: "2026-12-08"
+date-released: "2026-12-08"
+license: [CC-BY-4.0, CC-BY-SA-4.0]
+url: "https://yasukian.github.io/hitohachi-zukan/"
+type: dataset
+keywords: [orchid, bonsai, cyber-physical system, watering, DLI]

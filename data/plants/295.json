@@ -1,0 +1,477 @@
+{
+ "id": 295,
+ "name": "Anoectochilius ssp. From \"Loas\"",
+ "scientific_name": "Anoectochilius ssp. From \"Loas\"",
+ "category": "洋ラン",
+ "kind": "洋ラン",
+ "family": "ラン科",
+ "genus": "Anoectochilius 属",
+ "acquired": "2026-02-10",
+ "location": "室内のラン棚（LEDの光）",
+ "pot": "素焼鉢 2号",
+ "substrate": "素焼鉢から抜いて古い水苔を外す",
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "洋ランの原種のひと鉢。2026年2月に迎え、301日が経つ。これまでに103件の世話と観察を記録した。",
+  "trivia": [
+   "ランの種はほこりのように小さく、養分をほとんど持たない。自然界では、菌から栄養をもらって初めて芽を出す。"
+  ]
+ },
+ "current_status": {
+  "origin": "observed",
+  "date": "2026-12-03",
+  "text": "棚 の手前の R-700 に蓋をして棚に置いたことを写真で確認（茎は水苔の上に寝かせたまま、灌水なし）　棚"
+ },
+ "flowering": {
+  "origin": "observed",
+  "events": []
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "events": [
+   {
+    "date": "2026-02-10",
+    "type": "迎え入れ",
+    "note": ""
+   },
+   {
+    "date": "2026-03-21",
+    "type": "観察",
+    "note": "変化なし　植替え必要"
+   },
+   {
+    "date": "2026-04-18",
+    "type": "植替え",
+    "note": "鉢は素焼鉢2号　用土は水苔　鉢底はO2+スノウ"
+   },
+   {
+    "date": "2026-05-21",
+    "type": "観察",
+    "note": "ハダニのコロニーを確認"
+   },
+   {
+    "date": "2026-06-29",
+    "type": "観察",
+    "note": "新葉が展開中　1cm"
+   },
+   {
+    "date": "2026-07-02",
+    "type": "剪定",
+    "note": "枯葉の除去"
+   },
+   {
+    "date": "2026-07-27",
+    "type": "植替え",
+    "note": "一度水苔を外して植替えて、支柱を立てる"
+   },
+   {
+    "date": "2026-12-01",
+    "type": "観察",
+    "note": "非常に弱って枯れてきている"
+   },
+   {
+    "date": "2026-12-03",
+    "type": "観察",
+    "note": "上部の葉はすべて紙状に乾いて淡褐色〜サーモン色に枯れた　下の1枚だけ一部が緑で、縁が黄橙色に変色　茎は約5cm、灰緑色で腐りは見えない（支柱に留めてある）　頂部に3〜4mmの緑の芽が生きている　頂部と支柱のまわりに細い糸状のもの（ハダニの糸かどうか不明、ルーペで要確認）　水苔の表面は生きた苔で緑"
+   },
+   {
+    "date": "2026-12-03",
+    "type": "植替え",
+    "note": "素焼鉢から抜いて古い水苔を外す　鉢なし　294　と同じパッキン付き容器（イノマタ　フォーロックキーパー　R-700、700mL）に新しい水苔を固く絞って敷き、株をのせ、根だけを水苔の下に入れる（固植えにしない、茎と芽は埋めない）　枯れた葉が残り、黄変した葉1枚、茎の頂部に芽　株元に白〜淡緑色の根が数本（一部褐色）　容器…"
+   },
+   {
+    "date": "2026-12-03",
+    "type": "観察",
+    "note": "棚 の手前の R-700 に蓋をして棚に置いたことを写真で確認（茎は水苔の上に寝かせたまま、灌水なし）　棚"
+   }
+  ]
+ },
+ "watering": {
+  "origin": "observed",
+  "window_days": 56,
+  "events": [
+   {
+    "date": "2026-10-14",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-15",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-16",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-17",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-19",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-20",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-21",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-22",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-23",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-24",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-25",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-26",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-27",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-29",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-31",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-01",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-02",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-03",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-04",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-05",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-06",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-07",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-08",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-09",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-10",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-11",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-12",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-13",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-14",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-15",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-16",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-17",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-19",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-20",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-21",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-22",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-23",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-25",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-26",
+    "action": "misted"
+   },
+   {
+    "date": "2026-11-27",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-29",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-02",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-03",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-05",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-06",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-07",
+    "action": "watered"
+   }
+  ],
+  "count_30d": 21,
+  "mean_interval_days_30d": 1.4,
+  "last": "2026-12-07"
+ },
+ "fertilizer": {
+  "origin": "observed",
+  "records": {
+   "liq": [
+    {
+     "a": "2026-02-21",
+     "b": "2026-02-21",
+     "n": 1,
+     "r": 1,
+     "t": "ハイポネックス 1000倍",
+     "h": [
+      "どぼづけ"
+     ]
+    },
+    {
+     "a": "2026-05-14",
+     "b": "2026-05-14",
+     "n": 1,
+     "r": 1,
+     "t": "ハイポネックス 3000倍"
+    },
+    {
+     "a": "2026-06-09",
+     "b": "2026-06-09",
+     "n": 1,
+     "r": 1,
+     "t": "ガビオタ 6000倍＋HB-101 60000倍"
+    },
+    {
+     "a": "2026-06-10",
+     "b": "2026-06-15",
+     "n": 3,
+     "r": 3,
+     "t": "ガビオタ 4000倍＋HB-101 10000倍"
+    },
+    {
+     "a": "2026-06-12",
+     "b": "2026-06-13",
+     "n": 2,
+     "r": 2,
+     "t": "ガビオタneo 4000倍"
+    },
+    {
+     "a": "2026-07-19",
+     "b": "2026-07-19",
+     "n": 1,
+     "r": 1,
+     "t": "ガビオタ 4000倍＋HB-101 10000倍"
+    }
+   ],
+   "rule": "なし"
+  }
+ },
+ "ppfd": {
+  "origin": "measured",
+  "date": "2026-11-07",
+  "umol_m2_s": 61.3
+ },
+ "light": {
+  "origin": "derived",
+  "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "unit": "mol/m2/day",
+  "daily": [
+   {
+    "date": "2026-11-08",
+    "dli": 5.12,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-09",
+    "dli": 5.12,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-10",
+    "dli": 5.12,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-11",
+    "dli": 5.12,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-12",
+    "dli": 5.12,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-13",
+    "dli": 5.12,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-14",
+    "dli": 5.12,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-15",
+    "dli": 5.12,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-16",
+    "dli": 5.12,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-17",
+    "dli": 5.12,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-18",
+    "dli": 5.12,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-19",
+    "dli": 5.12,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-20",
+    "dli": 5.12,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-21",
+    "dli": 5.12,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-22",
+    "dli": 5.12,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-23",
+    "dli": 5.12,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-24",
+    "dli": 5.12,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-25",
+    "dli": 5.12,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-26",
+    "dli": 5.12,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-27",
+    "dli": 5.12,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-28",
+    "dli": 5.12,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-29",
+    "dli": 5.12,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-30",
+    "dli": 5.12,
+    "rank": "C"
+   },
+   {
+    "date": "2026-12-01",
+    "dli": 5.12,
+    "rank": "C"
+   }
+  ],
+  "total": 123.0,
+  "mean": 5.12
+ },
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "author": "寧樹庵 (Yasukian)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0"
+ }
+}

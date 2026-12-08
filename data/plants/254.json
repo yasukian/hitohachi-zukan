@@ -1,0 +1,91 @@
+{
+ "id": 254,
+ "name": "オキナワチドリ 野生種（無銘） 喜界島",
+ "category": "山野草・球根",
+ "kind": "和ラン",
+ "acquired": "2026-01-11",
+ "pot": "2号の鉢",
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "和ランのひと鉢。2026年1月に迎え、331日が経つ。これまでに8件の世話と観察を記録した。",
+  "trivia": [
+   "山野草は、野山に咲く姿をそのまま小さな鉢に写して楽しむ園芸である。"
+  ]
+ },
+ "current_status": {
+  "origin": "observed",
+  "date": "2026-03-21",
+  "text": "花は終わり　葉のみ"
+ },
+ "flowering": {
+  "origin": "observed",
+  "events": [
+   {
+    "date": "2026-01-27",
+    "note": "花芽を3個確認"
+   },
+   {
+    "date": "2026-02-09",
+    "note": "ほぼ満開"
+   }
+  ]
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "events": [
+   {
+    "date": "2026-01-11",
+    "type": "迎え入れ",
+    "note": ""
+   },
+   {
+    "date": "2026-01-27",
+    "type": "観察",
+    "note": "花芽を3個確認"
+   },
+   {
+    "date": "2026-02-09",
+    "type": "観察",
+    "note": "ほぼ満開"
+   },
+   {
+    "date": "2026-03-21",
+    "type": "観察",
+    "note": "花は終わり　葉のみ"
+   },
+   {
+    "date": "2026-07-11",
+    "type": "鉢上げ",
+    "note": "7球　大半が腐りかけている"
+   }
+  ]
+ },
+ "watering": {
+  "origin": "observed",
+  "window_days": 56,
+  "events": [],
+  "count_30d": 0,
+  "mean_interval_days_30d": null,
+  "last": null
+ },
+ "fertilizer": {
+  "origin": "observed",
+  "records": {
+   "ev": [
+    [
+     "2026-04-13",
+     "施肥",
+     "東商　超発酵油かす　おまかせ　小粒1個"
+    ]
+   ]
+  }
+ },
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "author": "寧樹庵 (Yasukian)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0"
+ }
+}
