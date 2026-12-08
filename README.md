@@ -25,7 +25,7 @@ Claude などの MCP 対応アプリに、次の URL をリモート MCP サー�
 Add as a remote MCP server (Streamable HTTP):
 
 ```
-https://hitohachi-zukan-mcp.<cloudflare-subdomain>.workers.dev/mcp
+https://hitohachi-zukan.yasukian-gardener.workers.dev/mcp
 ```
 
 Tools: `search_plants`, `get_plant`, `get_watering`, `get_environment`, `get_photos`（読むだけ・認証なし / read-only, no auth）
