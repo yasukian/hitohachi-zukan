@@ -485,6 +485,27 @@
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": true
+  },
+  {
+   "path": "photos/360/202611022325.jpg",
+   "taken_at": "2026-11-02T23:25+09:00",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/360/202611022324.jpg",
+   "taken_at": "2026-11-02T23:24+09:00",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/360/202611022323.jpg",
+   "taken_at": "2026-11-02T23:23+09:00",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
   }
  ],
  "credit": {

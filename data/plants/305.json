@@ -269,6 +269,41 @@
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": true
+  },
+  {
+   "path": "photos/305/202611060110.jpg",
+   "taken_at": "2026-11-06T01:10+09:00",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/305/202611060109.jpg",
+   "taken_at": "2026-11-06T01:09+09:00",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/305/202611060108.jpg",
+   "taken_at": "2026-11-06T01:08+09:00",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/305/202611060107.jpg",
+   "taken_at": "2026-11-06T01:07+09:00",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/305/202611060104.jpg",
+   "taken_at": "2026-11-06T01:04+09:00",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
   }
  ],
  "credit": {

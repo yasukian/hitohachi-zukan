@@ -267,6 +267,27 @@
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": true
+  },
+  {
+   "path": "photos/23/202611251509.jpg",
+   "taken_at": "2026-11-25T15:09+09:00",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/23/202611251508.jpg",
+   "taken_at": "2026-11-25T15:08+09:00",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/23/202611251507.jpg",
+   "taken_at": "2026-11-25T15:07+09:00",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
   }
  ],
  "credit": {

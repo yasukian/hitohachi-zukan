@@ -249,6 +249,13 @@
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": true
+  },
+  {
+   "path": "photos/413/202605221840.jpg",
+   "taken_at": "2026-05-22T18:40+09:00",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
   }
  ],
  "credit": {
