@@ -107,7 +107,7 @@ const fail = (msg) => ({ content: [{ type: 'text', text: msg }], isError: true }
 // （Issue は github-actions[bot] が作るので、リポジトリを Watch している本人にメール通知が届く）。
 // FEEDBACK_NOTIFY_TOKEN（Cloudflare の Secret、通知先リポジトリの Contents: Read and write だけの細かいトークン）が無ければ何もしない。
 async function notifyGitHub(env, entry) {
-  if (!env.FEEDBACK_NOTIFY_TOKEN) return;
+  if (!env.FEEDBACK_NOTIFY_TOKEN) { console.log(JSON.stringify({ event: 'notify', skipped: 'FEEDBACK_NOTIFY_TOKEN is not set' })); return; }
   const repo = env.FEEDBACK_NOTIFY_REPO || 'yasukian/feedback-inbox';
   try {
     const r = await fetch(`https://api.github.com/repos/${repo}/dispatches`, {
