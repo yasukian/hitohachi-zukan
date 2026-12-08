@@ -1,0 +1,33 @@
+# data/ を Hugging Face のデータセットに写す（main の data が変わったとき、または手動）
+# 前提: リポジトリの Secrets に HF_TOKEN、Variables に HF_REPO（例: yasukian/hitohachi-zukan）
+name: Sync to Hugging Face
+on:
+  push:
+    branches: [main]
+    paths: ['data/**']
+  workflow_dispatch:
+jobs:
+  sync:
+    if: ${{ vars.HF_REPO != '' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q "huggingface_hub>=0.30"
+      - name: Upload
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_REPO: ${{ vars.HF_REPO }}
+        run: |
+          python - <<'PY'
+          import os
+          from huggingface_hub import HfApi
+          api = HfApi(token=os.environ['HF_TOKEN'])
+          repo = os.environ['HF_REPO']
+          api.create_repo(repo, repo_type='dataset', exist_ok=True)
+          api.upload_folder(folder_path='data', repo_id=repo, repo_type='dataset',
+                            commit_message='Sync from GitHub yasukian/hitohachi-zukan', delete_patterns=['*'])
+          api.upload_file(path_or_fileobj='hf/README.md', path_in_repo='README.md', repo_id=repo, repo_type='dataset')
+          PY

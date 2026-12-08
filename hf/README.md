@@ -1,0 +1,36 @@
+---
+license: cc-by-4.0
+language:
+- ja
+- en
+pretty_name: Hitohachi Zukan (ひと鉢図鑑) — real-world orchid & bonsai growing records
+tags:
+- agriculture
+- horticulture
+- plants
+- orchid
+- bonsai
+- time-series
+- cyber-physical-systems
+size_categories:
+- n<1K
+configs:
+- config_name: plants
+  data_files: plants.csv
+---
+
+# ひと鉢図鑑 / Hitohachi Zukan
+
+東京の個人宅で育てているラン・盆栽 約500鉢の**実測・実記録データ**（AI の自動生成ではありません）。
+Real-world, grower-recorded and instrument-measured data (not AI-generated) on ~500 potted orchids and bonsai in Tokyo, Japan.
+
+- Every value carries an `origin`: `measured` (instrument), `observed` (grower's record), `derived` (computed), `ai_written` (texts written by Claude).
+- `plants.csv` / `plants/<id>.json`: per-pot records (care history, watering, fertilizer, flowering, light, photos)
+- `environment/`: daily temperature/humidity per location (SwitchBot), reference DLI, Tokyo weather
+- `datapackage.json`: schema, units, provenance (Frictionless Data Package)
+
+Source of truth: https://github.com/yasukian/hitohachi-zukan · Web: https://yasukian.github.io/hitohachi-zukan/ · MCP server: `io.github.yasukian/hitohachi-zukan`
+
+## License / Citation
+Numeric data: CC BY 4.0. Texts and photos: CC BY-SA 4.0.
+寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), https://yasukian.github.io/hitohachi-zukan/

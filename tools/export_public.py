@@ -54,6 +54,25 @@ CAT = {k: v['name'] for k, v in d['G'].items()}
 WCODE = {'0': None, '1': 'watered', '2': 'watered_with_fertilizer', '3': 'misted'}
 asof = datetime.date.fromisoformat(ASOF)
 
+# 写真: 点検を通った写真だけ（PHOTO_APPROVED の写真番号の一覧）。PHOTO_DIR に図鑑から取り出した 1枚ずつの JPEG を置く。
+from PIL import Image
+PHOTO_DIR = os.environ.get('PHOTO_DIR'); APPROVED = set()
+if os.environ.get('PHOTO_APPROVED'):
+    APPROVED = {int(x) for x in json.load(open(os.environ['PHOTO_APPROVED'], encoding='utf-8'))['approved']}
+def photos_of(i):
+    out = []
+    for pid in i.get('ph', []):
+        if pid not in APPROVED or not PHOTO_DIR: continue
+        ts = d['P'][str(pid)][0]
+        rel = f"photos/{i['n']}/{ts}.jpg"
+        dst = f'{OUT}/{rel}'
+        if not os.path.exists(dst):
+            os.makedirs(os.path.dirname(dst), exist_ok=True)
+            im = Image.open(f'{PHOTO_DIR}/{pid}.jpg'); im.save(dst, 'JPEG', quality=88)   # 撮影データ（EXIF）を付けずに保存
+        out.append({'path': rel, 'taken_at': f'{ts[:4]}-{ts[4:6]}-{ts[6:8]}T{ts[8:10]}:{ts[10:12]}+09:00',
+                    'origin': 'photo', 'license': LICENSE_TEXT, 'main': pid == i.get('hero')})
+    return out
+
 def flowering(i):
     ev = [{'date': a, 'detected': fstate(b), 'note': b} for a, b in i.get('fl', [])]
     cur = None
@@ -111,7 +130,7 @@ for i in d['I']:
         'pot_weight': {'origin': 'measured', 'unit': 'g', 'records': [{'date': a, 'time': b, 'grams': c, 'note': e} for a, b, c, e in i.get('wt', [])]} if i.get('wt') else None,
         'ppfd': {'origin': 'measured', 'date': i['ppfd'][0], 'umol_m2_s': i['ppfd'][1]} if i.get('ppfd') else None,
         'light': light,
-        'photos': [],   # 点検後に追加
+        'photos': photos_of(i),
         'credit': CREDIT,
     }
     plant = {k: v for k, v in plant.items() if v not in (None, [], {})}
