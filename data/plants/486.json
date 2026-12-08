@@ -435,6 +435,15 @@
   "total": 123.0,
   "mean": 5.12
  },
+ "photos": [
+  {
+   "path": "photos/486/202610022109.jpg",
+   "taken_at": "2026-10-02T21:09+09:00",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": true
+  }
+ ],
  "credit": {
   "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
   "author": "寧樹庵 (Yasukian)",
