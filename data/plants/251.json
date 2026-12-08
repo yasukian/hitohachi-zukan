@@ -28,61 +28,81 @@
  },
  "flowering": {
   "origin": "observed",
+  "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "bloom_recorded": true,
+  "current_state_last_45_days": {
+   "state": "blooming",
+   "as_of": "2026-11-24"
+  },
   "events": [
    {
     "date": "2026-06-05",
+    "detected": "bud_or_spike",
     "note": "新芽の頂点から花芽らしきものが出ているのを確認"
    },
    {
     "date": "2026-06-10",
+    "detected": "bud_or_spike",
     "note": "同じ茎にもう一つの花芽を確認（2つの茎から2本の花芽）"
    },
    {
     "date": "2026-06-15",
+    "detected": "blooming",
     "note": "1輪開花"
    },
    {
     "date": "2026-06-29",
+    "detected": "blooming",
     "note": "2輪開花中"
    },
    {
     "date": "2026-07-12",
+    "detected": "blooming",
     "note": "2輪開花中"
    },
    {
     "date": "2026-07-15",
+    "detected": "ended",
     "note": "開花したものとは別の新芽には、花芽は着かず作落ちとなった"
    },
    {
     "date": "2026-07-20",
+    "detected": "ended",
     "note": "切り花終了"
    },
    {
     "date": "2026-10-25",
+    "detected": "blooming",
     "note": "1輪開花直前"
    },
    {
     "date": "2026-10-27",
+    "detected": "blooming",
     "note": "1輪開花直前"
    },
    {
     "date": "2026-11-06",
+    "detected": "blooming",
     "note": "1輪開花中（10/25・10/27に開花直前だった花が開花）　花は濃い桃紫色で唇弁の奥が黄色　別のシースからつぼみ2つ（淡い桃色、先端に色が出ている）　ほかのバルブに枯れた黄褐色のシースあり　葉は緑色で張りあり　鉢の外に白い気根が数本、先端…"
    },
    {
     "date": "2026-11-07",
+    "detected": "blooming",
     "note": "3輪開花"
    },
    {
     "date": "2026-11-11",
+    "detected": "blooming",
     "note": "3輪中3輪開花中（11/6のつぼみ2つも開花）　花は濃い桃紫色で唇弁の喉は橙黄色　葉は緑色で張りあり　鉢の外に白い気根が数本　リビングで観賞中"
    },
    {
     "date": "2026-11-17",
+    "detected": "blooming",
     "note": "3輪中3輪開花中"
    },
    {
     "date": "2026-11-24",
+    "detected": "blooming",
     "note": "2輪中2輪開花中"
    }
   ]

@@ -27,33 +27,46 @@
  },
  "flowering": {
   "origin": "observed",
+  "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "bloom_recorded": true,
+  "current_state_last_45_days": {
+   "state": "ended",
+   "as_of": "2026-11-02"
+  },
   "events": [
    {
     "date": "2026-02-19",
+    "detected": "bud_or_spike",
     "note": "シースからつぼみが2つ出る　蜜が多い"
    },
    {
     "date": "2026-03-02",
+    "detected": "blooming",
     "note": "開花間近"
    },
    {
     "date": "2026-03-04",
+    "detected": "blooming",
     "note": "１輪開花　薄いピンク色　花から蜜が出ている"
    },
    {
     "date": "2026-03-21",
+    "detected": "blooming",
     "note": "開花中"
    },
    {
     "date": "2026-07-08",
+    "detected": "bud_or_spike",
     "note": "苔玉はしっかり湿っている。新芽にシース形成確認。1cm"
    },
    {
     "date": "2026-07-12",
+    "detected": "bud_or_spike",
     "note": "新芽の中にシース確認　0.5ｃｍ"
    },
    {
     "date": "2026-11-02",
+    "detected": "ended",
     "note": "リードバルブの2枚の葉の間に数mmの乾いた淡褐色の突起のみで、7月のシースは育たず作落ちとみられる　別のバルブ2本に切り口のある乾いたシースの残り　葉は黄緑色"
    }
   ]

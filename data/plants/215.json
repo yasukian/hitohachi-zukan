@@ -26,17 +26,26 @@
  },
  "flowering": {
   "origin": "observed",
+  "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "bloom_recorded": false,
+  "current_state_last_45_days": {
+   "state": "bud_or_spike",
+   "as_of": "2026-12-05"
+  },
   "events": [
    {
     "date": "2026-10-31",
+    "detected": "bud_or_spike",
     "note": "株元の紫褐色を帯びた新芽は10/06の写真と比べて葉が長く広がり、生育が続いている　花茎1本は10/06から継続して伸びている　上部の葉は緑色　古い根は切り口が乾いて表面が灰緑色　10/06に下へ伸びていた緑色の根は袋の中に入り、緑色で褐色…"
    },
    {
     "date": "2026-11-14",
+    "detected": "bud_or_spike",
     "note": "株元の紫褐色を帯びた新しい葉が数枚あり、展開を続けている　花茎は緑色で上へ伸びている　上の袋の中の根は緑色で黒褐色の斑点あり、下の袋にも根が1本入る　切り口の古い根は灰褐色に乾燥、右へ伸びる根1本は灰褐色で枯れている　古い葉1枚が先端から黄…"
    },
    {
     "date": "2026-12-05",
+    "detected": "bud_or_spike",
     "note": "植替え時の写真所見: 根は短く切り詰め、灰褐色で乾いていて生きた根先なし。葉は濃緑で張りがあり一部紫、長い葉が1枚。花茎は緑。苔玉はこぶし大でワイヤー吊り"
    }
   ]

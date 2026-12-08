@@ -28,9 +28,15 @@
  },
  "flowering": {
   "origin": "observed",
+  "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "bloom_recorded": false,
+  "current_state_last_45_days": {
+   "state": "no_recent_flower_note"
+  },
   "events": [
    {
     "date": "2026-10-28",
+    "detected": "unclear",
     "note": "新芽が複数伸長、株元に小さな新芽2つ　淡黄緑の太い膨らみ1つ（新芽か花芽の鞘か不明）"
    }
   ]

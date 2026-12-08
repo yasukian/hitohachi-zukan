@@ -28,61 +28,81 @@
  },
  "flowering": {
   "origin": "observed",
+  "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "bloom_recorded": true,
+  "current_state_last_45_days": {
+   "state": "bud_or_spike",
+   "as_of": "2026-11-17"
+  },
   "events": [
    {
     "date": "2026-01-21",
+    "detected": "blooming",
     "note": "8/9開花"
    },
    {
     "date": "2026-02-09",
+    "detected": "blooming",
     "note": "満開キープ"
    },
    {
     "date": "2026-02-22",
+    "detected": "ended",
     "note": "1輪落花"
    },
    {
     "date": "2026-03-02",
+    "detected": "blooming",
     "note": "10輪開花中"
    },
    {
     "date": "2026-03-21",
+    "detected": "blooming",
     "note": "開花中"
    },
    {
     "date": "2026-04-12",
+    "detected": "blooming",
     "note": "開花中"
    },
    {
     "date": "2026-04-21",
+    "detected": "blooming",
     "note": "1輪開花中"
    },
    {
     "date": "2026-06-15",
+    "detected": "bud_or_spike",
     "note": "花芽らしきものを確認　1mm"
    },
    {
     "date": "2026-06-23",
+    "detected": "bud_or_spike",
     "note": "8枚目となる頂点葉を確認　2葉と4葉の間に花芽確認"
    },
    {
     "date": "2026-10-04",
+    "detected": "bud_or_spike",
     "note": "花芽確認　1cm"
    },
    {
     "date": "2026-10-14",
+    "detected": "bud_or_spike",
     "note": "花茎伸長中　2cm と　3cm"
    },
    {
     "date": "2026-11-12",
+    "detected": "bud_or_spike",
     "note": "花芽確認　10cm"
    },
    {
     "date": "2026-11-17",
+    "detected": "bud_or_spike",
     "note": "花芽確認　10cm"
    },
    {
     "date": "2026-11-17",
+    "detected": "bud_or_spike",
     "note": "花芽確認　10cm"
    }
   ]

@@ -27,41 +27,56 @@
  },
  "flowering": {
   "origin": "observed",
+  "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "bloom_recorded": true,
+  "current_state_last_45_days": {
+   "state": "blooming",
+   "as_of": "2026-12-03"
+  },
   "events": [
    {
     "date": "2026-01-14",
+    "detected": "blooming",
     "note": "開花"
    },
    {
     "date": "2026-02-09",
+    "detected": "blooming",
     "note": "満開キープ"
    },
    {
     "date": "2026-02-13",
+    "detected": "ended",
     "note": "花終了　花芽を切る"
    },
    {
     "date": "2026-09-26",
+    "detected": "bud_or_spike",
     "note": "シースの中の花芽を確認"
    },
    {
     "date": "2026-10-27",
+    "detected": "bud_or_spike",
     "note": "花芽確認　5cm"
    },
    {
     "date": "2026-11-02",
+    "detected": "bud_or_spike",
     "note": "茎の先から花茎2〜3本が伸び、先端の蕾の塊は緑色で張りあり（10/27の花芽5cmから伸長）　別の茎の頂部に赤褐色の新しいシース（または新葉）1つ　白い気根が鉢の周囲に多数伸び根は良好"
    },
    {
     "date": "2026-11-11",
+    "detected": "blooming",
     "note": "3輪中2輪開花中　花は淡い桃色で唇弁は白く喉が黄色　別の茎の頂部に緑色で先端が紫色のつぼみ1つ　葉は緑色で張りあり　白い気根が鉢の周囲に多数伸びている　リビングで観賞中"
    },
    {
     "date": "2026-11-17",
+    "detected": "blooming",
     "note": "3輪中3輪開花中"
    },
    {
     "date": "2026-12-03",
+    "detected": "blooming",
     "note": "2輪開花（淡いピンク）、ほかの新芽の先につぼみ　白い根が多数、鉢の外まで伸びる"
    }
   ]

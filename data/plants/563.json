@@ -25,13 +25,21 @@
  },
  "flowering": {
   "origin": "observed",
+  "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "bloom_recorded": true,
+  "current_state_last_45_days": {
+   "state": "blooming",
+   "as_of": "2026-12-06"
+  },
   "events": [
    {
     "date": "2026-12-05",
+    "detected": "blooming",
     "note": "入手当日の状態　開花中、白〜クリーム色の細い花が多数（20輪以上）、細い花茎に連なって垂れる　葉は黄緑色でやや淡い、張りあり　最長の葉1枚の縁に黒褐色の点が並ぶ　黄色くなった葉が1〜2枚　水苔の表面に緑の苔　札は「Pths linearif…"
    },
    {
     "date": "2026-12-06",
+    "detected": "blooming",
     "note": "35輪中35輪開花中"
    }
   ]

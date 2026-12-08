@@ -1,4 +1,4 @@
-id,name,scientific_name,category,kind,family,genus,acquired,location,pot,substrate,watering_count_30d,mean_watering_interval_days,last_watered
+﻿id,name,scientific_name,category,kind,family,genus,acquired,location,pot,substrate,watering_count_30d,mean_watering_interval_days,last_watered
 1,モミジ 根連なり,,雑木・花もの,雑木,ムクロジ科,カエデ属,2025-05-31,庭の盆栽棚,化粧鉢 3.5号（平鉢）,雑木用土,11,1.9,2026-12-05
 2,ケヤキ 大,Zelkova serrata,雑木・花もの,雑木,ニレ科,ケヤキ属,2025-05-31,庭の盆栽棚,化粧鉢 3号（平鉢）,雑木用土,11,1.9,2026-12-05
 3,ケヤキ 小,,雑木・花もの,雑木,ニレ科,ケヤキ属,2025-05-31,庭の簡易温室,化粧鉢 2.5号（平鉢）,雑木用土,12,2.2,2026-12-05

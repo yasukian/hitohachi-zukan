@@ -28,9 +28,15 @@
  },
  "flowering": {
   "origin": "observed",
+  "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "bloom_recorded": false,
+  "current_state_last_45_days": {
+   "state": "no_recent_flower_note"
+  },
   "events": [
    {
     "date": "2026-11-02",
+    "detected": "unclear",
     "note": "葉の付け根に暗褐色の乾いた小さな残渣（花茎跡かシース跡か不明）　バルブの縦じわがさらに深く、大きい葉に波打つしわが出て垂れる（10/28から悪化）　水苔が厚い　根の傷みによる吸水不良の可能性があり根の確認が必要"
    }
   ]

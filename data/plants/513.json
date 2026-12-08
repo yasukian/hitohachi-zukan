@@ -27,17 +27,26 @@
  },
  "flowering": {
   "origin": "observed",
+  "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "bloom_recorded": true,
+  "current_state_last_45_days": {
+   "state": "blooming",
+   "as_of": "2026-11-17"
+  },
   "events": [
    {
     "date": "2026-11-04",
+    "detected": "blooming",
     "note": "5輪開花中（花茎3本）　花は濃い桃紫色　葉は緑色　葉のない古いバルブは白っぽく乾いている　鉢の外に根が数本出ている"
    },
    {
     "date": "2026-11-11",
+    "detected": "blooming",
     "note": "5輪中5輪開花中　花は濃い桃紫色で唇弁の奥が濃い赤紫　葉は緑色　葉のない古いバルブは白っぽく乾いている　鉢の外に根が数本出ている"
    },
    {
     "date": "2026-11-17",
+    "detected": "blooming",
     "note": "5輪中5輪開花中"
    }
   ]

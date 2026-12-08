@@ -26,13 +26,21 @@
  },
  "flowering": {
   "origin": "observed",
+  "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "bloom_recorded": false,
+  "current_state_last_45_days": {
+   "state": "bud_or_spike",
+   "as_of": "2026-12-06"
+  },
   "events": [
    {
     "date": "2026-12-05",
+    "detected": "bud_or_spike",
     "note": "入手当日の状態　茎の立つ株が数本あり、先に丸い捕虫葉が輪生する　葉は黄緑色で腺毛は赤、粘液の粒がつく　茎の2〜3本は鉢の外へ倒れている　花茎1本、先端に赤褐色の蕾が巻いている（未開花）　用土は黄褐色の粒状"
    },
    {
     "date": "2026-12-06",
+    "detected": "bud_or_spike",
     "note": "花芽確認　6cm"
    }
   ]

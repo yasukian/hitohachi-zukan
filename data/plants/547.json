@@ -28,9 +28,16 @@
  },
  "flowering": {
   "origin": "observed",
+  "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "bloom_recorded": false,
+  "current_state_last_45_days": {
+   "state": "none_seen",
+   "as_of": "2026-11-23"
+  },
   "events": [
    {
     "date": "2026-11-23",
+    "detected": "none_seen",
     "note": "バルブ5個（実測）　最長葉10cm（実測）　草丈（鉢縁〜最上葉先）約14cm・葉張り最大約11.5cm（写真推定、誤差±15%程度）　黄緑色の若い葉1枚　花芽・シースは確認できず　葉先の褐変2枚　葉面に白い付着跡　白く乾いた気根が鉢上に多数…"
    }
   ]

@@ -27,21 +27,30 @@
  },
  "flowering": {
   "origin": "observed",
+  "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "bloom_recorded": true,
+  "current_state_last_45_days": {
+   "state": "no_recent_flower_note"
+  },
   "events": [
    {
     "date": "2026-03-21",
+    "detected": "blooming",
     "note": "開花中"
    },
    {
     "date": "2026-04-12",
+    "detected": "bud_or_spike",
     "note": "花芽2枝確認"
    },
    {
     "date": "2026-04-17",
+    "detected": "blooming",
     "note": "新芽2つ確認　花芽2つ確認　開花中"
    },
    {
     "date": "2026-05-07",
+    "detected": "blooming",
     "note": "購入以降、ずっと新芽が出て開花し続けている"
    }
   ]

@@ -27,21 +27,31 @@
  },
  "flowering": {
   "origin": "observed",
+  "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "bloom_recorded": false,
+  "current_state_last_45_days": {
+   "state": "bud_or_spike",
+   "as_of": "2026-11-21"
+  },
   "events": [
    {
     "date": "2026-11-20",
+    "detected": "bud_or_spike",
     "note": "黒ポット、表面に苔　細長い葉は濃緑で張りあり　褐色の細長い鞘3本は花芽（売主に確認済み）"
    },
    {
     "date": "2026-11-21",
+    "detected": "bud_or_spike",
     "note": "花芽確認　15cm"
    },
    {
     "date": "2026-11-21",
+    "detected": "bud_or_spike",
     "note": "花芽確認　15cm"
    },
    {
     "date": "2026-11-21",
+    "detected": "bud_or_spike",
     "note": "花芽確認　15cm"
    }
   ]

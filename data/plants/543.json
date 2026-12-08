@@ -28,9 +28,16 @@
  },
  "flowering": {
   "origin": "observed",
+  "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "bloom_recorded": false,
+  "current_state_last_45_days": {
+   "state": "bud_or_spike",
+   "as_of": "2026-11-23"
+  },
   "events": [
    {
     "date": "2026-11-23",
+    "detected": "bud_or_spike",
     "note": "葉10枚（実測）　最長葉14cm（実測）　花茎1本・長さ13.5cm（実測）・節2・先端に蕾2〜3個（未開花）　葉張り約20.5cm・草丈（鉢縁〜最上葉先）約17.5cm（写真推定、誤差±15%程度）　古い葉に白っぽい斑状の跡が目立つ　水苔…"
    }
   ]

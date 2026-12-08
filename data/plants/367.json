@@ -27,13 +27,20 @@
  },
  "flowering": {
   "origin": "observed",
+  "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "bloom_recorded": false,
+  "current_state_last_45_days": {
+   "state": "no_recent_flower_note"
+  },
   "events": [
    {
     "date": "2026-05-09",
+    "detected": "bud_or_spike",
     "note": "下から2番目の葉の上側に花芽確認"
    },
    {
     "date": "2026-06-09",
+    "detected": "bud_or_spike",
     "note": "花芽らしきものあり　新葉14cm　新根5　葉数8　下の葉2枚は黄変で引退期　根張りが強い　葉厚も十分"
    }
   ]

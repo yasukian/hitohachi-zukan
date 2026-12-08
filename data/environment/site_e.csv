@@ -1,4 +1,4 @@
-date,t_min_c,t_max_c,t_mean_c,rh_min_pct,rh_max_pct,rh_mean_pct,t_day_mean_c,t_night_mean_c,full_day_coverage
+﻿date,t_min_c,t_max_c,t_mean_c,rh_min_pct,rh_max_pct,rh_mean_pct,t_day_mean_c,t_night_mean_c,full_day_coverage
 2026-11-20,6.7,21.1,12.3,18,56,37,15.3,8.8,1
 2026-11-21,2.9,21.5,10.2,24,70,47,14.1,6.3,1
 2026-11-22,2.0,21.7,9.5,23,71,49,13.5,5.5,1

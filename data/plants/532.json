@@ -26,25 +26,36 @@
  },
  "flowering": {
   "origin": "observed",
+  "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "bloom_recorded": true,
+  "current_state_last_45_days": {
+   "state": "blooming",
+   "as_of": "2026-12-02"
+  },
   "events": [
    {
     "date": "2026-11-20",
+    "detected": "bud_or_spike",
     "note": "白いプラ鉢　花茎1本につぼみ5個（濃紫）　複数の葉に黒褐色の小斑点が散在、2枚の葉先が黒褐色に枯れ込む　新しいバルブは緑で張りあり"
    },
    {
     "date": "2026-11-21",
+    "detected": "bud_or_spike",
     "note": "開花近し"
    },
    {
     "date": "2026-11-27",
+    "detected": "blooming",
     "note": "5輪中1輪開花"
    },
    {
     "date": "2026-12-02",
+    "detected": "blooming",
     "note": "5輪中5輪開花"
    },
    {
     "date": "2026-12-02",
+    "detected": "blooming",
     "note": "花茎1本に5輪開花（紫）　複数の葉に黒褐色の小斑点、1枚の葉先が黒褐色に枯れ込む（11/20 と同様）"
    }
   ]

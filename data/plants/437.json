@@ -28,53 +28,71 @@
  },
  "flowering": {
   "origin": "observed",
+  "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "bloom_recorded": true,
+  "current_state_last_45_days": {
+   "state": "ended",
+   "as_of": "2026-11-27"
+  },
   "events": [
    {
     "date": "2026-06-15",
+    "detected": "blooming",
     "note": "7輪中2輪開花"
    },
    {
     "date": "2026-06-18",
+    "detected": "blooming",
     "note": "２輪開花"
    },
    {
     "date": "2026-06-29",
+    "detected": "blooming",
     "note": "5輪中1輪開花"
    },
    {
     "date": "2026-07-12",
+    "detected": "blooming",
     "note": "開花中"
    },
    {
     "date": "2026-07-15",
+    "detected": "blooming",
     "note": "下葉が離層形成の末、１葉脱落　現在5葉 6輪中3輪開花中"
    },
    {
     "date": "2026-09-20",
+    "detected": "blooming",
     "note": "2輪開花中"
    },
    {
     "date": "2026-10-14",
+    "detected": "blooming",
     "note": "開花中"
    },
    {
     "date": "2026-11-04",
+    "detected": "blooming",
     "note": "3輪開花中　つぼみ2つ（1つは淡紫色で開花間近）　古い花茎は茶色く枯れて輪のように曲がっている　もう1本の花茎の先に緑色の小さなつぼみ　葉は小さく銀緑色のまだら模様、一部は赤褐色"
    },
    {
     "date": "2026-11-11",
+    "detected": "blooming",
     "note": "3輪中2輪開花中（11/4の3輪開花からは1輪減少）　花は淡い桃紫色で唇弁に橙赤色の縞　淡緑〜桃色のつぼみ1つ　古い花茎は茶色く枯れて輪のように曲がっている　葉は銀緑色のまだら模様"
    },
    {
     "date": "2026-11-17",
+    "detected": "blooming",
     "note": "2輪中2輪開花中"
    },
    {
     "date": "2026-11-21",
+    "detected": "blooming",
     "note": "1輪中1輪開花中"
    },
    {
     "date": "2026-11-27",
+    "detected": "ended",
     "note": "花期終了"
    }
   ]

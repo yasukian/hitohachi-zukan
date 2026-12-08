@@ -28,13 +28,21 @@
  },
  "flowering": {
   "origin": "observed",
+  "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "bloom_recorded": true,
+  "current_state_last_45_days": {
+   "state": "blooming",
+   "as_of": "2026-11-01"
+  },
   "events": [
    {
     "date": "2026-10-09",
+    "detected": "bud_or_spike",
     "note": "シースが破れ花茎が2本出てきた"
    },
    {
     "date": "2026-11-01",
+    "detected": "blooming",
     "note": "自宅の外で展示中に開花　1輪開花中　小輪で花は赤、唇弁の中心が黄色　葉は緑色で細長く張りあり　写真は11/01に自宅の外で3鉢まとめて撮影（iPhone）"
    }
   ]

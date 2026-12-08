@@ -28,21 +28,31 @@
  },
  "flowering": {
   "origin": "observed",
+  "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "bloom_recorded": true,
+  "current_state_last_45_days": {
+   "state": "blooming",
+   "as_of": "2026-11-25"
+  },
   "events": [
    {
     "date": "2026-11-06",
+    "detected": "blooming",
     "note": "2輪開花中（花茎1本）　花弁は赤褐色、唇弁は白地に赤い斑点　葉は緑色、一部の葉先が枯れて茶色　長い葉1枚が大きく垂れ下がる"
    },
    {
     "date": "2026-11-17",
+    "detected": "blooming",
     "note": "2輪中2輪開花中"
    },
    {
     "date": "2026-11-23",
+    "detected": "blooming",
     "note": "2輪開花継続（花茎1本、11/06の記録から開花が続く）　花弁は赤褐色〜緑褐色　唇弁は白〜淡黄地に赤い斑点　葉先の枯れた葉あり　長い葉1枚が大きく垂れ下がる（11/06と同じ）　褐色に枯れた葉が数枚"
    },
    {
     "date": "2026-11-25",
+    "detected": "blooming",
     "note": "花茎に花2輪が開花（花弁は赤褐色、唇弁は黄緑）　葉は濃緑　古い葉1～2枚が茶色く枯れる　温室では葉先が上の棚板に当たる"
    }
   ]

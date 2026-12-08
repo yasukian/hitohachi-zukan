@@ -80,7 +80,7 @@ async function getText(env, path) {
   return r.text();
 }
 function csvRows(text) {
-  const [head, ...lines] = text.trim().split(/\r?\n/);
+  const [head, ...lines] = text.replace(/^\uFEFF/, '').trim().split(/\r?\n/);
   const cols = head.split(',');
   return lines.map((l) => Object.fromEntries(l.split(',').map((v, i) => [cols[i], v === '' ? null : isNaN(v) ? v : Number(v)])));
 }

@@ -27,9 +27,16 @@
  },
  "flowering": {
   "origin": "observed",
+  "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "bloom_recorded": false,
+  "current_state_last_45_days": {
+   "state": "none_seen",
+   "as_of": "2026-12-05"
+  },
   "events": [
    {
     "date": "2026-12-05",
+    "detected": "none_seen",
     "note": "入手当日の状態　細い葉が密に茂る（30枚以上）、濃緑で光沢と張りあり　葉先の枯れなし　花・花芽は見えない　水苔の表面に苔と小さな芽生え　札の表記は「Coelogyne lucabanensis セロジネ ルカバンエンシス」"
    }
   ]

@@ -26,33 +26,46 @@
  },
  "flowering": {
   "origin": "observed",
+  "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "bloom_recorded": false,
+  "current_state_last_45_days": {
+   "state": "bud_or_spike",
+   "as_of": "2026-12-07"
+  },
   "events": [
    {
     "date": "2026-10-10",
+    "detected": "bud_or_spike",
     "note": "花芽らしきもの確認　0.5cm"
    },
    {
     "date": "2026-10-14",
+    "detected": "bud_or_spike",
     "note": "花芽らしきもの確認　1cm"
    },
    {
     "date": "2026-11-06",
+    "detected": "bud_or_spike",
     "note": "印をつけた斑はすべて輪の中に収まり広がりなし　中央の葉は乾ききって灰褐色　花茎は緑色を保つ　新葉の展開なし　隔離継続　測定器21.5℃・湿度68%"
    },
    {
     "date": "2026-11-12",
+    "detected": "bud_or_spike",
     "note": "花芽確認　18cm"
    },
    {
     "date": "2026-11-14",
+    "detected": "unclear",
     "note": "【経緯】10/23 上部の葉に黄斑とクレーター状の凹み（PPFD約51、植え込みが他株と異なる）で隔離→10/28〜31 中央の葉が黄色から褐色に枯れ込む→11/06 印の斑は輪の中で止まり、中央の葉は灰褐色に乾燥、新葉の展開なし→11/1…"
    },
    {
     "date": "2026-11-17",
+    "detected": "bud_or_spike",
     "note": "花芽確認　26cm"
    },
    {
     "date": "2026-12-07",
+    "detected": "bud_or_spike",
     "note": "写真の所見　葉に黄色い斑が数か所あり、それぞれ黒い輪で囲んである（印を付けて経過を見ている箇所と思われる）。輪の外へ広がっているかを次回比べる。葉の張りはあり、根は白く鉢外に多数。花茎は先端まで緑"
    }
   ]

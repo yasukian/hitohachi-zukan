@@ -27,33 +27,46 @@
  },
  "flowering": {
   "origin": "observed",
+  "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "bloom_recorded": true,
+  "current_state_last_45_days": {
+   "state": "blooming",
+   "as_of": "2026-11-17"
+  },
   "events": [
    {
     "date": "2026-09-26",
+    "detected": "bud_or_spike",
     "note": "花茎が伸びている"
    },
    {
     "date": "2026-10-09",
+    "detected": "bud_or_spike",
     "note": "花茎3本確認"
    },
    {
     "date": "2026-10-14",
+    "detected": "bud_or_spike",
     "note": "3本出ている花茎のうち最初にでたものは枯れているように見える"
    },
    {
     "date": "2026-11-04",
+    "detected": "blooming",
     "note": "約65輪開花中（花穂2本：左は約45輪でほぼ全体が開花、右は上半分の約20輪が開花し下半分はつぼみ）　10/14に枯れて見えた最初の花茎は白く枯れている　葉は濃い緑色で張りあり　株元に枯れた葉鞘あり"
    },
    {
     "date": "2026-11-11",
+    "detected": "blooming",
     "note": "約65輪中約65輪開花中（花穂2本とも先端まで開花。輪数は11/4の約65輪からの推定）　花は淡い黄色　中央に枯れた細い花茎1本　葉は濃い緑色で張りあり"
    },
    {
     "date": "2026-11-12",
+    "detected": "blooming",
     "note": "66輪中66輪開花中"
    },
    {
     "date": "2026-11-17",
+    "detected": "blooming",
     "note": "66輪中66輪開花中"
    }
   ]

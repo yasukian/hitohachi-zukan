@@ -24,9 +24,16 @@
  },
  "flowering": {
   "origin": "observed",
+  "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "bloom_recorded": true,
+  "current_state_last_45_days": {
+   "state": "blooming",
+   "as_of": "2026-12-05"
+  },
   "events": [
    {
     "date": "2026-12-05",
+    "detected": "blooming",
     "note": "入手当日の状態　開花中、白い花が5〜6輪　副花冠は広いラッパ形、葯は黄色　花茎の苞は褐色に乾く　細い葉が多数、緑で張りあり　用土は白っぽい粒状　札は「ナルキサス カンタブリクス・フォリオスス」"
    }
   ]

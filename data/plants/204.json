@@ -25,53 +25,71 @@
  },
  "flowering": {
   "origin": "observed",
+  "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "bloom_recorded": true,
+  "current_state_last_45_days": {
+   "state": "blooming",
+   "as_of": "2026-11-17"
+  },
   "events": [
    {
     "date": "2025-12-13",
+    "detected": "blooming",
     "note": "ピンク色の花がもう３週間くらい咲いている"
    },
    {
     "date": "2026-01-29",
+    "detected": "bud_or_spike",
     "note": "花芽を1個確認"
    },
    {
     "date": "2026-02-08",
+    "detected": "bud_or_spike",
     "note": "花芽伸張"
    },
    {
     "date": "2026-02-14",
+    "detected": "blooming",
     "note": "1輪開花"
    },
    {
     "date": "2026-02-19",
+    "detected": "blooming",
     "note": "1輪開花中、つぼみ1輪確認"
    },
    {
     "date": "2026-03-02",
+    "detected": "blooming",
     "note": "2輪開花中"
    },
    {
     "date": "2026-03-06",
+    "detected": "ended",
     "note": "1輪落花"
    },
    {
     "date": "2026-03-21",
+    "detected": "blooming",
     "note": "1輪開花中"
    },
    {
     "date": "2026-04-12",
+    "detected": "blooming",
     "note": "2輪開花中"
    },
    {
     "date": "2026-05-07",
+    "detected": "blooming",
     "note": "1輪開花"
    },
    {
     "date": "2026-05-22",
+    "detected": "bud_or_spike",
     "note": "2輪花芽確認"
    },
    {
     "date": "2026-11-17",
+    "detected": "blooming",
     "note": "1輪中1輪開花"
    }
   ]

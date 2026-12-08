@@ -28,29 +28,41 @@
  },
  "flowering": {
   "origin": "observed",
+  "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "bloom_recorded": true,
+  "current_state_last_45_days": {
+   "state": "blooming",
+   "as_of": "2026-12-06"
+  },
   "events": [
    {
     "date": "2026-09-26",
+    "detected": "blooming",
     "note": "開花中"
    },
    {
     "date": "2026-11-04",
+    "detected": "blooming",
     "note": "4輪開花中　花茎の先端に緑色のつぼみ1つ　花は白地で、唇弁と花の中心が淡い紫　花茎は支柱に固定　葉は緑色"
    },
    {
     "date": "2026-11-11",
+    "detected": "blooming",
     "note": "7輪中5輪開花中（11/4の4輪から増加）　花は白地で唇弁が淡い紫　つぼみ2つ（1つは唇弁の紫が見え開花間近、1つは緑色）　花茎は支柱に固定　花序にクモの糸のような細い糸が付着"
    },
    {
     "date": "2026-11-17",
+    "detected": "blooming",
     "note": "9輪中7輪開花中"
    },
    {
     "date": "2026-12-06",
+    "detected": "blooming",
     "note": "3輪中2輪開花中"
    },
    {
     "date": "2026-12-06",
+    "detected": "blooming",
     "note": "写真の所見　鉢の表面にカタバミのような雑草が生えている（未除去なら次回除く）。葉は明るい緑で張りがあり、細かい褐色の点が散る（この種の色素の点とみられる）。花茎の先で白花が1輪咲いている"
    }
   ]

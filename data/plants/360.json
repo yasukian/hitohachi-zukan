@@ -28,33 +28,46 @@
  },
  "flowering": {
   "origin": "observed",
+  "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "bloom_recorded": true,
+  "current_state_last_45_days": {
+   "state": "blooming",
+   "as_of": "2026-12-02"
+  },
   "events": [
    {
     "date": "2026-09-26",
+    "detected": "bud_or_spike",
     "note": "シースの中の花芽を確認"
    },
    {
     "date": "2026-10-09",
+    "detected": "bud_or_spike",
     "note": "シースの中の花芽確認"
    },
    {
     "date": "2026-10-27",
+    "detected": "ended",
     "note": "シースのカバーは枯れている　作落ちの可能性あり"
    },
    {
     "date": "2026-11-02",
+    "detected": "ended",
     "note": "バルブ頂部のシースが白っぽく乾いて裂けている（作落ちの可能性が高い）　別の芽の葉の間に先端が褐色の小さなシース1つ　ほぼ全葉が赤紫色を帯び、葉先の黄変・枯れ込みが複数　古いバルブの葉1枚が黄変し中央に黒褐色の斑　右側に緑色の新芽1つ"
    },
    {
     "date": "2026-12-02",
+    "detected": "blooming",
     "note": "2輪中2輪開花"
    },
    {
     "date": "2026-12-02",
+    "detected": "blooming",
     "note": "3輪中1輪開花"
    },
    {
     "date": "2026-12-02",
+    "detected": "blooming",
     "note": "黄色の花が3輪開花　葉はやや細く、一部に赤紫の色づき"
    }
   ]

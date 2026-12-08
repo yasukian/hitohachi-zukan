@@ -33,7 +33,7 @@
   "ラン",
   "盆栽"
  ],
- "created": "2026-12-08T15:17:00+09:00",
+ "created": "2026-12-08T15:57:54+09:00",
  "citation": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
  "provenance": {
   "origin_values": {
@@ -136,7 +136,7 @@
      }
     ]
    },
-   "hash": "sha256:5d680d695bc577a41327ae4c1c8dde2277cbeb4ac42a1c3ab562021ff02e15ae"
+   "hash": "sha256:043e5904b030515417e1ea22f22c7f15aeea361a787a5c672dc5deefd77b8847"
   },
   {
    "name": "reference-dli-weather",
@@ -149,7 +149,7 @@
      "name": "CC-BY-4.0"
     }
    ],
-   "hash": "sha256:23d630919f6d1802260ec67880b2d60191e37af4b2a2471b66c3d9416db97a22"
+   "hash": "sha256:e7dd3cd3a3dbc68c18e17a27fbec089054c59f75d9ff323b35483516f7f21067"
   },
   {
    "name": "environment-a",
@@ -225,7 +225,7 @@
      }
     ]
    },
-   "hash": "sha256:ca8e9aa0a8d9b7714db5a0d45cd07e0ea61fa4ca86bb2d063c2b77889efd3f46"
+   "hash": "sha256:16f2466d0fc0dd1b9eea4e85dc761aade4a092eac81f16576fc5d3d93572d803"
   },
   {
    "name": "environment-b",
@@ -301,7 +301,7 @@
      }
     ]
    },
-   "hash": "sha256:124ecc20298f16773c6d71edf873fe78d03f52b9bbc19376a212a13737bfc128"
+   "hash": "sha256:2c7b80290c196c0b8f8cadff517ef637c48888758f6c1f85ce6b158f84bf7ac6"
   },
   {
    "name": "environment-c",
@@ -377,7 +377,7 @@
      }
     ]
    },
-   "hash": "sha256:4c5f1e7c2f1ba744ee533e9d5759012c69db6b86cb02093825b3b3ea220d5b8e"
+   "hash": "sha256:1cd20841bb6874fc2c59dd47a2355cfcff7b0c18b8dce4a6484a841f488d6fdb"
   },
   {
    "name": "environment-d",
@@ -453,7 +453,7 @@
      }
     ]
    },
-   "hash": "sha256:d4a43470a0c3af8edec10b41d8b0fc26d052c054ed92e17ed55f1c8fe6f4bfbf"
+   "hash": "sha256:b9a42f36a53e4edc8fe45eac8dde477a30e71f3ac96f1e20adec04cbdfa711e9"
   },
   {
    "name": "environment-e",
@@ -529,7 +529,7 @@
      }
     ]
    },
-   "hash": "sha256:95c421b12e6eb03c5dfcac34376c1d583725571c3e99f19f6d221d859a338b5a"
+   "hash": "sha256:0b6207360dc870c2ee1d7ce7c304648736c08a1dd422baa8e732d1788dd34163"
   },
   {
    "name": "environment-f",
@@ -605,7 +605,7 @@
      }
     ]
    },
-   "hash": "sha256:b21bde93fa8edf17980aa2cb0740810f967cdd0f4adadf8221ba63318e976b54"
+   "hash": "sha256:46a403d08474a9109b164a6b9b0c92ae00c5752df48dd1e1560f25687b326169"
   }
  ]
 }

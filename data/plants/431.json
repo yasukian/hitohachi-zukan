@@ -28,49 +28,66 @@
  },
  "flowering": {
   "origin": "observed",
+  "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "bloom_recorded": true,
+  "current_state_last_45_days": {
+   "state": "bud_or_spike",
+   "as_of": "2026-11-17"
+  },
   "events": [
    {
     "date": "2026-06-09",
+    "detected": "blooming",
     "note": "開花直前　新根不明　新葉なし　葉数5　葉は通常　植え替えが必要"
    },
    {
     "date": "2026-07-01",
+    "detected": "blooming",
     "note": "開花直前　３輪"
    },
    {
     "date": "2026-07-12",
+    "detected": "blooming",
     "note": "開花中"
    },
    {
     "date": "2026-07-15",
+    "detected": "blooming",
     "note": "最後の1輪が開花中"
    },
    {
     "date": "2026-07-22",
+    "detected": "ended",
     "note": "花期終了につき、花茎を除去"
    },
    {
     "date": "2026-09-26",
+    "detected": "bud_or_spike",
     "note": "花芽らしきものを確認"
    },
    {
     "date": "2026-10-14",
+    "detected": "bud_or_spike",
     "note": "花茎伸長中　18cm"
    },
    {
     "date": "2026-10-21",
+    "detected": "bud_or_spike",
     "note": "２本目の花茎を確認"
    },
    {
     "date": "2026-11-12",
+    "detected": "bud_or_spike",
     "note": "花芽確認　40cm"
    },
    {
     "date": "2026-11-17",
+    "detected": "bud_or_spike",
     "note": "花芽確認　40cm"
    },
    {
     "date": "2026-12-06",
+    "detected": "unclear",
     "note": "写真の所見（症状の出ていない胡蝶蘭の散布・剪定のとき）　下葉1枚が黄変して赤紫の筋が入り、基部が褐色に腐って乾いていた（写真 2245〜2246）。この葉を切除（2250 は切った葉）。残りの葉は銀灰色の斑の地に変わりなく、張りあり。根は気…"
    }
   ]

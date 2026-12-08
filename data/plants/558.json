@@ -26,13 +26,21 @@
  },
  "flowering": {
   "origin": "observed",
+  "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "bloom_recorded": false,
+  "current_state_last_45_days": {
+   "state": "bud_or_spike",
+   "as_of": "2026-12-06"
+  },
   "events": [
    {
     "date": "2026-12-05",
+    "detected": "bud_or_spike",
     "note": "入手当日の状態　ロゼットは鉢いっぱいに広がる　葉はへら形で黄緑色、縁と腺毛が赤い　花茎3本、1本は長く伸びて先端に蕾数個（未開花）、2本は伸長中で先が巻く　中心に新葉　葉の上に黒い粒が数か所（捕虫の跡かどうか不明）"
    },
    {
     "date": "2026-12-06",
+    "detected": "bud_or_spike",
     "note": "花芽確認　10cm"
    }
   ]

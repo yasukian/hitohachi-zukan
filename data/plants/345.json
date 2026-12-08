@@ -25,29 +25,41 @@
  },
  "flowering": {
   "origin": "observed",
+  "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "bloom_recorded": true,
+  "current_state_last_45_days": {
+   "state": "bud_or_spike",
+   "as_of": "2026-12-02"
+  },
   "events": [
    {
     "date": "2026-05-22",
+    "detected": "blooming",
     "note": "開花中"
    },
    {
     "date": "2026-06-10",
+    "detected": "blooming",
     "note": "新葉確認　開花中"
    },
    {
     "date": "2026-08-12",
+    "detected": "blooming",
     "note": "開花中　株が7つに増えている"
    },
    {
     "date": "2026-11-11",
+    "detected": "blooming",
     "note": "1輪中1輪開花中　花茎の先に淡いピンク色の花が1輪開花（5弁・黄色い葯が見える）　花茎の基部寄りに花後か蕾らしい茶色い部分あり　葉は赤色で腺毛に粘液の露がついている　鉢面は一面コケで覆われ、白い小さな落ち葉状のものが1つ載っている"
    },
    {
     "date": "2026-11-12",
+    "detected": "bud_or_spike",
     "note": "13輪中0輪開花中"
    },
    {
     "date": "2026-12-02",
+    "detected": "bud_or_spike",
     "note": "苔の中に小株が多数　花茎4本、先端に褐色の萼（花後）とつぼみ"
    }
   ]

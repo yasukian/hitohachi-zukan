@@ -27,33 +27,46 @@
  },
  "flowering": {
   "origin": "observed",
+  "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "bloom_recorded": false,
+  "current_state_last_45_days": {
+   "state": "bud_or_spike",
+   "as_of": "2026-11-17"
+  },
   "events": [
    {
     "date": "2026-05-09",
+    "detected": "bud_or_spike",
     "note": "下から2番目の葉の上側に花芽確認"
    },
    {
     "date": "2026-05-12",
+    "detected": "bud_or_spike",
     "note": "下から2番目の葉の上側に花芽確認"
    },
    {
     "date": "2026-05-20",
+    "detected": "bud_or_spike",
     "note": "下から4番目の葉の上に花芽確認、また傷をつけた芽は復活したように見えるが花芽かどうかはわからない"
    },
    {
     "date": "2026-06-09",
+    "detected": "bud_or_spike",
     "note": "花芽4cm　脇芽4cm,1cm 　新根2　葉数6　葉は充実　根の張りが弱い"
    },
    {
     "date": "2026-10-14",
+    "detected": "bud_or_spike",
     "note": "花茎伸長中　4cm"
    },
    {
     "date": "2026-11-12",
+    "detected": "bud_or_spike",
     "note": "花芽確認　21cm"
    },
    {
     "date": "2026-11-17",
+    "detected": "bud_or_spike",
     "note": "花芽確認　27cm"
    }
   ]

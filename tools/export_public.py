@@ -30,6 +30,18 @@ def scrub(s):
     for a, b in SCRUB: s = s.replace(a, b)
     return s
 
+# 花の記録の自動判定（図鑑の build2.py の fstate と同じ規則。12/08 に「花茎跡」「開花前…中に開花」を修正）
+def fstate(t):
+    if re.search(r'花期終了|花終|咲き終|花がら|落花|作落ち', t): return 'ended'
+    if re.search(r'花茎かどうか不明|古い花茎を[^　]*除|(花茎|シース|花芽)跡|花芽の鞘か不明', t): return 'unclear'
+    if re.search(r'確認できず|見当たらない|花芽なし|なし$|(花|花芽|蕾|つぼみ)は見えない', t): return 'none_seen'
+    m = re.search(r'(\d+)輪中(\d+)輪', t)
+    if m: return 'blooming' if int(m.group(2)) > 0 else 'bud_or_spike'
+    if re.search(r'開花近し|間もなく', t): return 'bud_or_spike'
+    if re.search(r'開花|満開|咲', t) and (not re.search(r'開花前|未開花|開花しなかった', t) or re.search(r'輪開花|開花中|中に開花', t)): return 'blooming'
+    if re.search(r'花芽|蕾|つぼみ|シース|花茎|花房', t): return 'bud_or_spike'
+    return 'unclear'
+
 def deep(x):
     if isinstance(x, str): return scrub(x)
     if isinstance(x, list): return [deep(y) for y in x]
@@ -41,6 +53,20 @@ os.makedirs(OUT + '/environment', exist_ok=True)
 CAT = {k: v['name'] for k, v in d['G'].items()}
 WCODE = {'0': None, '1': 'watered', '2': 'watered_with_fertilizer', '3': 'misted'}
 asof = datetime.date.fromisoformat(ASOF)
+
+def flowering(i):
+    ev = [{'date': a, 'detected': fstate(b), 'note': b} for a, b in i.get('fl', [])]
+    cur = None
+    for e in ev:
+        if (asof - datetime.date.fromisoformat(e['date'])).days <= 45 and e['detected'] != 'unclear':
+            cur = {'state': e['detected'], 'as_of': e['date']}
+    return {'origin': 'observed',
+            'about': ('Notes from the grower that mention flowers, buds or flower stalks. "detected" is a keyword-based '
+                      'classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. '
+                      '花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。'),
+            'bloom_recorded': any(e['detected'] == 'blooming' for e in ev),
+            'current_state_last_45_days': cur or {'state': 'no_recent_flower_note'},
+            'events': ev}
 
 rows = []
 for i in d['I']:
@@ -76,7 +102,7 @@ for i in d['I']:
         'pot': i.get('pot'), 'substrate': i.get('soil'),
         'description': {'origin': 'ai_written', 'license': LICENSE_TEXT, 'text': i.get('intro'), 'trivia': i.get('tri')},
         'current_status': {'origin': 'observed', 'date': (i.get('now') or [None, None])[0], 'text': (i.get('now') or [None, None])[1]},
-        'flowering': {'origin': 'observed', 'events': [{'date': a, 'note': b} for a, b in i.get('fl', [])]},
+        'flowering': flowering(i),
         'history': {'origin': 'observed', 'license_of_notes': LICENSE_TEXT, 'events': [{'date': a, 'type': b, 'note': c} for a, b, c in i.get('tl', [])]},
         'watering': {'origin': 'observed', 'window_days': len(wd), 'events': watering,
                      'count_30d': i.get('w', {}).get('n30'), 'mean_interval_days_30d': i.get('w', {}).get('iv'),
@@ -97,7 +123,7 @@ for i in d['I']:
                  'mean_watering_interval_days': i.get('w', {}).get('iv', ''), 'last_watered': i.get('w', {}).get('last', '')})
 
 PCOLS = list(rows[0].keys())
-with open(OUT + '/plants.csv', 'w', newline='', encoding='utf-8') as f:
+with open(OUT + '/plants.csv', 'w', newline='', encoding='utf-8-sig') as f:
     w = csv.DictWriter(f, PCOLS); w.writeheader(); w.writerows(rows)
 json.dump({'credit': CREDIT, 'as_of': ASOF, 'plants': rows}, open(OUT + '/plants.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
@@ -107,12 +133,12 @@ ECOLS = ['date', 't_min_c', 't_max_c', 't_mean_c', 'rh_min_pct', 'rh_max_pct', '
 sites = []
 for k, s in E['S'].items():
     fn = f'environment/site_{k}.csv'
-    with open(OUT + '/' + fn, 'w', newline='', encoding='utf-8') as f:
+    with open(OUT + '/' + fn, 'w', newline='', encoding='utf-8-sig') as f:
         w = csv.writer(f); w.writerow(ECOLS)
         for j, r in enumerate(s['d']):
             if r: w.writerow([(d0 + datetime.timedelta(days=j)).isoformat()] + ['' if v is None else v for v in r])
     sites.append({'id': k, 'name': s['nm'], 'path': fn})
-with open(OUT + '/environment/reference_dli_weather.csv', 'w', newline='', encoding='utf-8') as f:
+with open(OUT + '/environment/reference_dli_weather.csv', 'w', newline='', encoding='utf-8-sig') as f:
     w = csv.writer(f); w.writerow(['date', 'reference_dli_mol_m2_day', 'rank', 'weather_tokyo_jma'])
     for j, v in enumerate(E['base']['v']):
         w.writerow([(d0 + datetime.timedelta(days=j)).isoformat(), v, E['base']['r'][j], E['base']['wx'][j]])

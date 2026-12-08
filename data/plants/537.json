@@ -27,9 +27,16 @@
  },
  "flowering": {
   "origin": "observed",
+  "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "bloom_recorded": false,
+  "current_state_last_45_days": {
+   "state": "none_seen",
+   "as_of": "2026-11-23"
+  },
   "events": [
    {
     "date": "2026-11-23",
+    "detected": "none_seen",
     "note": "卵形のバルブ3〜4個（緑色で張りあり、古いバルブは葉が切られ褐色の葉基が残る）　新しいリードの葉4〜5枚は細長く緑色　葉1枚の中ほどに黒褐色の斑点1つ　小さな褐色点のある葉あり　花芽は確認できず　水苔の表面に緑のコケ"
    }
   ]

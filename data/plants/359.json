@@ -27,37 +27,50 @@
  },
  "flowering": {
   "origin": "observed",
+  "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "bloom_recorded": true,
+  "current_state_last_45_days": {
+   "state": "no_recent_flower_note"
+  },
   "events": [
    {
     "date": "2026-05-07",
+    "detected": "bud_or_spike",
     "note": "花芽伸びが速い　1cm/dayくらい"
    },
    {
     "date": "2026-06-09",
+    "detected": "blooming",
     "note": "開花直前　新葉5cm　新根多数　葉は少し枯れ気味～通常　花房サイズは1cm程度　9輪確認"
    },
    {
     "date": "2026-06-17",
+    "detected": "blooming",
     "note": "1輪開花"
    },
    {
     "date": "2026-06-29",
+    "detected": "blooming",
     "note": "8輪中5輪開花"
    },
    {
     "date": "2026-07-08",
+    "detected": "blooming",
     "note": "8輪中7輪開花中"
    },
    {
     "date": "2026-07-10",
+    "detected": "blooming",
     "note": "8輪中7輪開花中で、残り1輪が開花作業中"
    },
    {
     "date": "2026-07-12",
+    "detected": "blooming",
     "note": "8輪すべて開花完了"
    },
    {
     "date": "2026-07-27",
+    "detected": "blooming",
     "note": "冷房の風が直接当たって、一番上の花１輪がしおれる　７輪開花中"
    }
   ]

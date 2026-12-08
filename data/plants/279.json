@@ -26,21 +26,31 @@
  },
  "flowering": {
   "origin": "observed",
+  "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "bloom_recorded": true,
+  "current_state_last_45_days": {
+   "state": "blooming",
+   "as_of": "2026-11-01"
+  },
   "events": [
    {
     "date": "2026-03-02",
+    "detected": "blooming",
     "note": "2輪開花中"
    },
    {
     "date": "2026-09-26",
+    "detected": "bud_or_spike",
     "note": "シースの中の花芽を確認　2茎"
    },
    {
     "date": "2026-10-09",
+    "detected": "bud_or_spike",
     "note": "シースが膨らむ"
    },
    {
     "date": "2026-11-01",
+    "detected": "blooming",
     "note": "10/23に開花前で自宅の外へ移動し、展示中に開花　2輪開花（1輪は満開、1輪は開きかけ）　花弁は濃い赤紫、唇弁はさらに濃い赤紫　花の付け根に淡い桃色のつぼみあり　葉は緑色　鉢の縁から白い根が多数出ている　写真は11/01に自宅の外で3鉢まとめて撮…"
    }
   ]

@@ -28,13 +28,21 @@
  },
  "flowering": {
   "origin": "observed",
+  "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "bloom_recorded": false,
+  "current_state_last_45_days": {
+   "state": "bud_or_spike",
+   "as_of": "2026-11-02"
+  },
   "events": [
    {
     "date": "2026-09-26",
+    "detected": "bud_or_spike",
     "note": "シースを確認"
    },
    {
     "date": "2026-11-02",
+    "detected": "bud_or_spike",
     "note": "バルブ頂部に二重シースあり、外側の長いシースは淡褐色の紙状に乾いているが、内側に緑色で大きく膨らんだ張りのあるシースを確認（健全）　株元の根茎から新芽1つ、緑色で先端付近に紫褐色の斑点　葉は濃緑で張りあり"
    }
   ]

@@ -28,13 +28,21 @@
  },
  "flowering": {
   "origin": "observed",
+  "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "bloom_recorded": false,
+  "current_state_last_45_days": {
+   "state": "bud_or_spike",
+   "as_of": "2026-12-07"
+  },
   "events": [
    {
     "date": "2026-11-23",
+    "detected": "bud_or_spike",
     "note": "葉3枚（実測）　葉は明るい緑で張りあり　細い花茎1本が斜めに伸びる（節あり、先端は緑色、蕾かは不明）　太い気根が鉢縁の上を巻くように多数　一部の根は褐色に枯れる　緑色の根先1本"
    },
    {
     "date": "2026-12-07",
+    "detected": "bud_or_spike",
     "note": "写真の所見　葉は明るい黄緑でつやあり、病斑なし。花茎が伸びて蕾がつき始めている。根は鉢上に出て健全"
    }
   ]

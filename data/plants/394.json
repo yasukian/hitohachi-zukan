@@ -28,21 +28,31 @@
  },
  "flowering": {
   "origin": "observed",
+  "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "bloom_recorded": false,
+  "current_state_last_45_days": {
+   "state": "bud_or_spike",
+   "as_of": "2026-12-06"
+  },
   "events": [
    {
     "date": "2026-05-03",
+    "detected": "bud_or_spike",
     "note": "シースらしき小さな芽が1つあり"
    },
    {
     "date": "2026-06-09",
+    "detected": "bud_or_spike",
     "note": "シース1輪を確認"
    },
    {
     "date": "2026-11-02",
+    "detected": "ended",
     "note": "バルブ頂部の2枚の葉の間に約1.5cmの小さなシースあり、黄褐色で先端に暗色点、6/9から伸長なし（作落ちの可能性が高い）　葉色は良く張りあり、葉面に白い水滴跡　白い根が鉢からあふれるほど伸長"
    },
    {
     "date": "2026-12-06",
+    "detected": "bud_or_spike",
     "note": "緑色のシース2個確認"
    }
   ]
