@@ -316,85 +316,71 @@
   "records": [
    {
     "date": "2026-11-12",
-    "time": "12:06",
     "grams": 362,
     "note": "灌水後"
    },
    {
     "date": "2026-11-13",
-    "time": "16:44",
     "grams": 314,
     "note": "測定"
    },
    {
     "date": "2026-11-14",
-    "time": "21:30",
     "grams": 281,
     "note": "測定"
    },
    {
     "date": "2026-11-15",
-    "time": "20:53",
     "grams": 275,
     "note": "測定"
    },
    {
     "date": "2026-11-17",
-    "time": "11:07",
     "grams": 287,
     "note": "灌水前"
    },
    {
     "date": "2026-11-17",
-    "time": "11:10",
     "grams": 410,
     "note": "灌水後"
    },
    {
     "date": "2026-11-18",
-    "time": "00:59",
     "grams": 375,
     "note": "測定"
    },
    {
     "date": "2026-11-19",
-    "time": "01:18",
     "grams": 332,
     "note": "測定"
    },
    {
     "date": "2026-11-20",
-    "time": "01:25",
     "grams": 298,
     "note": "測定"
    },
    {
     "date": "2026-11-21",
-    "time": "02:27",
     "grams": 280,
     "note": "灌水前"
    },
    {
     "date": "2026-11-21",
-    "time": "02:35",
     "grams": 391,
     "note": "灌水後"
    },
    {
     "date": "2026-11-22",
-    "time": "02:57",
     "grams": 368,
     "note": "測定"
    },
    {
     "date": "2026-11-27",
-    "time": "00:24",
     "grams": 281,
     "note": "灌水前"
    },
    {
     "date": "2026-12-06",
-    "time": "01:43",
     "grams": 274,
     "note": "灌水前"
    }
@@ -536,57 +522,57 @@
  },
  "photos": [
   {
-   "path": "photos/277/202611060120.jpg",
-   "taken_at": "2026-11-06T01:20+09:00",
+   "path": "photos/277/20261106-01.jpg",
+   "taken_on": "2026-11-06",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
   },
   {
-   "path": "photos/277/202611060119.jpg",
-   "taken_at": "2026-11-06T01:19+09:00",
+   "path": "photos/277/20261106-02.jpg",
+   "taken_on": "2026-11-06",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
   },
   {
-   "path": "photos/277/202611060118.jpg",
-   "taken_at": "2026-11-06T01:18+09:00",
+   "path": "photos/277/20261106-03.jpg",
+   "taken_on": "2026-11-06",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
   },
   {
-   "path": "photos/277/202611060117.jpg",
-   "taken_at": "2026-11-06T01:17+09:00",
+   "path": "photos/277/20261106-04.jpg",
+   "taken_on": "2026-11-06",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": true
   },
   {
-   "path": "photos/277/202610280138.jpg",
-   "taken_at": "2026-10-28T01:38+09:00",
+   "path": "photos/277/20261028-01.jpg",
+   "taken_on": "2026-10-28",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
   },
   {
-   "path": "photos/277/202610170107.jpg",
-   "taken_at": "2026-10-17T01:07+09:00",
+   "path": "photos/277/20261017-01.jpg",
+   "taken_on": "2026-10-17",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
   },
   {
-   "path": "photos/277/202610170106.jpg",
-   "taken_at": "2026-10-17T01:06+09:00",
+   "path": "photos/277/20261017-02.jpg",
+   "taken_on": "2026-10-17",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
   },
   {
-   "path": "photos/277/202610170059.jpg",
-   "taken_at": "2026-10-17T00:59+09:00",
+   "path": "photos/277/20261017-03.jpg",
+   "taken_on": "2026-10-17",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false

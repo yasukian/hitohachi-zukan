@@ -3,7 +3,7 @@
 // データは GitHub Pages の静的ファイル（DATA_BASE_URL）を読むだけ。書き込み・認証なし。
 // 対応: MCP 2025-06-18 / 2025-11-25（initialize あり）と 2026-07-28（状態なし・server/discover）。
 
-const SERVER_INFO = { name: 'hitohachi-zukan', title: 'Hitohachi Zukan (ひと鉢図鑑)', version: '0.3.0' };
+const SERVER_INFO = { name: 'hitohachi-zukan', title: 'Hitohachi Zukan (ひと鉢図鑑)', version: '0.3.1' };
 const PROTOCOLS = ['2026-07-28', '2025-11-25', '2025-06-18', '2025-03-26'];
 const INSTRUCTIONS =
   'Real-world records (not AI-generated) of ~500 potted orchids and bonsai grown at a home in Tokyo. ' +
@@ -57,7 +57,7 @@ const TOOLS = [
   {
     name: 'get_photos',
     title: 'Photos / 写真',
-    description: 'URLs and capture times of the photos of one pot. 1鉢の写真の URL と撮影日時。',
+    description: 'URLs and capture dates of the photos of one pot (dates only; times are not published). 1鉢の写真の URL と撮影日（時刻は公開しない）。',
     inputSchema: { type: 'object', properties: { id: { type: 'integer' } }, required: ['id'] },
     annotations: { readOnlyHint: true, openWorldHint: false },
   },

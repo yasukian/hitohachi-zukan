@@ -91,25 +91,21 @@
   "records": [
    {
     "date": "2026-11-25",
-    "time": "02:40",
     "grams": 215,
     "note": "測定"
    },
    {
     "date": "2026-11-26",
-    "time": "01:05",
     "grams": 201,
     "note": "測定"
    },
    {
     "date": "2026-12-05",
-    "time": "00:37",
     "grams": 189,
     "note": "測定"
    },
    {
     "date": "2026-12-06",
-    "time": "02:27",
     "grams": 177,
     "note": "測定"
    }
@@ -171,36 +167,36 @@
  },
  "photos": [
   {
-   "path": "photos/539/202611232039.jpg",
-   "taken_at": "2026-11-23T20:39+09:00",
+   "path": "photos/539/20261123-01.jpg",
+   "taken_on": "2026-11-23",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": true
   },
   {
-   "path": "photos/539/202611232038.jpg",
-   "taken_at": "2026-11-23T20:38+09:00",
+   "path": "photos/539/20261123-02.jpg",
+   "taken_on": "2026-11-23",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
   },
   {
-   "path": "photos/539/202611232037.jpg",
-   "taken_at": "2026-11-23T20:37+09:00",
+   "path": "photos/539/20261123-03.jpg",
+   "taken_on": "2026-11-23",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
   },
   {
-   "path": "photos/539/202611232036.jpg",
-   "taken_at": "2026-11-23T20:36+09:00",
+   "path": "photos/539/20261123-04.jpg",
+   "taken_on": "2026-11-23",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
   },
   {
-   "path": "photos/539/202611232035.jpg",
-   "taken_at": "2026-11-23T20:35+09:00",
+   "path": "photos/539/20261123-05.jpg",
+   "taken_on": "2026-11-23",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false

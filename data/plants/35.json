@@ -245,71 +245,71 @@
  },
  "photos": [
   {
-   "path": "photos/35/202506290604.jpg",
-   "taken_at": "2025-06-29T06:04+09:00",
+   "path": "photos/35/20250629-01.jpg",
+   "taken_on": "2025-06-29",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": true
   },
   {
-   "path": "photos/35/202506290603.jpg",
-   "taken_at": "2025-06-29T06:03+09:00",
+   "path": "photos/35/20250629-02.jpg",
+   "taken_on": "2025-06-29",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
   },
   {
-   "path": "photos/35/202506290601.jpg",
-   "taken_at": "2025-06-29T06:01+09:00",
+   "path": "photos/35/20250629-03.jpg",
+   "taken_on": "2025-06-29",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
   },
   {
-   "path": "photos/35/202506282148.jpg",
-   "taken_at": "2025-06-28T21:48+09:00",
+   "path": "photos/35/20250628-01.jpg",
+   "taken_on": "2025-06-28",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
   },
   {
-   "path": "photos/35/202506282147.jpg",
-   "taken_at": "2025-06-28T21:47+09:00",
+   "path": "photos/35/20250628-02.jpg",
+   "taken_on": "2025-06-28",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
   },
   {
-   "path": "photos/35/202506282146.jpg",
-   "taken_at": "2025-06-28T21:46+09:00",
+   "path": "photos/35/20250628-03.jpg",
+   "taken_on": "2025-06-28",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
   },
   {
-   "path": "photos/35/202506282145.jpg",
-   "taken_at": "2025-06-28T21:45+09:00",
+   "path": "photos/35/20250628-04.jpg",
+   "taken_on": "2025-06-28",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
   },
   {
-   "path": "photos/35/202506282144.jpg",
-   "taken_at": "2025-06-28T21:44+09:00",
+   "path": "photos/35/20250628-05.jpg",
+   "taken_on": "2025-06-28",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
   },
   {
-   "path": "photos/35/202506282143.jpg",
-   "taken_at": "2025-06-28T21:43+09:00",
+   "path": "photos/35/20250628-06.jpg",
+   "taken_on": "2025-06-28",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
   },
   {
-   "path": "photos/35/202506282142.jpg",
-   "taken_at": "2025-06-28T21:42+09:00",
+   "path": "photos/35/20250628-07.jpg",
+   "taken_on": "2025-06-28",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false

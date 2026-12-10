@@ -253,8 +253,8 @@
  },
  "photos": [
   {
-   "path": "photos/414/202611151608.jpg",
-   "taken_at": "2026-11-15T16:08+09:00",
+   "path": "photos/414/20261115-01.jpg",
+   "taken_on": "2026-11-15",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": true

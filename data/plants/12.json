@@ -274,15 +274,15 @@
  },
  "photos": [
   {
-   "path": "photos/12/202506171101.jpg",
-   "taken_at": "2025-06-17T11:01+09:00",
+   "path": "photos/12/20250617-01.jpg",
+   "taken_on": "2025-06-17",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": true
   },
   {
-   "path": "photos/12/202506171058.jpg",
-   "taken_at": "2025-06-17T10:58+09:00",
+   "path": "photos/12/20250617-02.jpg",
+   "taken_on": "2025-06-17",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false

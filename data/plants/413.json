@@ -244,15 +244,15 @@
  },
  "photos": [
   {
-   "path": "photos/413/202605221841.jpg",
-   "taken_at": "2026-05-22T18:41+09:00",
+   "path": "photos/413/20260522-01.jpg",
+   "taken_on": "2026-05-22",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": true
   },
   {
-   "path": "photos/413/202605221840.jpg",
-   "taken_at": "2026-05-22T18:40+09:00",
+   "path": "photos/413/20260522-02.jpg",
+   "taken_on": "2026-05-22",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false

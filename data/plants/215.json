@@ -172,7 +172,7 @@
    {
     "date": "2026-11-14",
     "type": "観察",
-    "note": "株元の紫褐色を帯びた新しい葉が数枚あり、展開を続けている　花茎は緑色で上へ伸びている　上の袋の中の根は緑色で黒褐色の斑点あり、下の袋にも根が1本入る　切り口の古い根は灰褐色に乾燥、右へ伸びる根1本は灰褐色で枯れている　古い葉1枚が先端から黄褐色に巻く　袋の水は透明（22:02に交換済み）"
+    "note": "株元の紫褐色を帯びた新しい葉が数枚あり、展開を続けている　花茎は緑色で上へ伸びている　上の袋の中の根は緑色で黒褐色の斑点あり、下の袋にも根が1本入る　切り口の古い根は灰褐色に乾燥、右へ伸びる根1本は灰褐色で枯れている　古い葉1枚が先端から黄褐色に巻く　袋の水は透明（交換済み）"
    },
    {
     "date": "2026-12-05",
@@ -622,106 +622,106 @@
  },
  "photos": [
   {
-   "path": "photos/215/202611142329.jpg",
-   "taken_at": "2026-11-14T23:29+09:00",
+   "path": "photos/215/20261114-01.jpg",
+   "taken_on": "2026-11-14",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": true
   },
   {
-   "path": "photos/215/202611142328.jpg",
-   "taken_at": "2026-11-14T23:28+09:00",
+   "path": "photos/215/20261114-02.jpg",
+   "taken_on": "2026-11-14",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
   },
   {
-   "path": "photos/215/202611142327.jpg",
-   "taken_at": "2026-11-14T23:27+09:00",
+   "path": "photos/215/20261114-03.jpg",
+   "taken_on": "2026-11-14",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
   },
   {
-   "path": "photos/215/202611142326.jpg",
-   "taken_at": "2026-11-14T23:26+09:00",
+   "path": "photos/215/20261114-04.jpg",
+   "taken_on": "2026-11-14",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
   },
   {
-   "path": "photos/215/202611142325.jpg",
-   "taken_at": "2026-11-14T23:25+09:00",
+   "path": "photos/215/20261114-05.jpg",
+   "taken_on": "2026-11-14",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
   },
   {
-   "path": "photos/215/202611060112.jpg",
-   "taken_at": "2026-11-06T01:12+09:00",
+   "path": "photos/215/20261106-01.jpg",
+   "taken_on": "2026-11-06",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
   },
   {
-   "path": "photos/215/202611060111.jpg",
-   "taken_at": "2026-11-06T01:11+09:00",
+   "path": "photos/215/20261106-02.jpg",
+   "taken_on": "2026-11-06",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
   },
   {
-   "path": "photos/215/202610312355.jpg",
-   "taken_at": "2026-10-31T23:55+09:00",
+   "path": "photos/215/20261031-01.jpg",
+   "taken_on": "2026-10-31",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
   },
   {
-   "path": "photos/215/202610312354.jpg",
-   "taken_at": "2026-10-31T23:54+09:00",
+   "path": "photos/215/20261031-02.jpg",
+   "taken_on": "2026-10-31",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
   },
   {
-   "path": "photos/215/202610312352.jpg",
-   "taken_at": "2026-10-31T23:52+09:00",
+   "path": "photos/215/20261031-03.jpg",
+   "taken_on": "2026-10-31",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
   },
   {
-   "path": "photos/215/202610312351.jpg",
-   "taken_at": "2026-10-31T23:51+09:00",
+   "path": "photos/215/20261031-04.jpg",
+   "taken_on": "2026-10-31",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
   },
   {
-   "path": "photos/215/202610312350.jpg",
-   "taken_at": "2026-10-31T23:50+09:00",
+   "path": "photos/215/20261031-05.jpg",
+   "taken_on": "2026-10-31",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
   },
   {
-   "path": "photos/215/202610312349.jpg",
-   "taken_at": "2026-10-31T23:49+09:00",
+   "path": "photos/215/20261031-06.jpg",
+   "taken_on": "2026-10-31",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
   },
   {
-   "path": "photos/215/202610061158.jpg",
-   "taken_at": "2026-10-06T11:58+09:00",
+   "path": "photos/215/20261006-01.jpg",
+   "taken_on": "2026-10-06",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
   },
   {
-   "path": "photos/215/202610061157.jpg",
-   "taken_at": "2026-10-06T11:57+09:00",
+   "path": "photos/215/20261006-02.jpg",
+   "taken_on": "2026-10-06",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false

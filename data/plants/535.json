@@ -184,15 +184,15 @@
  },
  "photos": [
   {
-   "path": "photos/535/202611201628.jpg",
-   "taken_at": "2026-11-20T16:28+09:00",
+   "path": "photos/535/20261120-01.jpg",
+   "taken_on": "2026-11-20",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": true
   },
   {
-   "path": "photos/535/202611201625.jpg",
-   "taken_at": "2026-11-20T16:25+09:00",
+   "path": "photos/535/20261120-02.jpg",
+   "taken_on": "2026-11-20",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false

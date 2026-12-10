@@ -26,9 +26,14 @@ if not _rules or not os.path.exists(_rules):
     sys.exit('SCRUB_RULES（言い換えの規則ファイル）を指定してください')
 SCRUB = json.load(open(_rules, encoding='utf-8'))
 
+# 時刻（時:分）は公開しない（本人 2026-12-10）。日付の直後なら時刻だけ、それ以外は「に」「ごろ」も一緒に消す。
+_T_AFTER_DATE = re.compile(r'(?<=[0-9/])\s*(?<![0-9])[0-2]?[0-9]:[0-5][0-9](?![0-9])')
+_T_OTHER = re.compile(r'\s*(?<![0-9:])[0-2]?[0-9]:[0-5][0-9](?![0-9])\s*(?:に|ごろ|頃)?\s*')
 def scrub(s):
     if not isinstance(s, str): return s
     for a, b in SCRUB: s = s.replace(a, b)
+    s = _T_AFTER_DATE.sub('', s)
+    s = _T_OTHER.sub('', s)
     return s
 
 # 花の記録の自動判定（図鑑の build2.py の fstate と同じ規則。12/08 に「花茎跡」「開花前…中に開花」を修正）
@@ -61,16 +66,17 @@ PHOTO_DIR = os.environ.get('PHOTO_DIR'); APPROVED = set()
 if os.environ.get('PHOTO_APPROVED'):
     APPROVED = {int(x) for x in json.load(open(os.environ['PHOTO_APPROVED'], encoding='utf-8'))['approved']}
 def photos_of(i):
-    out = []
+    out = []; seq = {}
     for pid in i.get('ph', []):
         if pid not in APPROVED or not PHOTO_DIR: continue
         ts = d['P'][str(pid)][0]
-        rel = f"photos/{i['n']}/{ts}.jpg"
+        day = ts[:8]; seq[day] = seq.get(day, 0) + 1   # 撮影時刻は出さない: 日付＋その日の通し番号
+        rel = f"photos/{i['n']}/{day}-{seq[day]:02d}.jpg"
         dst = f'{OUT}/{rel}'
         if not os.path.exists(dst):
             os.makedirs(os.path.dirname(dst), exist_ok=True)
             im = Image.open(f'{PHOTO_DIR}/{pid}.jpg'); im.save(dst, 'JPEG', quality=88)   # 撮影データ（EXIF）を付けずに保存
-        out.append({'path': rel, 'taken_at': f'{ts[:4]}-{ts[4:6]}-{ts[6:8]}T{ts[8:10]}:{ts[10:12]}+09:00',
+        out.append({'path': rel, 'taken_on': f'{ts[:4]}-{ts[4:6]}-{ts[6:8]}',
                     'origin': 'photo', 'license': LICENSE_TEXT, 'main': pid == i.get('hero')})
     return out
 
@@ -128,7 +134,7 @@ for i in d['I']:
                      'count_30d': i.get('w', {}).get('n30'), 'mean_interval_days_30d': i.get('w', {}).get('iv'),
                      'last': i.get('w', {}).get('last')},
         'fertilizer': {'origin': 'observed', 'records': i.get('fz')},
-        'pot_weight': {'origin': 'measured', 'unit': 'g', 'records': [{'date': a, 'time': b, 'grams': c, 'note': e} for a, b, c, e in i.get('wt', [])]} if i.get('wt') else None,
+        'pot_weight': {'origin': 'measured', 'unit': 'g', 'records': [{'date': a, 'grams': c, 'note': e} for a, b, c, e in i.get('wt', [])]} if i.get('wt') else None,
         'ppfd': {'origin': 'measured', 'date': i['ppfd'][0], 'umol_m2_s': i['ppfd'][1]} if i.get('ppfd') else None,
         'light': light,
         'photos': photos_of(i),
@@ -192,7 +198,7 @@ pkg = {
                  {'name': LICENSE_TEXT, 'path': 'https://creativecommons.org/licenses/by-sa/4.0/', 'title': 'Creative Commons Attribution-ShareAlike 4.0 (texts and photos / 文章・写真)'}],
     'contributors': [{'title': AUTHOR, 'role': 'author'}],
     'keywords': ['orchid', 'bonsai', 'cyber-physical system', 'plant cultivation', 'watering', 'DLI', 'temperature', 'humidity', 'ラン', '盆栽'],
-    'created': datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).isoformat(timespec='seconds'),
+    'created': ASOF,
     'citation': CITE,
     'provenance': {
         'origin_values': {'measured': '計器の実測', 'observed': '本人の観察・作業の記録', 'derived': '実測からの計算値', 'ai_written': 'Claude が書いた文'},

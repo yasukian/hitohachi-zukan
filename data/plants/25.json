@@ -299,8 +299,8 @@
  },
  "photos": [
   {
-   "path": "photos/25/202506290602.jpg",
-   "taken_at": "2025-06-29T06:02+09:00",
+   "path": "photos/25/20250629-01.jpg",
+   "taken_on": "2025-06-29",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": true

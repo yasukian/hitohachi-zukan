@@ -30,4 +30,6 @@ jobs:
           api.upload_folder(folder_path='data', repo_id=repo, repo_type='dataset',
                             commit_message='Sync from GitHub yasukian/hitohachi-zukan', delete_patterns=['*'])
           api.upload_file(path_or_fileobj='hf/README.md', path_in_repo='README.md', repo_id=repo, repo_type='dataset')
+          # 古い版を履歴に残さない（撮影時刻を消した 2026-12-10 以前のファイルを含め、履歴を1つにまとめる）
+          api.super_squash_history(repo_id=repo, repo_type='dataset', commit_message='Hitohachi Zukan data (squashed)')
           PY

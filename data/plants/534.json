@@ -170,8 +170,8 @@
  },
  "photos": [
   {
-   "path": "photos/534/202611201627.jpg",
-   "taken_at": "2026-11-20T16:27+09:00",
+   "path": "photos/534/20261120-01.jpg",
+   "taken_on": "2026-11-20",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": true

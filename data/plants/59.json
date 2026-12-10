@@ -275,50 +275,50 @@
  },
  "photos": [
   {
-   "path": "photos/59/202611060100.jpg",
-   "taken_at": "2026-11-06T01:00+09:00",
+   "path": "photos/59/20261106-01.jpg",
+   "taken_on": "2026-11-06",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": true
   },
   {
-   "path": "photos/59/202611060059.jpg",
-   "taken_at": "2026-11-06T00:59+09:00",
+   "path": "photos/59/20261106-02.jpg",
+   "taken_on": "2026-11-06",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
   },
   {
-   "path": "photos/59/202611060058.jpg",
-   "taken_at": "2026-11-06T00:58+09:00",
+   "path": "photos/59/20261106-03.jpg",
+   "taken_on": "2026-11-06",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
   },
   {
-   "path": "photos/59/202611060057.jpg",
-   "taken_at": "2026-11-06T00:57+09:00",
+   "path": "photos/59/20261106-04.jpg",
+   "taken_on": "2026-11-06",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
   },
   {
-   "path": "photos/59/202611060056.jpg",
-   "taken_at": "2026-11-06T00:56+09:00",
+   "path": "photos/59/20261106-05.jpg",
+   "taken_on": "2026-11-06",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
   },
   {
-   "path": "photos/59/202611060055.jpg",
-   "taken_at": "2026-11-06T00:55+09:00",
+   "path": "photos/59/20261106-06.jpg",
+   "taken_on": "2026-11-06",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
   },
   {
-   "path": "photos/59/202611060054.jpg",
-   "taken_at": "2026-11-06T00:54+09:00",
+   "path": "photos/59/20261106-07.jpg",
+   "taken_on": "2026-11-06",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false

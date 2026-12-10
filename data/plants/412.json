@@ -214,22 +214,22 @@
  },
  "photos": [
   {
-   "path": "photos/412/202611232151.jpg",
-   "taken_at": "2026-11-23T21:51+09:00",
+   "path": "photos/412/20261123-01.jpg",
+   "taken_on": "2026-11-23",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": true
   },
   {
-   "path": "photos/412/202611232150.jpg",
-   "taken_at": "2026-11-23T21:50+09:00",
+   "path": "photos/412/20261123-02.jpg",
+   "taken_on": "2026-11-23",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
   },
   {
-   "path": "photos/412/202611232149.jpg",
-   "taken_at": "2026-11-23T21:49+09:00",
+   "path": "photos/412/20261123-03.jpg",
+   "taken_on": "2026-11-23",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false

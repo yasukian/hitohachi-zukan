@@ -395,8 +395,8 @@
  },
  "photos": [
   {
-   "path": "photos/518/202611221305.jpg",
-   "taken_at": "2026-11-22T13:05+09:00",
+   "path": "photos/518/20261122-01.jpg",
+   "taken_on": "2026-11-22",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": true

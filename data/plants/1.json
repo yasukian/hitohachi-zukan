@@ -294,29 +294,29 @@
  },
  "photos": [
   {
-   "path": "photos/1/202506171101.jpg",
-   "taken_at": "2025-06-17T11:01+09:00",
+   "path": "photos/1/20250617-01.jpg",
+   "taken_on": "2025-06-17",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": true
   },
   {
-   "path": "photos/1/202506171100.jpg",
-   "taken_at": "2025-06-17T11:00+09:00",
+   "path": "photos/1/20250617-02.jpg",
+   "taken_on": "2025-06-17",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
   },
   {
-   "path": "photos/1/202506171059.jpg",
-   "taken_at": "2025-06-17T10:59+09:00",
+   "path": "photos/1/20250617-03.jpg",
+   "taken_on": "2025-06-17",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
   },
   {
-   "path": "photos/1/202506171057.jpg",
-   "taken_at": "2025-06-17T10:57+09:00",
+   "path": "photos/1/20250617-04.jpg",
+   "taken_on": "2025-06-17",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
