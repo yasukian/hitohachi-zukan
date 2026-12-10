@@ -1,6 +1,6 @@
 {
  "name": "hitohachi-zukan",
- "id": "https://doi.org/10.5281/zenodo.24967476",
+ "id": "https://doi.org/10.5281/zenodo.24967475",
  "title": "ひと鉢図鑑 Hitohachi Zukan — orchid & bonsai growing records",
  "version": "2026-12-08",
  "description": "東京の個人宅で育てているラン・盆栽約500鉢の実測・実記録データ。灌水・施肥・植替え・開花の記録、置き場ごとの温湿度、推定DLI。 Real-world records (not AI-generated) of ~500 potted orchids and bonsai grown at a home in Tokyo: watering, fertilizer, repotting, flowering, daily temperature/humidity per location and estimated daily light integral. Introductory texts marked ai_written were written by Claude.",
@@ -35,7 +35,7 @@
   "盆栽"
  ],
  "created": "2026-12-08",
- "citation": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967476（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+ "citation": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
  "provenance": {
   "origin_values": {
    "measured": "計器の実測",

@@ -16,7 +16,7 @@ AUTHOR = '寧樹庵 (Yasukian)'
 LICENSE = 'CC-BY-4.0'            # 数値データ（本人 2026-12-08 決定）
 LICENSE_TEXT = 'CC-BY-SA-4.0'    # 文章と写真
 BASE_URL = "https://yasukian.github.io/hitohachi-zukan/"
-DOI = '10.5281/zenodo.24967476'   # Zenodo（2026-12-08 のリリース v2026.12.08 で発行）
+DOI = '10.5281/zenodo.24967475'   # Zenodo の全版共通の DOI（Concept DOI）
 CITE = f'寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), {ASOF} 版, {BASE_URL}, https://doi.org/{DOI}（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）'
 CREDIT = {'source': CITE, 'author': AUTHOR, 'license_numeric_data': LICENSE, 'license_text_and_photos': LICENSE_TEXT}
 
