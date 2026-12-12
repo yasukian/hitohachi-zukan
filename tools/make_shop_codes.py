@@ -1,9 +1,11 @@
 # -*- coding: utf-8 -*-
 """鉢ごとの購入元を記号（店01, 店02 …）にする。実在の店名との対応表は公開しない（手元と栽培コックピットの db にだけ置く）。
-使い方: python3 -I make_shop_codes.py <栽培コックピットの hist.json> <出力 shop_codes.json>
+使い方: python3 -I make_shop_codes.py <栽培コックピットの hist.json> <出力 shop_codes.json> [<いまの対応表 shop_codes.json>]
+- 記号は固定（ご本人 12/12）。いまの対応表を渡すと、そこにある店は同じ記号のまま、新しい店だけに続きの番号を振る。
+  いまの対応表の正本は栽培コックピットの db の meta/shopcodes（codes）
 - 購入元は時系列の「新規」の行の出品者の欄、なければ購入先の欄。即売会では出品した店・生産者を購入元とする
 - 店名は空白・（株）を除いて比べ、表記ゆれは ALIAS と PREFIX でまとめる
-- 記号は、その購入元から初めて買った日の順に振る
+- 新しい店の記号は、その購入元から初めて買った日の順に、いまの最大の番号の続きから振る
 出力: {"codes": {"店名": "店01", ...}, "plants": {"個体番号": "店01" または own_propagation／gift, ...}}"""
 import json, re, sys
 H = json.load(open(sys.argv[1], encoding='utf-8')); S = H['S']
@@ -44,6 +46,15 @@ for x in sorted(H['R'], key=lambda x: S[x[0]] if x[0] is not None else ''):
         plant.setdefault(x[2], NOT_SHOP[shop]); continue
     if x[2] not in plant: plant[x[2]] = shop
     if shop not in first or d < first[shop]: first[shop] = d
-codes = {s: '店%02d' % (k + 1) for k, s in enumerate(sorted(first, key=lambda s: (first[s] or '9999', s)))}
+prior = {}
+if len(sys.argv) > 3:
+    P = json.load(open(sys.argv[3], encoding='utf-8')); prior = P.get('codes', P)
+codes = dict(prior)
+nxt = max([int(v[1:]) for v in prior.values()] or [0]) + 1
+for s_ in sorted(first, key=lambda s: (first[s] or '9999', s)):
+    if s_ not in codes:
+        codes[s_] = '店%02d' % nxt; nxt += 1
+gone = [s_ for s_ in prior if s_ not in first]
+if gone: print('対応表にあるが今の記録に出てこない店（記号は残す）:', gone)
 json.dump({'codes': codes, 'plants': {str(n): codes.get(s, s) for n, s in plant.items()}}, open(sys.argv[2], 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(len(codes), 'shops', len(plant), 'plants')
