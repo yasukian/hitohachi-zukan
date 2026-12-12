@@ -44,11 +44,12 @@
  },
  "watering": {
   "origin": "observed",
+  "as_of": "2026-12-12",
   "window_days": 56,
   "events": [],
   "count_30d": 0,
-  "mean_interval_days_30d": null,
-  "last": "2026-08-09"
+  "last": "2026-08-09",
+  "note": "「屋外の全鉢」「デンドロビウム全鉢」のようにまとめて記録した灌水も、その日に対象だった鉢に入れている。屋外の鉢は雨の日も雨で水が当たったものとして数える。 Bulk watering records (e.g. \"all outdoor pots\") are counted for each pot that was a target that day; for outdoor pots, rainy days count as watered."
  },
  "fertilizer": {
   "origin": "observed",

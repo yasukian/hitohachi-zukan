@@ -87,10 +87,99 @@
  },
  "watering": {
   "origin": "observed",
+  "as_of": "2026-12-12",
   "window_days": 56,
   "events": [
    {
+    "date": "2026-10-18",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-19",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-20",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-21",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-22",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-23",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-24",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-25",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-26",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-29",
+    "action": "watered"
+   },
+   {
+    "date": "2026-10-31",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-01",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-02",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-05",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-06",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-07",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-08",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-09",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-10",
+    "action": "watered"
+   },
+   {
     "date": "2026-11-12",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-13",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-14",
+    "action": "watered"
+   },
+   {
+    "date": "2026-11-15",
     "action": "watered"
    },
    {
@@ -140,11 +229,24 @@
    {
     "date": "2026-12-05",
     "action": "watered_with_fertilizer"
+   },
+   {
+    "date": "2026-12-07",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-08",
+    "action": "watered"
+   },
+   {
+    "date": "2026-12-09",
+    "action": "watered"
    }
   ],
-  "count_30d": 13,
-  "mean_interval_days_30d": 1.9,
-  "last": "2026-12-05"
+  "count_30d": 19,
+  "mean_interval_days_30d": 1.5,
+  "last": "2026-12-09",
+  "note": "「屋外の全鉢」「デンドロビウム全鉢」のようにまとめて記録した灌水も、その日に対象だった鉢に入れている。屋外の鉢は雨の日も雨で水が当たったものとして数える。 Bulk watering records (e.g. \"all outdoor pots\") are counted for each pot that was a target that day; for outdoor pots, rainy days count as watered."
  },
  "fertilizer": {
   "origin": "observed",
