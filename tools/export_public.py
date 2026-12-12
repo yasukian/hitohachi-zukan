@@ -102,10 +102,14 @@ for i in d['I']:
     # 灌水: 直近56日の日別コード
     wd = i.get('w', {}).get('d', '')
     watering = []
+    wb = i.get('w', {}).get('b', '')   # 日ごとの数え方（build4.py）: i＝その鉢として記録、b＝まとめ記号から展開、r＝雨の日
+    BASIS = {'i': 'individual', 'b': 'bulk', 'r': 'rain'}
     for k, c in enumerate(wd):
         if c != '0':
             day = (asof - datetime.timedelta(days=len(wd) - 1 - k)).isoformat()
-            watering.append({'date': day, 'action': WCODE.get(c, c)})
+            ev = {'date': day, 'action': WCODE.get(c, c)}
+            if k < len(wb) and wb[k] in BASIS: ev['basis'] = BASIS[wb[k]]
+            watering.append(ev)
     ev = i.get('ev')
     light = None
     if ev:
@@ -132,6 +136,7 @@ for i in d['I']:
         'flowering': flowering(i),
         'history': {'origin': 'observed', 'license_of_notes': LICENSE_TEXT, 'events': [{'date': a, 'type': b, 'note': c} for a, b, c in i.get('tl', [])]},
         'watering': {'origin': 'observed', 'window_days': len(wd), 'events': watering,
+                     'note': json.load(open(os.path.dirname(os.path.abspath(__file__)) + '/watering_note.json', encoding='utf-8'))['note'],
                      'count_30d': i.get('w', {}).get('n30'), 'mean_interval_days_30d': i.get('w', {}).get('iv'),
                      'last': i.get('w', {}).get('last')},
         'fertilizer': {'origin': 'observed', 'records': i.get('fz')},

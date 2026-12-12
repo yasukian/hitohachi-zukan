@@ -75,29 +75,34 @@
   "events": [
    {
     "date": "2026-11-21",
-    "action": "watered_with_fertilizer"
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
    },
    {
     "date": "2026-11-25",
-    "action": "misted"
+    "action": "misted",
+    "basis": "individual"
    },
    {
     "date": "2026-11-27",
-    "action": "watered_with_fertilizer"
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
    },
    {
     "date": "2026-12-02",
-    "action": "watered"
+    "action": "watered",
+    "basis": "individual"
    },
    {
     "date": "2026-12-09",
-    "action": "watered"
+    "action": "watered",
+    "basis": "individual"
    }
   ],
   "count_30d": 4,
   "mean_interval_days_30d": 6.0,
   "last": "2026-12-09",
-  "note": "「屋外の全鉢」「デンドロビウム全鉢」のようにまとめて記録した灌水も、その日に対象だった鉢に入れている。屋外の鉢は雨の日も雨で水が当たったものとして数える。 Bulk watering records (e.g. \"all outdoor pots\") are counted for each pot that was a target that day; for outdoor pots, rainy days count as watered."
+  "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered."
  },
  "fertilizer": {
   "origin": "observed",
@@ -198,6 +203,20 @@
   },
   {
    "path": "photos/535/20261120-02.jpg",
+   "taken_on": "2026-11-20",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/535/20261120-03.jpg",
+   "taken_on": "2026-11-20",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/535/20261120-04.jpg",
    "taken_on": "2026-11-20",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
