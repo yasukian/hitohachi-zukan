@@ -300,31 +300,17 @@
    "taken_on": "2026-11-20",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
-   "main": false
+   "main": true
   },
   {
    "path": "photos/528/20261120-04.jpg",
    "taken_on": "2026-11-20",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
-   "main": true
+   "main": false
   },
   {
    "path": "photos/528/20261120-05.jpg",
-   "taken_on": "2026-11-20",
-   "origin": "photo",
-   "license": "CC-BY-SA-4.0",
-   "main": false
-  },
-  {
-   "path": "photos/528/20261120-06.jpg",
-   "taken_on": "2026-11-20",
-   "origin": "photo",
-   "license": "CC-BY-SA-4.0",
-   "main": false
-  },
-  {
-   "path": "photos/528/20261120-07.jpg",
    "taken_on": "2026-11-20",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",

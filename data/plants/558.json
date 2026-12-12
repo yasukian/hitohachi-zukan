@@ -119,7 +119,7 @@
    "taken_on": "2026-12-05",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
-   "main": true
+   "main": false
   },
   {
    "path": "photos/558/20261205-02.jpg",
@@ -144,13 +144,6 @@
   },
   {
    "path": "photos/558/20261205-05.jpg",
-   "taken_on": "2026-12-05",
-   "origin": "photo",
-   "license": "CC-BY-SA-4.0",
-   "main": false
-  },
-  {
-   "path": "photos/558/20261205-06.jpg",
    "taken_on": "2026-12-05",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
