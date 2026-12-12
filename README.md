@@ -17,6 +17,8 @@ and a read-only MCP server for AI agents.
 データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。
 We take great care to keep the data accurate, but the records and computed values may contain errors.
 
+農薬・資材の記録について: 農薬・資材の名前が出てくる記録は、栽培者が使った事実の記録で、使い方を勧めるものではない。使うときは製品のラベルの適用と使用方法に従うこと。 Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.
+
 ## データ / Data
 - Web: https://yasukian.github.io/hitohachi-zukan/
 - `data/plants.csv`, `data/plants.json` — 個体の一覧 / one row per pot

@@ -30,6 +30,16 @@ SCRUB = json.load(open(_rules, encoding='utf-8'))
 # 時刻（時:分）は公開しない（本人 2026-12-10）。日付の直後なら時刻だけ、それ以外は「に」「ごろ」も一緒に消す。
 _T_AFTER_DATE = re.compile(r'(?<=[0-9/])\s*(?<![0-9])[0-2]?[0-9]:[0-5][0-9](?![0-9])')
 _T_OTHER = re.compile(r'\s*(?<![0-9:])[0-2]?[0-9]:[0-5][0-9](?![0-9])\s*(?:に|ごろ|頃)?\s*')
+# 鉢の名前から外すもの（ご本人 12/12）: 個人の名前「（〇〇さん）」「（〇〇氏）」、野生採取と読める語と産地
+_NAME_DROP = [re.compile(r'\s*（[^（）]*(?:さん|氏)）'), re.compile(r'\s*自然種\s*山取り(?:\s*\d{4}/\d{1,2})?'),
+              re.compile(r'\s*野生種（[^（）]*）(?:\s*喜界島)?')]
+def clean_name(s):
+    if not isinstance(s, str): return s
+    for r in _NAME_DROP: s = r.sub('', s)
+    return s.strip()
+PESTICIDE_NOTE = ('農薬・資材の名前が出てくる記録は、栽培者が使った事実の記録で、使い方を勧めるものではない。使うときは製品のラベルの適用と使用方法に従うこと。 '
+                  'Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.')
+
 def scrub(s):
     if not isinstance(s, str): return s
     for a, b in SCRUB: s = s.replace(a, b)
@@ -127,8 +137,8 @@ for i in d['I']:
         }
     plant = {
         'id': n,
-        'name': i['nm'],
-        'scientific_name': i.get('la'),
+        'name': clean_name(i['nm']),
+        'scientific_name': clean_name(i.get('la')),
         'category': CAT.get(i['c'], i['c']),
         'kind': i.get('kl'), 'family': i.get('fam'), 'genus': i.get('gen'), 'origin_region': i.get('org'),
         'acquired': i.get('buy'),
@@ -137,7 +147,7 @@ for i in d['I']:
         'description': {'origin': 'ai_written', 'license': LICENSE_TEXT, 'text': i.get('intro'), 'trivia': i.get('tri')},
         'current_status': {'origin': 'observed', 'date': (i.get('now') or [None, None])[0], 'text': (i.get('now') or [None, None])[1]},
         'flowering': flowering(i),
-        'history': {'origin': 'observed', 'license_of_notes': LICENSE_TEXT, 'events': [{'date': a, 'type': b, 'note': c} for a, b, c in i.get('tl', [])]},
+        'history': {'origin': 'observed', 'license_of_notes': LICENSE_TEXT, 'note': PESTICIDE_NOTE, 'events': [{'date': a, 'type': b, 'note': c} for a, b, c in i.get('tl', [])]},
         'watering': {'origin': 'observed', 'window_days': len(wd), 'events': watering,
                      'note': json.load(open(os.path.dirname(os.path.abspath(__file__)) + '/watering_note.json', encoding='utf-8'))['note'],
                      'count_30d': i.get('w', {}).get('n30'), 'mean_interval_days_30d': i.get('w', {}).get('iv'),
@@ -152,7 +162,7 @@ for i in d['I']:
     }
     plant = {k: v for k, v in plant.items() if v not in (None, [], {})}
     json.dump(plant, open(f'{OUT}/plants/{n}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    rows.append({'id': n, 'name': i['nm'], 'scientific_name': i.get('la') or '', 'category': CAT.get(i['c'], i['c']),
+    rows.append({'id': n, 'name': clean_name(i['nm']), 'scientific_name': clean_name(i.get('la')) or '', 'category': CAT.get(i['c'], i['c']),
                  'kind': i.get('kl') or '', 'family': i.get('fam') or '', 'genus': i.get('gen') or '',
                  'acquired': i.get('buy') or '', 'location': i.get('loc') or '', 'pot': i.get('pot') or '',
                  'substrate': i.get('soil') or '', 'watering_count_30d': i.get('w', {}).get('n30', ''),
@@ -203,7 +213,7 @@ pkg = {
     'name': 'hitohachi-zukan', 'id': f'https://doi.org/{DOI}', 'title': TITLE, 'version': ASOF,
     'description': ('東京の個人宅で育てているラン・盆栽約500鉢の実測・実記録データ。灌水・施肥・植替え・開花の記録、置き場ごとの温湿度、推定DLI。'
                     ' Real-world records (not AI-generated) of ~500 potted orchids and bonsai grown at a home in Tokyo: watering, fertilizer, repotting, flowering, '
-                    'daily temperature/humidity per location and estimated daily light integral. Introductory texts marked ai_written were written by Claude. ' + DISCLAIMER),
+                    'daily temperature/humidity per location and estimated daily light integral. Introductory texts marked ai_written were written by Claude. ' + DISCLAIMER + ' ' + PESTICIDE_NOTE),
     'licenses': [{'name': LICENSE, 'path': 'https://creativecommons.org/licenses/by/4.0/', 'title': 'Creative Commons Attribution 4.0 (numeric data / 数値データ)'},
                  {'name': LICENSE_TEXT, 'path': 'https://creativecommons.org/licenses/by-sa/4.0/', 'title': 'Creative Commons Attribution-ShareAlike 4.0 (texts and photos / 文章・写真)'}],
     'disclaimer': DISCLAIMER,
@@ -246,6 +256,8 @@ open(OUT + '/llms.txt', 'w', encoding='utf-8').write(f"""# {TITLE}
 Cite as: {CITE}
 
 Note: {DISCLAIMER}
+
+Note: {PESTICIDE_NOTE}
 
 Every value carries an `origin`: measured (instrument), observed (grower's own record), derived (computed from measurements), ai_written (texts written by Claude). Do not present ai_written texts as measurements.
 
