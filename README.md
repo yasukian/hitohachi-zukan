@@ -13,6 +13,10 @@ and a read-only MCP server for AI agents.
 | `derived` | 実測からの計算値（DANOPLUS 照度計からの DLI 推定など） / computed from measurements |
 | `ai_written` | Claude が書いた紹介文・豆知識 / text written by Claude |
 
+## ご注意 / Note
+データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。
+We take great care to keep the data accurate, but the records and computed values may contain errors.
+
 ## データ / Data
 - Web: https://yasukian.github.io/hitohachi-zukan/
 - `data/plants.csv`, `data/plants.json` — 個体の一覧 / one row per pot

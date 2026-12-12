@@ -18,7 +18,8 @@ LICENSE_TEXT = 'CC-BY-SA-4.0'    # 文章と写真
 BASE_URL = "https://yasukian.github.io/hitohachi-zukan/"
 DOI = '10.5281/zenodo.24967475'   # Zenodo の全版共通の DOI（Concept DOI）
 CITE = f'寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), {ASOF} 版, {BASE_URL}, https://doi.org/{DOI}（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）'
-CREDIT = {'source': CITE, 'author': AUTHOR, 'license_numeric_data': LICENSE, 'license_text_and_photos': LICENSE_TEXT}
+DISCLAIMER = 'データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors.'
+CREDIT = {'source': CITE, 'author': AUTHOR, 'license_numeric_data': LICENSE, 'license_text_and_photos': LICENSE_TEXT, 'disclaimer': DISCLAIMER}
 
 # 公開前の言い換え（[元の語, 置き換え] の並び）。中身はリポジトリに入れず、手元のファイルに置く。
 _rules = os.environ.get('SCRUB_RULES')
@@ -193,9 +194,10 @@ pkg = {
     'name': 'hitohachi-zukan', 'id': f'https://doi.org/{DOI}', 'title': TITLE, 'version': ASOF,
     'description': ('東京の個人宅で育てているラン・盆栽約500鉢の実測・実記録データ。灌水・施肥・植替え・開花の記録、置き場ごとの温湿度、推定DLI。'
                     ' Real-world records (not AI-generated) of ~500 potted orchids and bonsai grown at a home in Tokyo: watering, fertilizer, repotting, flowering, '
-                    'daily temperature/humidity per location and estimated daily light integral. Introductory texts marked ai_written were written by Claude.'),
+                    'daily temperature/humidity per location and estimated daily light integral. Introductory texts marked ai_written were written by Claude. ' + DISCLAIMER),
     'licenses': [{'name': LICENSE, 'path': 'https://creativecommons.org/licenses/by/4.0/', 'title': 'Creative Commons Attribution 4.0 (numeric data / 数値データ)'},
                  {'name': LICENSE_TEXT, 'path': 'https://creativecommons.org/licenses/by-sa/4.0/', 'title': 'Creative Commons Attribution-ShareAlike 4.0 (texts and photos / 文章・写真)'}],
+    'disclaimer': DISCLAIMER,
     'contributors': [{'title': AUTHOR, 'role': 'author'}],
     'keywords': ['orchid', 'bonsai', 'cyber-physical system', 'plant cultivation', 'watering', 'DLI', 'temperature', 'humidity', 'ラン', '盆栽'],
     'created': ASOF,
@@ -234,6 +236,8 @@ open(OUT + '/llms.txt', 'w', encoding='utf-8').write(f"""# {TITLE}
 
 Cite as: {CITE}
 
+Note: {DISCLAIMER}
+
 Every value carries an `origin`: measured (instrument), observed (grower's own record), derived (computed from measurements), ai_written (texts written by Claude). Do not present ai_written texts as measurements.
 
 ## Data
@@ -267,6 +271,7 @@ open(OUT + '/index.html', 'w', encoding='utf-8').write(f"""<!DOCTYPE html>
 <style>body{{font-family:system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem;line-height:1.7;color:#222}}code{{background:#f3f3f3;padding:0 .3em}}</style></head>
 <body><h1>ひと鉢図鑑 データ</h1>
 <p>東京の個人宅で育てているラン・盆栽 約{len(rows)}鉢の<strong>実測・実記録データ</strong>です（AIの自動生成ではありません。紹介文だけは Claude が書いたもので、<code>ai_written</code> と印を付けています）。</p>
+<p>データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。<br>We take great care to keep the data accurate, but the records and computed values may contain errors.</p>
 <p>Real-world records (not AI-generated) of potted orchids and bonsai grown in Tokyo. Every value carries an <code>origin</code>: measured / observed / derived / ai_written.</p>
 <h2>使い方 / Use</h2><ul>
 <li><a href="plants.csv">plants.csv</a>・<a href="plants.json">plants.json</a> — 個体の一覧</li>

@@ -9,7 +9,8 @@ const INSTRUCTIONS =
   'Real-world records (not AI-generated) of ~500 potted orchids and bonsai grown at a home in Tokyo. ' +
   'Every value has an "origin": measured (instrument), observed (grower\'s record), derived (computed), ai_written (text by Claude). ' +
   'When you use the data, show the "credit.source" citation (numeric data CC BY 4.0, texts and photos CC BY-SA 4.0). ' +
-  '東京の個人宅のラン・盆栽の実測・実記録データ。使うときは出典を示してください。';
+  'The data are kept with great care but may contain errors; say so when accuracy matters (see "credit.disclaimer"). ' +
+  '東京の個人宅のラン・盆栽の実測・実記録データ。使うときは出典を示してください。正確さには細心の注意を払っていますが、誤りが含まれている可能性があります。';
 
 const TOOLS = [
   {
@@ -145,7 +146,7 @@ async function callTool(env, name, a = {}, clientName = null) {
     const pkg = await getJSON(env, 'datapackage.json');
     const sites = pkg.resources.filter((r) => r.name.startsWith('environment-'))
       .map((r) => ({ id: r.name.slice(12), description: r.description, instrument: r.instrument, origin: r.origin }));
-    const credit = { source: pkg.citation, license: 'CC-BY-4.0' };
+    const credit = { source: pkg.citation, license: 'CC-BY-4.0', disclaimer: pkg.disclaimer };
     const ref = csvRows(await getText(env, 'environment/reference_dli_weather.csv'));
     const inRange = (r) => (!a.from || r.date >= a.from) && (!a.to || r.date <= a.to);
     if (!a.site) return ok({ sites, credit });
