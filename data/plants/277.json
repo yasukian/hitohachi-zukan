@@ -1,7 +1,7 @@
 {
  "id": 277,
  "name": "Cattleya walkeriana coerulea 'Stone Field' x tipo 'Cinquentenario' (coerulea x coerulea) ST-184",
- "scientific_name": "Cattleya walkeriana f. coerulea",
+ "scientific_name": "Cattleya walkeriana coerulea 'Stone Field' x tipo 'Cinquentenario' (coerulea x coerulea) ST-184",
  "category": "洋ラン",
  "kind": "カトレア",
  "family": "ラン科",
@@ -14,17 +14,17 @@
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
-  "text": "ブラジルの高原に自生する小型のカトレア。丸くふくらんだバルブに厚い葉を1枚ずつ載せ、株の大きさのわりに大きく、香りの強い花を咲かせる。セルレアは青みを帯びた色変わりの系統を指す。この株は2026年1月に迎えてから一度も咲いていなかったが、11月21日に初めて8cmの花芽を確認した。鉢の重さを量って水やりの時期を決める「代表鉢」のひとつでもある。",
+  "text": "カトレアの原種のひと鉢。2026年1月に迎え、334日が経つ。ふるさとはブラジル中部の高原。花芽やつぼみがあり、開花を待っている。これまでに177件の世話と観察を記録した。",
   "trivia": [
    "ワルケリアナの花茎は、葉のない専用の短い茎から伸びることが多い。カトレアのなかでも珍しい咲き方である。",
-   "名前は、19世紀にブラジルで植物採集を手伝ったエドワード・ウォーカーにちなむ。",
-   "愛好家が多く、日本でも専門の品評会が開かれる。咲かせるのが難しいとされ、初めての開花は格別とされる。"
+   "小さな株に大きく香りのよい花を咲かせ、愛好家が多い。日本でも専門の品評会が開かれる。",
+   "ランの種はほこりのように小さく、養分をほとんど持たない。自然界では、菌から栄養をもらって初めて芽を出す。"
   ]
  },
  "current_status": {
   "origin": "observed",
-  "date": "2026-12-04",
-  "text": "花房確認　花芽確定　　10cm"
+  "date": "2026-12-12",
+  "text": "花茎の先に蕾1個（淡黄緑、ふくらんでいるが未開花。12/04 は花芽 10cm）　葉は緑で張りあり、古い葉1枚の先が欠けて褐色　バルブは白い薄皮に包まれる　根は白く多数で鉢の外へ長く伸び、根先は緑"
  },
  "flowering": {
   "origin": "observed",
@@ -32,7 +32,7 @@
   "bloom_recorded": false,
   "current_state_last_45_days": {
    "state": "bud_or_spike",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-12"
   },
   "events": [
    {
@@ -44,6 +44,11 @@
     "date": "2026-12-04",
     "detected": "bud_or_spike",
     "note": "花房確認　花芽確定　　10cm"
+   },
+   {
+    "date": "2026-12-12",
+    "detected": "bud_or_spike",
+    "note": "花茎の先に蕾1個（淡黄緑、ふくらんでいるが未開花。12/04 は花芽 10cm）　葉は緑で張りあり、古い葉1枚の先が欠けて褐色　バルブは白い薄皮に包まれる　根は白く多数で鉢の外へ長く伸び、根先は緑"
    }
   ]
  },
@@ -111,19 +116,22 @@
     "date": "2026-12-04",
     "type": "観察",
     "note": "花房確認　花芽確定　　10cm"
+   },
+   {
+    "date": "2026-12-12",
+    "type": "観察",
+    "note": "花茎の先に蕾1個（淡黄緑、ふくらんでいるが未開花。12/04 は花芽 10cm）　葉は緑で張りあり、古い葉1枚の先が欠けて褐色　バルブは白い薄皮に包まれる　根は白く多数で鉢の外へ長く伸び、根先は緑"
    }
   ]
  },
  "watering": {
   "origin": "observed",
-  "as_of": "2026-12-12",
   "window_days": 56,
   "events": [
    {
     "date": "2026-10-18",
     "action": "watered",
-    "basis": "bulk",
-    "code": "allin5"
+    "basis": "bulk"
    },
    {
     "date": "2026-10-19",
@@ -241,10 +249,10 @@
     "basis": "individual"
    }
   ],
+  "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "count_30d": 8,
   "mean_interval_days_30d": 4.3,
-  "last": "2026-12-12",
-  "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered."
+  "last": "2026-12-12"
  },
  "fertilizer": {
   "origin": "observed",
@@ -322,6 +330,18 @@
      "n": 16,
      "r": 16,
      "t": "ガビオタ 5000倍＋硫酸マグネシウム 16666倍＋HB-101 10000倍"
+    },
+    {
+     "a": "2026-12-08",
+     "b": "2026-12-08",
+     "n": 1,
+     "r": 1,
+     "t": "OATハウスA処方 0.4単位",
+     "ec": [
+      1101,
+      1101
+     ],
+     "un": 0
     }
    ],
    "ev": [
@@ -407,6 +427,16 @@
     "date": "2026-12-06",
     "grams": 274,
     "note": "灌水前"
+   },
+   {
+    "date": "2026-12-08",
+    "grams": 268,
+    "note": "灌水前"
+   },
+   {
+    "date": "2026-12-08",
+    "grams": 300,
+    "note": "灌水後"
    }
   ]
  },
@@ -692,7 +722,7 @@
   }
  ],
  "credit": {
-  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
   "author": "寧樹庵 (Yasukian)",
   "license_numeric_data": "CC-BY-4.0",
   "license_text_and_photos": "CC-BY-SA-4.0",

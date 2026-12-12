@@ -14,7 +14,7 @@
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
-  "text": "胡蝶蘭の交配種のひと鉢。2026年10月に迎え、52日が経つ。ふるさとは東南アジアの熱帯（原種の自生地）。これまでに24件の世話と観察を記録した。",
+  "text": "胡蝶蘭の交配種のひと鉢。2026年10月に迎え、56日が経つ。ふるさとは東南アジアの熱帯（原種の自生地）。これまでに25件の世話と観察を記録した。",
   "trivia": [
    "学名ファレノプシスは、ギリシャ語で「蛾に似たもの」の意味。和名は蝶に、学名は蛾に見立てている。",
    "胡蝶蘭は夜に気孔を開いて二酸化炭素を取り込み、昼は閉じて水分を守る。乾いた樹上で暮らすための工夫である。",
@@ -49,14 +49,12 @@
  },
  "watering": {
   "origin": "observed",
-  "as_of": "2026-12-12",
   "window_days": 56,
   "events": [
    {
     "date": "2026-10-18",
     "action": "watered",
-    "basis": "bulk",
-    "code": "allin5"
+    "basis": "bulk"
    },
    {
     "date": "2026-10-19",
@@ -129,10 +127,10 @@
     "basis": "individual"
    }
   ],
+  "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "count_30d": 6,
   "mean_interval_days_30d": 4.8,
-  "last": "2026-12-09",
-  "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered."
+  "last": "2026-12-09"
  },
  "fertilizer": {
   "origin": "observed",
@@ -144,6 +142,18 @@
      "n": 8,
      "r": 8,
      "t": "ガビオタ 5000倍＋硫酸マグネシウム 16666倍＋HB-101 10000倍"
+    },
+    {
+     "a": "2026-12-09",
+     "b": "2026-12-09",
+     "n": 1,
+     "r": 1,
+     "t": "OATハウスA処方 0.4単位",
+     "ec": [
+      1143,
+      1143
+     ],
+     "un": 0
     }
    ],
    "rule": "3回に1回"
@@ -288,9 +298,8 @@
   "source": "店59",
   "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
  },
- "photos": [],
  "credit": {
-  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
   "author": "寧樹庵 (Yasukian)",
   "license_numeric_data": "CC-BY-4.0",
   "license_text_and_photos": "CC-BY-SA-4.0",

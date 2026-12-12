@@ -13,7 +13,7 @@
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
-  "text": "食虫植物のひと鉢。2025年11月に迎え、388日が経つ。ふるさとは中米の山地など。いま花を咲かせている。これまでに91件の世話と観察を記録した。",
+  "text": "食虫植物のひと鉢。2025年11月に迎え、392日が経つ。ふるさとは中米の山地など。いま花を咲かせている。これまでに93件の世話と観察を記録した。",
   "trivia": [
    "葉の表面の粘液で小さな虫を捕らえる食虫植物。花はスミレに似るが、スミレの仲間ではない。"
   ]
@@ -183,7 +183,6 @@
  },
  "watering": {
   "origin": "observed",
-  "as_of": "2026-12-12",
   "window_days": 56,
   "events": [
    {
@@ -407,10 +406,10 @@
     "basis": "individual"
    }
   ],
+  "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "count_30d": 21,
   "mean_interval_days_30d": 1.4,
-  "last": "2026-12-11",
-  "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered."
+  "last": "2026-12-11"
  },
  "fertilizer": {
   "origin": "observed",
@@ -566,9 +565,8 @@
   "source": "店14",
   "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
  },
- "photos": [],
  "credit": {
-  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
   "author": "寧樹庵 (Yasukian)",
   "license_numeric_data": "CC-BY-4.0",
   "license_text_and_photos": "CC-BY-SA-4.0",

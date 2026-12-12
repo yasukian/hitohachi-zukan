@@ -13,7 +13,7 @@
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
-  "text": "山野草のひと鉢。2025年9月に迎え、449日が経つ。ふるさとは日本（主に日本海側）。これまでに37件の世話と観察を記録した。",
+  "text": "山野草のひと鉢。2025年9月に迎え、453日が経つ。ふるさとは日本（主に日本海側）。これまでに39件の世話と観察を記録した。",
   "trivia": [
    "雪どけとともに咲く早春の花。花びらに見えるのは萼（がく）で、色や形の変化が非常に多い。",
    "山野草は、野山に咲く姿をそのまま小さな鉢に写して楽しむ園芸である。"
@@ -73,140 +73,117 @@
  },
  "watering": {
   "origin": "observed",
-  "as_of": "2026-12-12",
   "window_days": 56,
   "events": [
    {
     "date": "2026-10-18",
     "action": "watered",
-    "basis": "bulk",
-    "code": "all6"
+    "basis": "bulk"
    },
    {
     "date": "2026-10-19",
     "action": "watered",
-    "basis": "bulk",
-    "code": "all6"
+    "basis": "bulk"
    },
    {
     "date": "2026-10-20",
     "action": "watered",
-    "basis": "bulk",
-    "code": "allout3"
+    "basis": "bulk"
    },
    {
     "date": "2026-10-21",
     "action": "watered",
-    "basis": "bulk",
-    "code": "all6"
+    "basis": "bulk"
    },
    {
     "date": "2026-10-22",
     "action": "watered",
-    "basis": "bulk",
-    "code": "all6"
+    "basis": "bulk"
    },
    {
     "date": "2026-10-23",
     "action": "watered",
-    "basis": "bulk",
-    "code": "all6"
+    "basis": "bulk"
    },
    {
     "date": "2026-10-24",
     "action": "watered",
-    "basis": "rain",
-    "code": "all6"
+    "basis": "rain"
    },
    {
     "date": "2026-10-25",
     "action": "watered",
-    "basis": "rain",
-    "code": "all6"
+    "basis": "rain"
    },
    {
     "date": "2026-10-26",
     "action": "watered",
-    "basis": "rain",
-    "code": "all6"
+    "basis": "rain"
    },
    {
     "date": "2026-10-29",
     "action": "watered",
-    "basis": "rain",
-    "code": "all6"
+    "basis": "bulk"
    },
    {
     "date": "2026-10-31",
     "action": "watered",
-    "basis": "bulk",
-    "code": "all6"
+    "basis": "bulk"
    },
    {
     "date": "2026-11-01",
     "action": "watered",
-    "basis": "bulk",
-    "code": "all6"
+    "basis": "bulk"
    },
    {
     "date": "2026-11-02",
     "action": "watered",
-    "basis": "rain",
-    "code": "all6"
+    "basis": "rain"
    },
    {
     "date": "2026-11-05",
     "action": "watered",
-    "basis": "rain",
-    "code": "all6"
+    "basis": "rain"
    },
    {
     "date": "2026-11-06",
     "action": "watered",
-    "basis": "bulk",
-    "code": "all6"
+    "basis": "bulk"
    },
    {
     "date": "2026-11-07",
     "action": "watered",
-    "basis": "bulk",
-    "code": "all6"
+    "basis": "bulk"
    },
    {
     "date": "2026-11-08",
     "action": "watered",
-    "basis": "bulk",
-    "code": "all6"
+    "basis": "bulk"
    },
    {
     "date": "2026-11-09",
     "action": "watered",
-    "basis": "rain",
-    "code": "all6"
+    "basis": "rain"
    },
    {
     "date": "2026-11-10",
     "action": "watered",
-    "basis": "rain",
-    "code": "all6"
+    "basis": "rain"
    },
    {
     "date": "2026-11-13",
     "action": "watered",
-    "basis": "bulk",
-    "code": "all6"
+    "basis": "bulk"
    },
    {
     "date": "2026-11-14",
     "action": "watered",
-    "basis": "bulk",
-    "code": "all6"
+    "basis": "bulk"
    },
    {
     "date": "2026-11-15",
     "action": "watered",
-    "basis": "rain",
-    "code": "all6"
+    "basis": "rain"
    },
    {
     "date": "2026-11-16",
@@ -291,8 +268,7 @@
    {
     "date": "2026-12-07",
     "action": "watered",
-    "basis": "rain",
-    "code": "all6"
+    "basis": "rain"
    },
    {
     "date": "2026-12-08",
@@ -302,8 +278,7 @@
    {
     "date": "2026-12-09",
     "action": "watered",
-    "basis": "rain",
-    "code": "all6"
+    "basis": "rain"
    },
    {
     "date": "2026-12-11",
@@ -311,10 +286,10 @@
     "basis": "individual"
    }
   ],
+  "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "count_30d": 23,
   "mean_interval_days_30d": 1.3,
-  "last": "2026-12-11",
-  "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered."
+  "last": "2026-12-11"
  },
  "fertilizer": {
   "origin": "observed",
@@ -461,7 +436,7 @@
   }
  ],
  "credit": {
-  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
   "author": "寧樹庵 (Yasukian)",
   "license_numeric_data": "CC-BY-4.0",
   "license_text_and_photos": "CC-BY-SA-4.0",

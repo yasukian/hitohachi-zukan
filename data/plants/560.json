@@ -6,7 +6,7 @@
  "kind": "食虫植物",
  "family": "モウセンゴケ科",
  "genus": "Drosera 属（モウセンゴケ属）",
- "origin_region": "世界各地の湿地",
+ "origin_region": "西オーストラリア州の内陸（花崗岩の岩場）",
  "acquired": "2026-12-05",
  "location": "室内のラン棚（LEDの光）",
  "pot": "プラ鉢 2号（長鉢）",
@@ -14,23 +14,25 @@
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
-  "text": "食虫植物のひと鉢。2026年12月に迎え、3日が経つ。ふるさとは世界各地の湿地。花芽やつぼみがあり、開花を待っている。これまでに8件の世話と観察を記録した。",
+  "text": "西オーストラリア州の内陸だけに自生する、塊茎をもつモウセンゴケの仲間。中心のロゼットから数本の茎を斜めに伸ばし、丸い葉の赤い腺毛から粘液を出して小さな虫を捕らえる。この株は2026年12月5日に迎え、12月11日に白い5弁の花が1輪開いた。花の下には赤いつぼみが巻いて残っている。",
   "trivia": [
-   "葉の毛の先に粘液の玉をつけ、虫を捕らえる。光を受けた粘液が毛氈のように赤く輝く。"
+   "種小名ルピコラはラテン語で「岩に住むもの」の意。花崗岩の岩山のすそ、岩の上に土がたまった場所に生える。",
+   "塊茎をもつモウセンゴケの仲間は、雨の多い季節に育ち、暑く乾く季節は地下の塊茎で休眠する。",
+   "自生地での花期は7〜10月で、南半球の冬から春にあたる。"
   ]
  },
  "current_status": {
   "origin": "observed",
-  "date": "2026-12-06",
-  "text": "花芽確認　6cm"
+  "date": "2026-12-11",
+  "text": "白い5弁の花が1輪開花（12/06 は花芽 6cm）　花茎は1本、開いた花の下に赤い蕾が数個巻いて残る　茎の立つ株が多数、捕虫葉は黄緑で腺毛は赤、粘液の粒がつく　茎の数本は鉢の外へ垂れる　用土の表面に小さな双葉の雑草1つ"
  },
  "flowering": {
   "origin": "observed",
   "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
-  "bloom_recorded": false,
+  "bloom_recorded": true,
   "current_state_last_45_days": {
-   "state": "bud_or_spike",
-   "as_of": "2026-12-06"
+   "state": "blooming",
+   "as_of": "2026-12-11"
   },
   "events": [
    {
@@ -42,6 +44,11 @@
     "date": "2026-12-06",
     "detected": "bud_or_spike",
     "note": "花芽確認　6cm"
+   },
+   {
+    "date": "2026-12-11",
+    "detected": "blooming",
+    "note": "白い5弁の花が1輪開花（12/06 は花芽 6cm）　花茎は1本、開いた花の下に赤い蕾が数個巻いて残る　茎の立つ株が多数、捕虫葉は黄緑で腺毛は赤、粘液の粒がつく　茎の数本は鉢の外へ垂れる　用土の表面に小さな双葉の雑草1つ"
    }
   ]
  },
@@ -64,12 +71,16 @@
     "date": "2026-12-06",
     "type": "観察",
     "note": "花芽確認　6cm"
+   },
+   {
+    "date": "2026-12-11",
+    "type": "観察",
+    "note": "白い5弁の花が1輪開花（12/06 は花芽 6cm）　花茎は1本、開いた花の下に赤い蕾が数個巻いて残る　茎の立つ株が多数、捕虫葉は黄緑で腺毛は赤、粘液の粒がつく　茎の数本は鉢の外へ垂れる　用土の表面に小さな双葉の雑草1つ"
    }
   ]
  },
  "watering": {
   "origin": "observed",
-  "as_of": "2026-12-12",
   "window_days": 56,
   "events": [
    {
@@ -98,10 +109,10 @@
     "basis": "individual"
    }
   ],
+  "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "count_30d": 5,
   "mean_interval_days_30d": 1.2,
-  "last": "2026-12-11",
-  "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered."
+  "last": "2026-12-11"
  },
  "fertilizer": {
   "origin": "observed",
@@ -125,7 +136,7 @@
    "taken_on": "2026-12-11",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
-   "main": true
+   "main": false
   },
   {
    "path": "photos/560/20261211-02.jpg",
@@ -139,7 +150,7 @@
    "taken_on": "2026-12-11",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
-   "main": false
+   "main": true
   },
   {
    "path": "photos/560/20261211-04.jpg",
@@ -276,7 +287,7 @@
   }
  ],
  "credit": {
-  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
   "author": "寧樹庵 (Yasukian)",
   "license_numeric_data": "CC-BY-4.0",
   "license_text_and_photos": "CC-BY-SA-4.0",

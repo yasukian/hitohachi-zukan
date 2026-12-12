@@ -6,7 +6,7 @@
  "kind": "胡蝶蘭",
  "family": "ラン科",
  "genus": "Phalaenopsis 属",
- "origin_region": "フィリピン",
+ "origin_region": "フィリピン（ルソン島とその周辺の島々）",
  "acquired": "2026-06-04",
  "location": "室内のラン棚（LEDの光）",
  "pot": "ポリポット 2.5号（長鉢）",
@@ -14,25 +14,25 @@
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
-  "text": "胡蝶蘭の原種のひと鉢。2026年6月に迎え、187日が経つ。ふるさとはフィリピン。花芽やつぼみがあり、開花を待っている。これまでに117件の世話と観察を記録した。",
+  "text": "フィリピンの固有種で、桃色の大きな花を、枝分かれした花茎にたくさん咲かせる原種の胡蝶蘭。銀灰色のまだら模様が入った葉も美しく、花のない時期にも見ごたえがある。この株は2026年6月に迎え、10月に花茎が伸びはじめ、途中で枝分かれした。12月12日に最初の1輪が桃色に開き、ほかに10個ほどのつぼみが控えている。",
   "trivia": [
-   "葉に銀灰色のまだら模様が入り、花のない時期も葉を楽しめる。",
-   "冬のあいだ涼しさに当たると花芽をつける。大株では一度に百輪を超えることもある。",
-   "ランの種はほこりのように小さく、養分をほとんど持たない。自然界では、菌から栄養をもらって初めて芽を出す。"
+   "種小名は、1858年に初めてこの花を咲かせたドイツの領事でラン愛好家のシラーにちなむ。",
+   "英国に初めて持ち込まれたときは、小さな株1つに20ギニーという高値がついた。",
+   "よく育った株は、長さ1mほどの花茎に200輪を超える花を咲かせることがある。葉の裏は紫色を帯びる。"
   ]
  },
  "current_status": {
   "origin": "observed",
-  "date": "2026-12-06",
-  "text": "写真の所見（症状の出ていない胡蝶蘭の散布・剪定のとき）　下葉1枚が黄変して赤紫の筋が入り、基部が褐色に腐って乾いていた（写真 2245〜2246）。この葉を切除（2250 は切った葉）。残りの葉は銀灰色の斑の地に変わりなく、張りあり。根は気根が多数で白く健全。花茎は伸長中で蕾が10個ほど、蕾の黄変・落下は見えない"
+  "date": "2026-12-12",
+  "text": "1輪開花（桃色）、蕾は10個ほどで黄変・落下は見えない　花茎は支柱に誘引、途中で枝分かれ　葉は銀灰色の斑で張りあり、新たな黄変や腐れは見えない（12/06 に下葉1枚を切除）　気根は白く多数"
  },
  "flowering": {
   "origin": "observed",
   "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
   "bloom_recorded": true,
   "current_state_last_45_days": {
-   "state": "bud_or_spike",
-   "as_of": "2026-11-17"
+   "state": "blooming",
+   "as_of": "2026-12-12"
   },
   "events": [
    {
@@ -89,6 +89,11 @@
     "date": "2026-12-06",
     "detected": "unclear",
     "note": "写真の所見（症状の出ていない胡蝶蘭の散布・剪定のとき）　下葉1枚が黄変して赤紫の筋が入り、基部が褐色に腐って乾いていた（写真 2245〜2246）。この葉を切除（2250 は切った葉）。残りの葉は銀灰色の斑の地に変わりなく、張りあり。根は気…"
+   },
+   {
+    "date": "2026-12-12",
+    "detected": "blooming",
+    "note": "1輪開花（桃色）、蕾は10個ほどで黄変・落下は見えない　花茎は支柱に誘引、途中で枝分かれ　葉は銀灰色の斑で張りあり、新たな黄変や腐れは見えない（12/06 に下葉1枚を切除）　気根は白く多数"
    }
   ]
  },
@@ -115,7 +120,7 @@
    {
     "date": "2026-07-02",
     "type": "展示",
-    "note": "自宅の外での展示のため移動・展示（7/7まで）"
+    "note": "展示先での展示のため移動・展示（7/7まで）"
    },
    {
     "date": "2026-07-12",
@@ -181,19 +186,22 @@
     "date": "2026-12-06",
     "type": "剪定",
     "note": "腐れ病と思われる葉を切除"
+   },
+   {
+    "date": "2026-12-12",
+    "type": "観察",
+    "note": "1輪開花（桃色）、蕾は10個ほどで黄変・落下は見えない　花茎は支柱に誘引、途中で枝分かれ　葉は銀灰色の斑で張りあり、新たな黄変や腐れは見えない（12/06 に下葉1枚を切除）　気根は白く多数"
    }
   ]
  },
  "watering": {
   "origin": "observed",
-  "as_of": "2026-12-12",
   "window_days": 56,
   "events": [
    {
     "date": "2026-10-18",
     "action": "watered",
-    "basis": "bulk",
-    "code": "allin5"
+    "basis": "bulk"
    },
    {
     "date": "2026-10-19",
@@ -306,10 +314,10 @@
     "basis": "individual"
    }
   ],
+  "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "count_30d": 7,
   "mean_interval_days_30d": 4.7,
-  "last": "2026-12-12",
-  "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered."
+  "last": "2026-12-12"
  },
  "fertilizer": {
   "origin": "observed",
@@ -363,6 +371,18 @@
      "n": 13,
      "r": 13,
      "t": "ガビオタ 5000倍＋硫酸マグネシウム 16666倍＋HB-101 10000倍"
+    },
+    {
+     "a": "2026-12-09",
+     "b": "2026-12-09",
+     "n": 1,
+     "r": 1,
+     "t": "OATハウスA処方 0.4単位",
+     "ec": [
+      1143,
+      1143
+     ],
+     "un": 0
     }
    ],
    "ev": [
@@ -525,7 +545,7 @@
    "taken_on": "2026-12-12",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
-   "main": true
+   "main": false
   },
   {
    "path": "photos/431/20261212-02.jpg",
@@ -539,7 +559,7 @@
    "taken_on": "2026-12-12",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
-   "main": false
+   "main": true
   },
   {
    "path": "photos/431/20261207-01.jpg",
@@ -634,7 +654,7 @@
   }
  ],
  "credit": {
-  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
   "author": "寧樹庵 (Yasukian)",
   "license_numeric_data": "CC-BY-4.0",
   "license_text_and_photos": "CC-BY-SA-4.0",

@@ -4,7 +4,9 @@
  "scientific_name": "Narcissus romieuxii subsp. albidus var. zaianicus f. albus",
  "category": "山野草・球根",
  "kind": "山野草",
+ "family": "ヒガンバナ科",
  "genus": "Narcissus 属",
+ "origin_region": "モロッコ",
  "acquired": "2026-12-05",
  "location": "室内のラン棚（LEDの光）",
  "pot": "ポリポット 2.5号（長鉢）",
@@ -12,29 +14,36 @@
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
-  "text": "山野草のひと鉢。2026年12月に迎え、3日が経つ。花芽やつぼみがあり、開花を待っている。これまでに6件の世話と観察を記録した。",
+  "text": "ペチコートをふくらませたような、ラッパ形に大きく開く副花冠が特徴の小さなスイセン。北アフリカのモロッコ原産で、冬のさなかに花を咲かせ、強い香りがある。針のように細い葉の間から花茎を立てる、白花の系統。この株は2026年12月5日につぼみの状態で迎え、12月11日には6本の花茎に白い花が開いた。",
   "trivia": [
-   "山野草は、野山に咲く姿をそのまま小さな鉢に写して楽しむ園芸である。"
+   "英語では「フープ・ペチコート・ダフォディル」と呼ばれる。スカートを輪骨で広げる昔の下着に、副花冠の形を見立てた名前である。",
+   "このグループの分け方は研究者によって大きく違い、同じ植物が N. zaianicus や N. albidus など、いくつもの名で流通してきた。",
+   "スイセンの仲間は食べると中毒を起こし、汁で肌がかぶれることもある。植え替えなどの作業では手袋をするとよい。"
   ]
  },
  "current_status": {
   "origin": "observed",
-  "date": "2026-12-05",
-  "text": "入手当日の状態　細い葉が10本以上、緑で張りあり　苞に包まれた蕾が5〜6本上がる（未開花、最も高い蕾の苞の先は黄褐色）　用土は褐色と黄褐色の粒状　札は「ナルキサス ザイアニクス・アルブス」、裏に「168×self N.ザイアニクス V.アルブス」"
+  "date": "2026-12-11",
+  "text": "白い花が6輪開花（12/05 は蕾のみ）　花茎は6本、うち1本は鉢の外へ大きく傾く　花茎の苞は黄褐色に乾く　葉は細く緑で張りあり"
  },
  "flowering": {
   "origin": "observed",
   "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
-  "bloom_recorded": false,
+  "bloom_recorded": true,
   "current_state_last_45_days": {
-   "state": "bud_or_spike",
-   "as_of": "2026-12-05"
+   "state": "blooming",
+   "as_of": "2026-12-11"
   },
   "events": [
    {
     "date": "2026-12-05",
     "detected": "bud_or_spike",
     "note": "入手当日の状態　細い葉が10本以上、緑で張りあり　苞に包まれた蕾が5〜6本上がる（未開花、最も高い蕾の苞の先は黄褐色）　用土は褐色と黄褐色の粒状　札は「ナルキサス ザイアニクス・アルブス」、裏に「168×self N.ザイアニクス V.アル…"
+   },
+   {
+    "date": "2026-12-11",
+    "detected": "blooming",
+    "note": "白い花が6輪開花（12/05 は蕾のみ）　花茎は6本、うち1本は鉢の外へ大きく傾く　花茎の苞は黄褐色に乾く　葉は細く緑で張りあり"
    }
   ]
  },
@@ -52,12 +61,16 @@
     "date": "2026-12-05",
     "type": "観察",
     "note": "入手当日の状態　細い葉が10本以上、緑で張りあり　苞に包まれた蕾が5〜6本上がる（未開花、最も高い蕾の苞の先は黄褐色）　用土は褐色と黄褐色の粒状　札は「ナルキサス ザイアニクス・アルブス」、裏に「168×self N.ザイアニクス V.アルブス」"
+   },
+   {
+    "date": "2026-12-11",
+    "type": "観察",
+    "note": "白い花が6輪開花（12/05 は蕾のみ）　花茎は6本、うち1本は鉢の外へ大きく傾く　花茎の苞は黄褐色に乾く　葉は細く緑で張りあり"
    }
   ]
  },
  "watering": {
   "origin": "observed",
-  "as_of": "2026-12-12",
   "window_days": 56,
   "events": [
    {
@@ -81,10 +94,10 @@
     "basis": "individual"
    }
   ],
+  "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "count_30d": 4,
   "mean_interval_days_30d": 1.7,
-  "last": "2026-12-12",
-  "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered."
+  "last": "2026-12-12"
  },
  "fertilizer": {
   "origin": "observed",
@@ -108,7 +121,7 @@
    "taken_on": "2026-12-11",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
-   "main": true
+   "main": false
   },
   {
    "path": "photos/561/20261211-02.jpg",
@@ -122,7 +135,7 @@
    "taken_on": "2026-12-11",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
-   "main": false
+   "main": true
   },
   {
    "path": "photos/561/20261211-04.jpg",
@@ -245,7 +258,7 @@
   }
  ],
  "credit": {
-  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
   "author": "寧樹庵 (Yasukian)",
   "license_numeric_data": "CC-BY-4.0",
   "license_text_and_photos": "CC-BY-SA-4.0",

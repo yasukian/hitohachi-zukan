@@ -13,11 +13,11 @@
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
-  "text": "細い花茎がアーチを描いて垂れ、白から淡い黄色の小花が2列にびっしり並ぶ。その姿から英語では「鎖のラン」と呼ばれる。フィリピンの山地にだけ自生する固有種で、花にはやさしい香りがある。この株は11月17日に、2本の花茎で66輪を数えた。",
+  "text": "細い花茎がアーチを描いて垂れ、白から淡い黄色の小花が2列にびっしり並ぶ。その姿から、英語では「垂れ下がる鎖のラン」とも呼ばれる。フィリピン（ルソン島・ミンダナオ島）の山地にだけ自生し、花にはバニラのような香りがある。この株は11月17日に、2本の花茎で66輪を数えた。",
   "trivia": [
    "花茎はゆるくねじれながら伸びるため、小花がらせんを描いて並ぶ。金の鎖や首飾りにたとえられる。",
-   "デンドロキラム属は東南アジアの山地を中心に約280種。その多くがフィリピンとボルネオに集まっている。",
-   "ひとつの花は1cmに満たないが、数十輪がいっせいに開くので株全体が香る。"
+   "長くデンドロキラム属とされてきたが、2021年にセロジネ属（Coelogyne cobbiana）へ移す扱いが発表された。名前は、この種を初めて咲かせた英国の栽培家ウォルター・コッブにちなむ。",
+   "ひとつの花は2cmに満たないが、数十輪がいっせいに開くので株全体が香る。"
   ]
  },
  "current_status": {
@@ -130,14 +130,12 @@
  },
  "watering": {
   "origin": "observed",
-  "as_of": "2026-12-12",
   "window_days": 56,
   "events": [
    {
     "date": "2026-10-18",
     "action": "watered",
-    "basis": "bulk",
-    "code": "allin5"
+    "basis": "bulk"
    },
    {
     "date": "2026-10-19",
@@ -370,10 +368,10 @@
     "basis": "individual"
    }
   ],
+  "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "count_30d": 24,
   "mean_interval_days_30d": 1.3,
-  "last": "2026-12-12",
-  "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered."
+  "last": "2026-12-12"
  },
  "fertilizer": {
   "origin": "observed",
@@ -419,7 +417,19 @@
       639,
       639
      ],
-     "un": 1
+     "un": 0
+    },
+    {
+     "a": "2026-12-09",
+     "b": "2026-12-12",
+     "n": 2,
+     "r": 2,
+     "t": "OATハウスA処方 0.4単位",
+     "ec": [
+      1040,
+      1087
+     ],
+     "un": 0
     }
    ],
    "ev": [
@@ -651,7 +661,7 @@
   }
  ],
  "credit": {
-  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
   "author": "寧樹庵 (Yasukian)",
   "license_numeric_data": "CC-BY-4.0",
   "license_text_and_photos": "CC-BY-SA-4.0",

@@ -1,12 +1,12 @@
 {
  "credit": {
-  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
   "author": "寧樹庵 (Yasukian)",
   "license_numeric_data": "CC-BY-4.0",
   "license_text_and_photos": "CC-BY-SA-4.0",
   "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors."
  },
- "as_of": "2026-12-08",
+ "as_of": "2026-12-12",
  "plants": [
   {
    "id": 1,
@@ -28,7 +28,7 @@
   {
    "id": 2,
    "name": "ケヤキ 大",
-   "scientific_name": "Zelkova serrata",
+   "scientific_name": "",
    "category": "雑木・花もの",
    "kind": "雑木",
    "family": "ニレ科",
@@ -283,7 +283,7 @@
   {
    "id": 18,
    "name": "ニシキギ",
-   "scientific_name": "Euonymus alatus",
+   "scientific_name": "",
    "category": "雑木・花もの",
    "kind": "雑木",
    "family": "ニシキギ科",
@@ -470,7 +470,7 @@
   {
    "id": 31,
    "name": "姫サルスベリ",
-   "scientific_name": "Lagerstroemia",
+   "scientific_name": "",
    "category": "雑木・花もの",
    "kind": "雑木",
    "family": "ミソハギ科",
@@ -1224,7 +1224,7 @@
    "family": "",
    "genus": "",
    "acquired": "2025-08-17",
-   "location": "屋内",
+   "location": "庭の盆栽棚",
    "pot": "プラ鉢 6号（平鉢）",
    "substrate": "雑木用土",
    "watering_count_30d": 12,
@@ -1677,7 +1677,7 @@
   {
    "id": 115,
    "name": "ヤブコウジ1",
-   "scientific_name": "Ardisia japonica",
+   "scientific_name": "",
    "category": "雑木・花もの",
    "kind": "雑木",
    "family": "サクラソウ科",
@@ -2856,7 +2856,7 @@
    "family": "",
    "genus": "",
    "acquired": "2025-11-08",
-   "location": "自宅の外で展示中",
+   "location": "展示先で展示中",
    "pot": "",
    "substrate": "",
    "watering_count_30d": 0,
@@ -2873,7 +2873,7 @@
    "family": "",
    "genus": "",
    "acquired": "2025-11-08",
-   "location": "自宅の外で展示中",
+   "location": "展示先で展示中",
    "pot": "",
    "substrate": "",
    "watering_count_30d": 0,
@@ -4056,8 +4056,8 @@
   },
   {
    "id": 276,
-   "name": "Oncidium Twincle 'Land of Dreams'",
-   "scientific_name": "Oncidium Twincle 'Land of Dreams'",
+   "name": "Oncidium Twinkle 'Land of Dreams'",
+   "scientific_name": "Oncidium Twinkle 'Land of Dreams'",
    "category": "洋ラン",
    "kind": "オンシジウム",
    "family": "ラン科",
@@ -4074,7 +4074,7 @@
   {
    "id": 277,
    "name": "Cattleya walkeriana coerulea 'Stone Field' x tipo 'Cinquentenario' (coerulea x coerulea) ST-184",
-   "scientific_name": "Cattleya walkeriana f. coerulea",
+   "scientific_name": "Cattleya walkeriana coerulea 'Stone Field' x tipo 'Cinquentenario' (coerulea x coerulea) ST-184",
    "category": "洋ラン",
    "kind": "カトレア",
    "family": "ラン科",
@@ -4097,7 +4097,7 @@
    "family": "ラン科",
    "genus": "Cattleya 属",
    "acquired": "2026-02-06",
-   "location": "自宅の外で展示中",
+   "location": "室内のラン棚（LEDの光）",
    "pot": "",
    "substrate": "",
    "watering_count_30d": 2,
@@ -5253,7 +5253,7 @@
    "family": "ラン科",
    "genus": "Cattleya 属",
    "acquired": "2026-04-18",
-   "location": "自宅の外で展示中",
+   "location": "室内のラン棚（LEDの光）",
    "pot": "素焼鉢2.5号（底穴大）",
    "substrate": "水苔",
    "watering_count_30d": 2,
@@ -6029,7 +6029,7 @@
   {
    "id": 410,
    "name": "モミジ 令和錦３",
-   "scientific_name": "Acer palmatum",
+   "scientific_name": "",
    "category": "雑木・花もの",
    "kind": "雑木",
    "family": "ムクロジ科",
@@ -6528,7 +6528,7 @@
    "family": "ラン科",
    "genus": "Rhyncholaeliocattleya 属（人工属）",
    "acquired": "2026-06-06",
-   "location": "自宅の外で展示中",
+   "location": "室内のラン棚（LEDの光）",
    "pot": "",
    "substrate": "",
    "watering_count_30d": 2,
@@ -6851,7 +6851,7 @@
    "family": "ラン科",
    "genus": "Phalaenopsis 属",
    "acquired": "2026-09-20",
-   "location": "自宅の外で展示中",
+   "location": "展示先で展示中",
    "pot": "",
    "substrate": "",
    "watering_count_30d": 0,
@@ -8463,7 +8463,7 @@
    "scientific_name": "Narcissus romieuxii subsp. albidus var. zaianicus f. albus",
    "category": "山野草・球根",
    "kind": "山野草",
-   "family": "",
+   "family": "ヒガンバナ科",
    "genus": "Narcissus 属",
    "acquired": "2026-12-05",
    "location": "室内のラン棚（LEDの光）",
@@ -8525,7 +8525,5 @@
    "last_watered": "2026-12-08",
    "purchase_source": "店77"
   }
- ],
- "watering_as_of": "2026-12-12",
- "purchase_note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
+ ]
 }

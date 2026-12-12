@@ -6,7 +6,7 @@
  "kind": "カトレアの仲間",
  "family": "ラン科",
  "genus": "Sophrocattleya 属（人工属）",
- "origin_region": "園芸交配種（親の属は中南米原産）",
+ "origin_region": "園芸交配種（祖先の原種は南米原産）",
  "acquired": "2026-04-18",
  "location": "室内のラン棚（LEDの光）",
  "pot": "素焼鉢 2.5号",
@@ -14,17 +14,17 @@
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
-  "text": "カトレアの仲間の交配種のひと鉢。2026年4月に迎え、234日が経つ。いま花を咲かせている。これまでに120件の世話と観察を記録した。",
+  "text": "小型のカトレアの仲間どうしを掛け合わせて、1990年に登録された交配種。株はコンパクトで、バルブの頂から黄色い花を咲かせる。この株は秋にシースが白く乾き、作落ちが心配されたが、12月2日に黄色の花が開いた。12月11日にも3輪が咲きつづけている。",
   "trivia": [
-   "カトレアの仲間は属どうしの交配ができる。長い属名は、親になった属の名前をつなげたものである。",
-   "カトレアの名は、19世紀の英国の園芸家ウィリアム・カトレイにちなむ。",
-   "ランの種はほこりのように小さく、養分をほとんど持たない。自然界では、菌から栄養をもらって初めて芽を出す。"
+   "登録時はソフロカトレアという人工属だったが、分類の見直しにより、いまはカトリアンテ（Cattlianthe）属として扱われる。",
+   "祖先の4分の1は、朱赤の小さな花を咲かせる原種カトレア・コッキネア（旧ソフロニティス属）が占める。",
+   "祖先のもう4分の1は、アマゾンの低地の森に自生する小型の原種カトレア・ルテオラ。英語では「淡い黄色のカトレア」と呼ばれる。"
   ]
  },
  "current_status": {
   "origin": "observed",
-  "date": "2026-12-02",
-  "text": "黄色の花が3輪開花　葉はやや細く、一部に赤紫の色づき"
+  "date": "2026-12-11",
+  "text": "黄色の花3輪が開花中（12/02 から続く）、花弁に張りあり　葉は濃緑で一部が赤紫を帯びる　古い葉1枚の先が褐色に枯れ込む　バルブの薄皮は白く乾き赤紫の斑点　水苔の表面は緑"
  },
  "flowering": {
   "origin": "observed",
@@ -32,7 +32,7 @@
   "bloom_recorded": true,
   "current_state_last_45_days": {
    "state": "blooming",
-   "as_of": "2026-12-02"
+   "as_of": "2026-12-11"
   },
   "events": [
    {
@@ -69,6 +69,11 @@
     "date": "2026-12-02",
     "detected": "blooming",
     "note": "黄色の花が3輪開花　葉はやや細く、一部に赤紫の色づき"
+   },
+   {
+    "date": "2026-12-11",
+    "detected": "blooming",
+    "note": "黄色の花3輪が開花中（12/02 から続く）、花弁に張りあり　葉は濃緑で一部が赤紫を帯びる　古い葉1枚の先が褐色に枯れ込む　バルブの薄皮は白く乾き赤紫の斑点　水苔の表面は緑"
    }
   ]
  },
@@ -126,19 +131,22 @@
     "date": "2026-12-02",
     "type": "観察",
     "note": "黄色の花が3輪開花　葉はやや細く、一部に赤紫の色づき"
+   },
+   {
+    "date": "2026-12-11",
+    "type": "観察",
+    "note": "黄色の花3輪が開花中（12/02 から続く）、花弁に張りあり　葉は濃緑で一部が赤紫を帯びる　古い葉1枚の先が褐色に枯れ込む　バルブの薄皮は白く乾き赤紫の斑点　水苔の表面は緑"
    }
   ]
  },
  "watering": {
   "origin": "observed",
-  "as_of": "2026-12-12",
   "window_days": 56,
   "events": [
    {
     "date": "2026-10-18",
     "action": "watered",
-    "basis": "bulk",
-    "code": "allin5"
+    "basis": "bulk"
    },
    {
     "date": "2026-10-19",
@@ -261,10 +269,10 @@
     "basis": "individual"
    }
   ],
+  "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "count_30d": 9,
   "mean_interval_days_30d": 3.0,
-  "last": "2026-12-09",
-  "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered."
+  "last": "2026-12-09"
  },
  "fertilizer": {
   "origin": "observed",
@@ -355,6 +363,18 @@
       1184
      ],
      "un": 1
+    },
+    {
+     "a": "2026-12-09",
+     "b": "2026-12-09",
+     "n": 1,
+     "r": 2,
+     "t": "OATハウスA処方 0.4単位",
+     "ec": [
+      1087,
+      1143
+     ],
+     "un": 0
     }
    ],
    "nn": [
@@ -524,7 +544,7 @@
    "taken_on": "2026-12-11",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
-   "main": false
+   "main": true
   },
   {
    "path": "photos/360/20261211-04.jpg",
@@ -566,7 +586,7 @@
    "taken_on": "2026-11-02",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
-   "main": true
+   "main": false
   },
   {
    "path": "photos/360/20261102-02.jpg",
@@ -591,7 +611,7 @@
   }
  ],
  "credit": {
-  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
   "author": "寧樹庵 (Yasukian)",
   "license_numeric_data": "CC-BY-4.0",
   "license_text_and_photos": "CC-BY-SA-4.0",

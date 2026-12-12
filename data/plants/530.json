@@ -13,7 +13,7 @@
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
-  "text": "セロジネの原種のひと鉢。2026年11月に迎え、18日が経つ。ふるさとはヒマラヤから東南アジア。これまでに21件の世話と観察を記録した。",
+  "text": "セロジネの原種のひと鉢。2026年11月に迎え、22日が経つ。ふるさとはヒマラヤから東南アジア。これまでに24件の世話と観察を記録した。",
   "trivia": [
    "属名はギリシャ語の「くぼんだ雌しべ」に由来する。白い花に黄色や褐色の模様が入る種が多い。",
    "ランの種はほこりのように小さく、養分をほとんど持たない。自然界では、菌から栄養をもらって初めて芽を出す。"
@@ -52,7 +52,6 @@
  },
  "watering": {
   "origin": "observed",
-  "as_of": "2026-12-12",
   "window_days": 56,
   "events": [
    {
@@ -131,10 +130,10 @@
     "basis": "individual"
    }
   ],
+  "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "count_30d": 14,
   "mean_interval_days_30d": 1.6,
-  "last": "2026-12-12",
-  "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered."
+  "last": "2026-12-12"
  },
  "fertilizer": {
   "origin": "observed",
@@ -162,6 +161,18 @@
       1392
      ],
      "un": 1
+    },
+    {
+     "a": "2026-12-09",
+     "b": "2026-12-09",
+     "n": 1,
+     "r": 1,
+     "t": "OATハウスA処方 0.4単位",
+     "ec": [
+      1087,
+      1087
+     ],
+     "un": 0
     }
    ],
    "rule": "3回に1回"
@@ -263,7 +274,7 @@
   }
  ],
  "credit": {
-  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
   "author": "寧樹庵 (Yasukian)",
   "license_numeric_data": "CC-BY-4.0",
   "license_text_and_photos": "CC-BY-SA-4.0",

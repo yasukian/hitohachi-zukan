@@ -1,12 +1,12 @@
 {
  "id": 276,
- "name": "Oncidium Twincle 'Land of Dreams'",
- "scientific_name": "Oncidium Twincle 'Land of Dreams'",
+ "name": "Oncidium Twinkle 'Land of Dreams'",
+ "scientific_name": "Oncidium Twinkle 'Land of Dreams'",
  "category": "洋ラン",
  "kind": "オンシジウム",
  "family": "ラン科",
  "genus": "Oncidium 属",
- "origin_region": "中南米",
+ "origin_region": "園芸交配種（親はメキシコから南米北部の原種）",
  "acquired": "2026-01-12",
  "location": "室内のラン棚（LEDの光）",
  "pot": "素焼鉢 2号",
@@ -14,24 +14,25 @@
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
-  "text": "オンシジウムの交配種のひと鉢。2026年1月に迎え、330日が経つ。ふるさとは中南米。花芽やつぼみがあり、開花を待っている。これまでに111件の世話と観察を記録した。",
+  "text": "小さな花を枝いっぱいに咲かせる、ミニ・オンシジウムの代表的な交配種。1958年にハワイの育種家が、中米などに自生する小型の原種2種を掛け合わせて登録した。甘い香りがあることでも知られる。この株は2026年1月に迎え、11月中旬に花芽を確認した。12月初めには2本の花茎で約60輪の淡い桃色の花がほぼ満開になり、12日も満開が続いている。",
   "trivia": [
-   "広がった唇弁をスカートに見立て、英語では「踊る貴婦人」と呼ばれる。",
-   "ランの種はほこりのように小さく、養分をほとんど持たない。自然界では、菌から栄養をもらって初めて芽を出す。"
+   "片親の原種は、以前は Oncidium ornithorhynchum（鳥のくちばしの意）と呼ばれていたが、2010年に Oncidium sotoanum と改められた。",
+   "トゥインクルを親にした交配種は今も登録が続き、2023年にもトルムニアとの交配種などが生まれている。",
+   "白・桃・黄など花色の違う個体があり、‘White Fantasy’ や ‘Fragrance Fantasy’ のような個体名をつけて流通している。"
   ]
  },
  "current_status": {
   "origin": "observed",
-  "date": "2026-12-06",
-  "text": "新しい花芽確認　2cm"
+  "date": "2026-12-12",
+  "text": "花茎2本とも満開が続く（淡桃色、12/02 と同様）、先端に蕾が少数残る　別に細く枝分かれした花茎1本が横へ伸びる（小さな蕾、12/06 の新しい花芽との関係は不明）　葉は緑で張りあり、数枚の葉先が黄変"
  },
  "flowering": {
   "origin": "observed",
   "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
   "bloom_recorded": true,
   "current_state_last_45_days": {
-   "state": "bud_or_spike",
-   "as_of": "2026-12-06"
+   "state": "blooming",
+   "as_of": "2026-12-12"
   },
   "events": [
    {
@@ -73,6 +74,11 @@
     "date": "2026-12-06",
     "detected": "bud_or_spike",
     "note": "新しい花芽確認　2cm"
+   },
+   {
+    "date": "2026-12-12",
+    "detected": "blooming",
+    "note": "花茎2本とも満開が続く（淡桃色、12/02 と同様）、先端に蕾が少数残る　別に細く枝分かれした花茎1本が横へ伸びる（小さな蕾、12/06 の新しい花芽との関係は不明）　葉は緑で張りあり、数枚の葉先が黄変"
    }
   ]
  },
@@ -140,19 +146,22 @@
     "date": "2026-12-06",
     "type": "観察",
     "note": "新しい花芽確認　2cm"
+   },
+   {
+    "date": "2026-12-12",
+    "type": "観察",
+    "note": "花茎2本とも満開が続く（淡桃色、12/02 と同様）、先端に蕾が少数残る　別に細く枝分かれした花茎1本が横へ伸びる（小さな蕾、12/06 の新しい花芽との関係は不明）　葉は緑で張りあり、数枚の葉先が黄変"
    }
   ]
  },
  "watering": {
   "origin": "observed",
-  "as_of": "2026-12-12",
   "window_days": 56,
   "events": [
    {
     "date": "2026-10-18",
     "action": "watered",
-    "basis": "bulk",
-    "code": "allin5"
+    "basis": "bulk"
    },
    {
     "date": "2026-10-19",
@@ -405,10 +414,10 @@
     "basis": "individual"
    }
   ],
+  "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "count_30d": 26,
   "mean_interval_days_30d": 1.2,
-  "last": "2026-12-12",
-  "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered."
+  "last": "2026-12-12"
  },
  "fertilizer": {
   "origin": "observed",
@@ -509,7 +518,19 @@
       639,
       639
      ],
-     "un": 1
+     "un": 0
+    },
+    {
+     "a": "2026-12-09",
+     "b": "2026-12-12",
+     "n": 3,
+     "r": 4,
+     "t": "OATハウスA処方 0.4単位",
+     "ec": [
+      1040,
+      1143
+     ],
+     "un": 0
     }
    ],
    "ev": [
@@ -667,7 +688,7 @@
    "taken_on": "2026-12-12",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
-   "main": true
+   "main": false
   },
   {
    "path": "photos/276/20261212-02.jpg",
@@ -681,7 +702,7 @@
    "taken_on": "2026-12-12",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
-   "main": false
+   "main": true
   },
   {
    "path": "photos/276/20261212-04.jpg",
@@ -762,7 +783,7 @@
   }
  ],
  "credit": {
-  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-08 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
   "author": "寧樹庵 (Yasukian)",
   "license_numeric_data": "CC-BY-4.0",
   "license_text_and_photos": "CC-BY-SA-4.0",
