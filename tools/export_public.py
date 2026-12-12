@@ -39,6 +39,8 @@ def clean_name(s):
     return s.strip()
 PESTICIDE_NOTE = ('農薬・資材の名前が出てくる記録は、栽培者が使った事実の記録で、使い方を勧めるものではない。使うときは製品のラベルの適用と使用方法に従うこと。 '
                   'Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.')
+PHOTO_NOTE = ('写真の背景のグレーシートは、ホワイトバランスを補正するための基準として意図的に写している。金属製の直尺（金尺）が写っている写真は、株の大きさの目安として置いたもの（写真の解像度によっては目盛りを読めないことがある）。写真は撮影情報（EXIF）を付けずに保存している。 '
+              'The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.')
 
 def scrub(s):
     if not isinstance(s, str): return s
@@ -158,8 +160,10 @@ for i in d['I']:
         'light': light,
         'purchase': {'origin': 'observed', 'source': SHOP.get(str(n)), 'note': PNOTE},
         'photos': photos_of(i),
+        'photos_note': PHOTO_NOTE,
         'credit': CREDIT,
     }
+    if not plant.get('photos'): plant.pop('photos_note', None)
     plant = {k: v for k, v in plant.items() if v not in (None, [], {})}
     json.dump(plant, open(f'{OUT}/plants/{n}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     rows.append({'id': n, 'name': clean_name(i['nm']), 'scientific_name': clean_name(i.get('la')) or '', 'category': CAT.get(i['c'], i['c']),
@@ -213,7 +217,7 @@ pkg = {
     'name': 'hitohachi-zukan', 'id': f'https://doi.org/{DOI}', 'title': TITLE, 'version': ASOF,
     'description': ('東京の個人宅で育てているラン・盆栽約500鉢の実測・実記録データ。灌水・施肥・植替え・開花の記録、置き場ごとの温湿度、推定DLI。'
                     ' Real-world records (not AI-generated) of ~500 potted orchids and bonsai grown at a home in Tokyo: watering, fertilizer, repotting, flowering, '
-                    'daily temperature/humidity per location and estimated daily light integral. Introductory texts marked ai_written were written by Claude. ' + DISCLAIMER + ' ' + PESTICIDE_NOTE),
+                    'daily temperature/humidity per location and estimated daily light integral. Introductory texts marked ai_written were written by Claude. ' + DISCLAIMER + ' ' + PESTICIDE_NOTE + ' ' + PHOTO_NOTE),
     'licenses': [{'name': LICENSE, 'path': 'https://creativecommons.org/licenses/by/4.0/', 'title': 'Creative Commons Attribution 4.0 (numeric data / 数値データ)'},
                  {'name': LICENSE_TEXT, 'path': 'https://creativecommons.org/licenses/by-sa/4.0/', 'title': 'Creative Commons Attribution-ShareAlike 4.0 (texts and photos / 文章・写真)'}],
     'disclaimer': DISCLAIMER,
@@ -258,6 +262,7 @@ Cite as: {CITE}
 Note: {DISCLAIMER}
 
 Note: {PESTICIDE_NOTE}
+Photos: {PHOTO_NOTE}
 
 Every value carries an `origin`: measured (instrument), observed (grower's own record), derived (computed from measurements), ai_written (texts written by Claude). Do not present ai_written texts as measurements.
 
@@ -293,6 +298,7 @@ open(OUT + '/index.html', 'w', encoding='utf-8').write(f"""<!DOCTYPE html>
 <body><h1>ひと鉢図鑑 データ</h1>
 <p>東京の個人宅で育てているラン・盆栽 約{len(rows)}鉢の<strong>実測・実記録データ</strong>です（AIの自動生成ではありません。紹介文だけは Claude が書いたもので、<code>ai_written</code> と印を付けています）。</p>
 <p>{_h.escape(PESTICIDE_NOTE.split(' Records')[0])}</p>
+<p>{_h.escape(PHOTO_NOTE.split(' The grey')[0])}</p>
 <p>データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。<br>We take great care to keep the data accurate, but the records and computed values may contain errors.</p>
 <p>Real-world records (not AI-generated) of potted orchids and bonsai grown in Tokyo. Every value carries an <code>origin</code>: measured / observed / derived / ai_written.</p>
 <h2>使い方 / Use</h2><ul>

@@ -140,7 +140,7 @@ async function callTool(env, name, a = {}, clientName = null) {
     try { p = await getJSON(env, `plants/${id}.json`); } catch { return fail(`No plant with id ${id}`); }
     if (name === 'get_plant') { const { watering, ...rest } = p; return ok(rest); }
     if (name === 'get_watering') return ok({ id, name: p.name, watering: p.watering, credit: p.credit });
-    return ok({ id, name: p.name, photos: (p.photos || []).map((x) => ({ ...x, url: env.DATA_BASE_URL + x.path })), credit: p.credit });
+    return ok({ id, name: p.name, photos: (p.photos || []).map((x) => ({ ...x, url: env.DATA_BASE_URL + x.path })), photos_note: p.photos_note, credit: p.credit });
   }
   if (name === 'get_environment') {
     const pkg = await getJSON(env, 'datapackage.json');
