@@ -61,6 +61,9 @@ CAT = {k: v['name'] for k, v in d['G'].items()}
 WCODE = {'0': None, '1': 'watered', '2': 'watered_with_fertilizer', '3': 'misted'}
 asof = datetime.date.fromisoformat(ASOF)
 
+# 購入元の記号: make_shop_codes.py が作る shop_codes.json（手元に置き、公開しない）を SHOP_CODES で渡す
+SHOP = json.load(open(os.environ['SHOP_CODES'], encoding='utf-8'))['plants'] if os.environ.get('SHOP_CODES') else {}
+PNOTE = json.load(open(os.path.dirname(os.path.abspath(__file__)) + '/purchase_note.json', encoding='utf-8'))['note']
 # 写真: 点検を通った写真だけ（PHOTO_APPROVED の写真番号の一覧）。PHOTO_DIR に図鑑から取り出した 1枚ずつの JPEG を置く。
 from PIL import Image
 PHOTO_DIR = os.environ.get('PHOTO_DIR'); APPROVED = set()
@@ -143,6 +146,7 @@ for i in d['I']:
         'pot_weight': {'origin': 'measured', 'unit': 'g', 'records': [{'date': a, 'grams': c, 'note': e} for a, b, c, e in i.get('wt', [])]} if i.get('wt') else None,
         'ppfd': {'origin': 'measured', 'date': i['ppfd'][0], 'umol_m2_s': i['ppfd'][1]} if i.get('ppfd') else None,
         'light': light,
+        'purchase': {'origin': 'observed', 'source': SHOP.get(str(n)), 'note': PNOTE},
         'photos': photos_of(i),
         'credit': CREDIT,
     }
@@ -152,7 +156,7 @@ for i in d['I']:
                  'kind': i.get('kl') or '', 'family': i.get('fam') or '', 'genus': i.get('gen') or '',
                  'acquired': i.get('buy') or '', 'location': i.get('loc') or '', 'pot': i.get('pot') or '',
                  'substrate': i.get('soil') or '', 'watering_count_30d': i.get('w', {}).get('n30', ''),
-                 'mean_watering_interval_days': i.get('w', {}).get('iv', ''), 'last_watered': i.get('w', {}).get('last', '')})
+                 'mean_watering_interval_days': i.get('w', {}).get('iv', ''), 'last_watered': i.get('w', {}).get('last', ''), 'purchase_source': SHOP.get(str(n), '')})
 
 PCOLS = list(rows[0].keys())
 with open(OUT + '/plants.csv', 'w', newline='', encoding='utf-8-sig') as f:

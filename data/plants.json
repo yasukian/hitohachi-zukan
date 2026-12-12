@@ -22,7 +22,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店01"
   },
   {
    "id": 2,
@@ -38,7 +39,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店01"
   },
   {
    "id": 3,
@@ -54,7 +56,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店01"
   },
   {
    "id": 4,
@@ -70,7 +73,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 19,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店02"
   },
   {
    "id": 5,
@@ -86,7 +90,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店03"
   },
   {
    "id": 6,
@@ -102,7 +107,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 16,
    "mean_watering_interval_days": 1.7,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店04"
   },
   {
    "id": 7,
@@ -118,7 +124,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 16,
    "mean_watering_interval_days": 1.7,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店04"
   },
   {
    "id": 8,
@@ -134,7 +141,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 14,
    "mean_watering_interval_days": 1.8,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店04"
   },
   {
    "id": 9,
@@ -150,7 +158,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店04"
   },
   {
    "id": 10,
@@ -166,7 +175,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店04"
   },
   {
    "id": 11,
@@ -182,7 +192,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店04"
   },
   {
    "id": 12,
@@ -198,7 +209,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店04"
   },
   {
    "id": 13,
@@ -214,7 +226,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店04"
   },
   {
    "id": 14,
@@ -230,7 +243,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店04"
   },
   {
    "id": 15,
@@ -246,7 +260,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "unknown"
   },
   {
    "id": 17,
@@ -262,7 +277,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店05"
   },
   {
    "id": 18,
@@ -278,7 +294,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店05"
   },
   {
    "id": 19,
@@ -294,7 +311,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 16,
    "mean_watering_interval_days": 1.7,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店05"
   },
   {
    "id": 20,
@@ -310,7 +328,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店05"
   },
   {
    "id": 22,
@@ -326,7 +345,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店05"
   },
   {
    "id": 23,
@@ -342,7 +362,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 21,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店05"
   },
   {
    "id": 24,
@@ -358,7 +379,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店08"
   },
   {
    "id": 25,
@@ -374,7 +396,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店08"
   },
   {
    "id": 26,
@@ -390,7 +413,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店07"
   },
   {
    "id": 27,
@@ -406,7 +430,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店07"
   },
   {
    "id": 28,
@@ -422,7 +447,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 19,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店06"
   },
   {
    "id": 29,
@@ -438,7 +464,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 19,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 31,
@@ -454,7 +481,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 15,
    "mean_watering_interval_days": 1.9,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 32,
@@ -470,7 +498,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.7,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 33,
@@ -486,7 +515,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店09"
   },
   {
    "id": 34,
@@ -502,7 +532,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 35,
@@ -518,7 +549,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 36,
@@ -534,7 +566,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 37,
@@ -550,7 +583,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店10"
   },
   {
    "id": 38,
@@ -566,7 +600,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店10"
   },
   {
    "id": 39,
@@ -582,7 +617,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店10"
   },
   {
    "id": 40,
@@ -598,7 +634,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 16,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店08"
   },
   {
    "id": 41,
@@ -614,7 +651,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店08"
   },
   {
    "id": 42,
@@ -630,7 +668,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店11"
   },
   {
    "id": 43,
@@ -646,7 +685,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店09"
   },
   {
    "id": 44,
@@ -662,7 +702,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 19,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店09"
   },
   {
    "id": 45,
@@ -678,7 +719,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店12"
   },
   {
    "id": 46,
@@ -694,7 +736,8 @@
    "substrate": "さつき用土",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店12"
   },
   {
    "id": 47,
@@ -710,7 +753,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店13"
   },
   {
    "id": 48,
@@ -726,7 +770,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店13"
   },
   {
    "id": 49,
@@ -742,7 +787,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店13"
   },
   {
    "id": 50,
@@ -758,7 +804,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 21,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店13"
   },
   {
    "id": 51,
@@ -774,7 +821,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 20,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店13"
   },
   {
    "id": 53,
@@ -790,7 +838,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": ""
   },
   {
    "id": 54,
@@ -806,7 +855,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 55,
@@ -822,7 +872,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 56,
@@ -838,7 +889,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 57,
@@ -854,7 +906,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 58,
@@ -870,7 +923,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 59,
@@ -886,7 +940,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 60,
@@ -902,7 +957,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 62,
@@ -918,7 +974,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 63,
@@ -934,7 +991,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 64,
@@ -950,7 +1008,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店05"
   },
   {
    "id": 65,
@@ -966,7 +1025,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 20,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店10"
   },
   {
    "id": 66,
@@ -982,7 +1042,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 67,
@@ -998,7 +1059,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 69,
@@ -1014,7 +1076,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 21,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 70,
@@ -1030,7 +1093,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 71,
@@ -1046,7 +1110,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 20,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 72,
@@ -1062,7 +1127,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 73,
@@ -1078,7 +1144,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 19,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 75,
@@ -1094,7 +1161,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 77,
@@ -1110,7 +1178,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "own_propagation"
   },
   {
    "id": 78,
@@ -1126,7 +1195,8 @@
    "substrate": "松柏用土",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店15"
   },
   {
    "id": 79,
@@ -1142,7 +1212,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 21,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店15"
   },
   {
    "id": 80,
@@ -1158,7 +1229,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 12,
    "mean_watering_interval_days": 2.6,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店15"
   },
   {
    "id": 81,
@@ -1174,7 +1246,8 @@
    "substrate": "松柏用土",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店07"
   },
   {
    "id": 82,
@@ -1190,7 +1263,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店07"
   },
   {
    "id": 83,
@@ -1206,7 +1280,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 84,
@@ -1222,7 +1297,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 86,
@@ -1238,7 +1314,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 20,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 87,
@@ -1254,7 +1331,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店15"
   },
   {
    "id": 88,
@@ -1270,7 +1348,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店15"
   },
   {
    "id": 89,
@@ -1286,7 +1365,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店15"
   },
   {
    "id": 90,
@@ -1302,7 +1382,8 @@
    "substrate": "松柏用土",
    "watering_count_30d": 22,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店16"
   },
   {
    "id": 91,
@@ -1318,7 +1399,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 24,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店19"
   },
   {
    "id": 92,
@@ -1334,7 +1416,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店17"
   },
   {
    "id": 93,
@@ -1350,7 +1433,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 19,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店17"
   },
   {
    "id": 94,
@@ -1366,7 +1450,8 @@
    "substrate": "サツキ用土",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店18"
   },
   {
    "id": 95,
@@ -1382,7 +1467,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 20,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店20"
   },
   {
    "id": 96,
@@ -1398,7 +1484,8 @@
    "substrate": "松柏用土",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店12"
   },
   {
    "id": 98,
@@ -1414,7 +1501,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店12"
   },
   {
    "id": 99,
@@ -1430,7 +1518,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 19,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 100,
@@ -1446,7 +1535,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 101,
@@ -1462,7 +1552,8 @@
    "substrate": "松柏用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 103,
@@ -1478,7 +1569,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 107,
@@ -1494,7 +1586,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 109,
@@ -1510,7 +1603,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 19,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 110,
@@ -1526,7 +1620,8 @@
    "substrate": "山野草用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店21"
   },
   {
    "id": 112,
@@ -1542,7 +1637,8 @@
    "substrate": "山野草用土",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店21"
   },
   {
    "id": 113,
@@ -1558,7 +1654,8 @@
    "substrate": "山野草用土",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店21"
   },
   {
    "id": 114,
@@ -1574,7 +1671,8 @@
    "substrate": "松柏用土",
    "watering_count_30d": 22,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店22"
   },
   {
    "id": 115,
@@ -1590,7 +1688,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店22"
   },
   {
    "id": 116,
@@ -1606,7 +1705,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 19,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店24"
   },
   {
    "id": 117,
@@ -1622,7 +1722,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 19,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店24"
   },
   {
    "id": 118,
@@ -1638,7 +1739,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店24"
   },
   {
    "id": 120,
@@ -1654,7 +1756,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店23"
   },
   {
    "id": 121,
@@ -1670,7 +1773,8 @@
    "substrate": "山野草用土",
    "watering_count_30d": 15,
    "mean_watering_interval_days": 1.7,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店23"
   },
   {
    "id": 122,
@@ -1686,7 +1790,8 @@
    "substrate": "雪割草用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "unknown"
   },
   {
    "id": 123,
@@ -1702,7 +1807,8 @@
    "substrate": "山野草用土",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 124,
@@ -1718,7 +1824,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 15,
    "mean_watering_interval_days": 1.7,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 125,
@@ -1734,7 +1841,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 126,
@@ -1750,7 +1858,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 19,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 127,
@@ -1766,7 +1875,8 @@
    "substrate": "松柏用土",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 128,
@@ -1782,7 +1892,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 19,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 129,
@@ -1798,7 +1909,8 @@
    "substrate": "松柏用土",
    "watering_count_30d": 24,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 130,
@@ -1814,7 +1926,8 @@
    "substrate": "雪割草用土",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店25"
   },
   {
    "id": 133,
@@ -1830,7 +1943,8 @@
    "substrate": "山野草用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店25"
   },
   {
    "id": 134,
@@ -1846,7 +1960,8 @@
    "substrate": "山野草用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店25"
   },
   {
    "id": 135,
@@ -1862,7 +1977,8 @@
    "substrate": "着生ラン用土",
    "watering_count_30d": 7,
    "mean_watering_interval_days": 4.3,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店25"
   },
   {
    "id": 136,
@@ -1878,7 +1994,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店25"
   },
   {
    "id": 137,
@@ -1894,7 +2011,8 @@
    "substrate": "山野草用土",
    "watering_count_30d": 10,
    "mean_watering_interval_days": 2.9,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 138,
@@ -1910,7 +2028,8 @@
    "substrate": "NZ3A水苔",
    "watering_count_30d": 22,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店14"
   },
   {
    "id": 139,
@@ -1926,7 +2045,8 @@
    "substrate": "地生蘭用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 140,
@@ -1942,7 +2062,8 @@
    "substrate": "地生蘭用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 141,
@@ -1958,7 +2079,8 @@
    "substrate": "地生蘭用土",
    "watering_count_30d": 19,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 142,
@@ -1974,7 +2096,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 19,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 143,
@@ -1990,7 +2113,8 @@
    "substrate": "山野草用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 144,
@@ -2006,7 +2130,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 145,
@@ -2022,7 +2147,8 @@
    "substrate": "松柏用土",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 146,
@@ -2038,7 +2164,8 @@
    "substrate": "松柏用土",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 147,
@@ -2054,7 +2181,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 19,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店26"
   },
   {
    "id": 148,
@@ -2070,7 +2198,8 @@
    "substrate": "松柏用土",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 149,
@@ -2086,7 +2215,8 @@
    "substrate": "松柏用土",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 150,
@@ -2102,7 +2232,8 @@
    "substrate": "地生ラン用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 151,
@@ -2118,7 +2249,8 @@
    "substrate": "地生ラン用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 152,
@@ -2134,7 +2266,8 @@
    "substrate": "松柏用土",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店13"
   },
   {
    "id": 153,
@@ -2150,7 +2283,8 @@
    "substrate": "松柏用土",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店27"
   },
   {
    "id": 154,
@@ -2166,7 +2300,8 @@
    "substrate": "地生ラン用土",
    "watering_count_30d": 13,
    "mean_watering_interval_days": 2.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店28"
   },
   {
    "id": 155,
@@ -2182,7 +2317,8 @@
    "substrate": "地生ラン用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店28"
   },
   {
    "id": 156,
@@ -2198,7 +2334,8 @@
    "substrate": "着生ラン用土",
    "watering_count_30d": 7,
    "mean_watering_interval_days": 4.3,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店29"
   },
   {
    "id": 157,
@@ -2214,7 +2351,8 @@
    "substrate": "着生ラン用土",
    "watering_count_30d": 22,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "unknown"
   },
   {
    "id": 158,
@@ -2230,7 +2368,8 @@
    "substrate": "着生ラン用土",
    "watering_count_30d": 22,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "unknown"
   },
   {
    "id": 159,
@@ -2246,7 +2385,8 @@
    "substrate": "着生ラン用土",
    "watering_count_30d": 7,
    "mean_watering_interval_days": 4.3,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店29"
   },
   {
    "id": 160,
@@ -2262,7 +2402,8 @@
    "substrate": "松柏用土",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": ""
   },
   {
    "id": 161,
@@ -2278,7 +2419,8 @@
    "substrate": "松柏用土",
    "watering_count_30d": 25,
    "mean_watering_interval_days": 1.2,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": ""
   },
   {
    "id": 162,
@@ -2294,7 +2436,8 @@
    "substrate": "松柏用土",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": ""
   },
   {
    "id": 163,
@@ -2310,7 +2453,8 @@
    "substrate": "シダ（酸）用土",
    "watering_count_30d": 24,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店14"
   },
   {
    "id": 164,
@@ -2326,7 +2470,8 @@
    "substrate": "シダ（酸）用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 165,
@@ -2342,7 +2487,8 @@
    "substrate": "水苔用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 166,
@@ -2358,7 +2504,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 19,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 167,
@@ -2374,7 +2521,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 20,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 168,
@@ -2390,7 +2538,8 @@
    "substrate": "シダ（酸）用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 169,
@@ -2406,7 +2555,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 170,
@@ -2422,7 +2572,8 @@
    "substrate": "用土交換なし",
    "watering_count_30d": 24,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 171,
@@ -2438,7 +2589,8 @@
    "substrate": "松柏用土",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店12"
   },
   {
    "id": 172,
@@ -2454,7 +2606,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 20,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店12"
   },
   {
    "id": 173,
@@ -2470,7 +2623,8 @@
    "substrate": "羽蝶蘭用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店21"
   },
   {
    "id": 175,
@@ -2486,7 +2640,8 @@
    "substrate": "松柏用土",
    "watering_count_30d": 22,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店15"
   },
   {
    "id": 177,
@@ -2502,7 +2657,8 @@
    "substrate": "松柏用土",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店04"
   },
   {
    "id": 179,
@@ -2518,7 +2674,8 @@
    "substrate": "松柏用土",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店04"
   },
   {
    "id": 180,
@@ -2534,7 +2691,8 @@
    "substrate": "松柏用土",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店13"
   },
   {
    "id": 181,
@@ -2550,7 +2708,8 @@
    "substrate": "シダ（中）用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店07"
   },
   {
    "id": 182,
@@ -2566,7 +2725,8 @@
    "substrate": "雪割草用土",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店13"
   },
   {
    "id": 183,
@@ -2582,7 +2742,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 184,
@@ -2598,7 +2759,8 @@
    "substrate": "シダ（酸）用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 185,
@@ -2614,7 +2776,8 @@
    "substrate": "シダ（酸）用土",
    "watering_count_30d": 24,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店14"
   },
   {
    "id": 186,
@@ -2630,7 +2793,8 @@
    "substrate": "シダ（酸）用土",
    "watering_count_30d": 24,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店14"
   },
   {
    "id": 187,
@@ -2646,7 +2810,8 @@
    "substrate": "シダ（ア）用土",
    "watering_count_30d": 24,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店14"
   },
   {
    "id": 188,
@@ -2662,7 +2827,8 @@
    "substrate": "着生シダ用土",
    "watering_count_30d": 24,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店14"
   },
   {
    "id": 189,
@@ -2678,7 +2844,8 @@
    "substrate": "着生シダ用土",
    "watering_count_30d": 24,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店30"
   },
   {
    "id": 192,
@@ -2694,7 +2861,8 @@
    "substrate": "",
    "watering_count_30d": 0,
    "mean_watering_interval_days": "",
-   "last_watered": "2025-11-11"
+   "last_watered": "2025-11-11",
+   "purchase_source": "店32"
   },
   {
    "id": 193,
@@ -2710,7 +2878,8 @@
    "substrate": "",
    "watering_count_30d": 0,
    "mean_watering_interval_days": "",
-   "last_watered": "2025-11-11"
+   "last_watered": "2025-11-11",
+   "purchase_source": "店32"
   },
   {
    "id": 194,
@@ -2726,7 +2895,8 @@
    "substrate": "山野草用土",
    "watering_count_30d": 10,
    "mean_watering_interval_days": 2.9,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店33"
   },
   {
    "id": 195,
@@ -2742,7 +2912,8 @@
    "substrate": "山野草用土",
    "watering_count_30d": 16,
    "mean_watering_interval_days": 1.7,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店33"
   },
   {
    "id": 196,
@@ -2758,7 +2929,8 @@
    "substrate": "山野草用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店33"
   },
   {
    "id": 197,
@@ -2774,7 +2946,8 @@
    "substrate": "山野草用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店33"
   },
   {
    "id": 198,
@@ -2790,7 +2963,8 @@
    "substrate": "",
    "watering_count_30d": 14,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店33"
   },
   {
    "id": 199,
@@ -2806,7 +2980,8 @@
    "substrate": "山野草用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店33"
   },
   {
    "id": 201,
@@ -2822,7 +2997,8 @@
    "substrate": "山野草用土",
    "watering_count_30d": 20,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 202,
@@ -2838,7 +3014,8 @@
    "substrate": "雪割草用土",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 203,
@@ -2854,7 +3031,8 @@
    "substrate": "山野草用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 204,
@@ -2870,7 +3048,8 @@
    "substrate": "羽蝶蘭用土",
    "watering_count_30d": 21,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 205,
@@ -2886,7 +3065,8 @@
    "substrate": "用土交換なし",
    "watering_count_30d": 24,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 206,
@@ -2902,7 +3082,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 16,
    "mean_watering_interval_days": 1.7,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店30"
   },
   {
    "id": 207,
@@ -2918,7 +3099,8 @@
    "substrate": "花と野菜の培養土5＋焼赤玉ベスト蘭極小粒3（クレイベスト焼成赤玉土をふるって極小粒にしたもの）＋桐生砂極小粒1＋骨粉0.5（その場で調製、比率は写真からの目測、骨粉は約5%）",
    "watering_count_30d": 19,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 208,
@@ -2934,7 +3116,8 @@
    "substrate": "シダ（酸）用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 209,
@@ -2950,7 +3133,8 @@
    "substrate": "雑木用土７山ごけ３",
    "watering_count_30d": 20,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 211,
@@ -2966,7 +3150,8 @@
    "substrate": "羽蝶蘭用土＋苦土石灰",
    "watering_count_30d": 21,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 212,
@@ -2982,7 +3167,8 @@
    "substrate": "着生シダ用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 213,
@@ -2998,7 +3184,8 @@
    "substrate": "シダ（ア）用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 214,
@@ -3014,7 +3201,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店26"
   },
   {
    "id": 215,
@@ -3030,7 +3218,8 @@
    "substrate": "",
    "watering_count_30d": 5,
    "mean_watering_interval_days": 6.8,
-   "last_watered": "2026-12-10"
+   "last_watered": "2026-12-10",
+   "purchase_source": "店34"
   },
   {
    "id": 216,
@@ -3046,7 +3235,8 @@
    "substrate": "NZ3A水苔",
    "watering_count_30d": 22,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店14"
   },
   {
    "id": 217,
@@ -3062,7 +3252,8 @@
    "substrate": "シダ（酸）用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 218,
@@ -3078,7 +3269,8 @@
    "substrate": "シダ（酸）用土",
    "watering_count_30d": 24,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店14"
   },
   {
    "id": 219,
@@ -3094,7 +3286,8 @@
    "substrate": "着生シダ用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 220,
@@ -3110,7 +3303,8 @@
    "substrate": "交換せず、追加用土は焼赤玉（小）、",
    "watering_count_30d": 20,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 221,
@@ -3126,7 +3320,8 @@
    "substrate": "花と野菜の培養土5＋焼赤玉ベスト蘭極小粒3（クレイベスト焼成赤玉土をふるって極小粒にしたもの）＋桐生砂極小粒1＋骨粉0.5（その場で調製、比率は写真からの目測、骨粉は約5%）",
    "watering_count_30d": 19,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 222,
@@ -3142,7 +3337,8 @@
    "substrate": "山野草用土",
    "watering_count_30d": 24,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 223,
@@ -3158,7 +3354,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 19,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 224,
@@ -3174,7 +3371,8 @@
    "substrate": "シダ（酸）用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 225,
@@ -3190,7 +3388,8 @@
    "substrate": "羽蝶蘭用土＋苦土石灰",
    "watering_count_30d": 6,
    "mean_watering_interval_days": 1.2,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 226,
@@ -3206,7 +3405,8 @@
    "substrate": "羽蝶蘭用土＋苦土石灰",
    "watering_count_30d": 21,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 227,
@@ -3222,7 +3422,8 @@
    "substrate": "花と野菜の培養土5＋焼赤玉ベスト蘭極小粒3（クレイベスト焼成赤玉土をふるって極小粒にしたもの）＋桐生砂極小粒1＋骨粉0.5（その場で調製、比率は写真からの目測、骨粉は約5%）",
    "watering_count_30d": 19,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 228,
@@ -3238,7 +3439,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 229,
@@ -3254,7 +3456,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 20,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 230,
@@ -3270,7 +3473,8 @@
    "substrate": "",
    "watering_count_30d": 7,
    "mean_watering_interval_days": 4.7,
-   "last_watered": "2026-12-10"
+   "last_watered": "2026-12-10",
+   "purchase_source": "店32"
   },
   {
    "id": 231,
@@ -3286,7 +3490,8 @@
    "substrate": "NZ3A水苔",
    "watering_count_30d": 8,
    "mean_watering_interval_days": 3.9,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店34"
   },
   {
    "id": 232,
@@ -3302,7 +3507,8 @@
    "substrate": "NZ3A水苔",
    "watering_count_30d": 7,
    "mean_watering_interval_days": 4.3,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店34"
   },
   {
    "id": 233,
@@ -3318,7 +3524,8 @@
    "substrate": "ダイリントキソウ用土",
    "watering_count_30d": 20,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 234,
@@ -3334,7 +3541,8 @@
    "substrate": "ダイリントキソウ用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 236,
@@ -3350,7 +3558,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 20,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 237,
@@ -3366,7 +3575,8 @@
    "substrate": "山野草用土＋苦土石灰",
    "watering_count_30d": 24,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 238,
@@ -3382,7 +3592,8 @@
    "substrate": "山野草用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 239,
@@ -3398,7 +3609,8 @@
    "substrate": "水苔",
    "watering_count_30d": 22,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店32"
   },
   {
    "id": 240,
@@ -3414,7 +3626,8 @@
    "substrate": "水苔",
    "watering_count_30d": 21,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店32"
   },
   {
    "id": 241,
@@ -3430,7 +3643,8 @@
    "substrate": "水苔",
    "watering_count_30d": 7,
    "mean_watering_interval_days": 4.7,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店32"
   },
   {
    "id": 244,
@@ -3446,7 +3660,8 @@
    "substrate": "",
    "watering_count_30d": 0,
    "mean_watering_interval_days": "",
-   "last_watered": "2026-08-09"
+   "last_watered": "2026-08-09",
+   "purchase_source": "店32"
   },
   {
    "id": 247,
@@ -3462,7 +3677,8 @@
    "substrate": "水苔",
    "watering_count_30d": 21,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店32"
   },
   {
    "id": 248,
@@ -3478,7 +3694,8 @@
    "substrate": "板付け（土なし）",
    "watering_count_30d": 7,
    "mean_watering_interval_days": 4.3,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店32"
   },
   {
    "id": 250,
@@ -3494,7 +3711,8 @@
    "substrate": "水苔",
    "watering_count_30d": 7,
    "mean_watering_interval_days": 4.3,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店32"
   },
   {
    "id": 251,
@@ -3510,7 +3728,8 @@
    "substrate": "水苔",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.8,
-   "last_watered": "2026-12-10"
+   "last_watered": "2026-12-10",
+   "purchase_source": "店32"
   },
   {
    "id": 252,
@@ -3526,7 +3745,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店35"
   },
   {
    "id": 253,
@@ -3542,7 +3762,8 @@
    "substrate": "山野草用土9＋ベラボン細粒1（その場で混合）",
    "watering_count_30d": 13,
    "mean_watering_interval_days": 1.8,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店21"
   },
   {
    "id": 254,
@@ -3558,7 +3779,8 @@
    "substrate": "",
    "watering_count_30d": 7,
    "mean_watering_interval_days": 4.3,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店21"
   },
   {
    "id": 255,
@@ -3574,7 +3796,8 @@
    "substrate": "",
    "watering_count_30d": 7,
    "mean_watering_interval_days": 4.3,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店39"
   },
   {
    "id": 256,
@@ -3590,7 +3813,8 @@
    "substrate": "水苔",
    "watering_count_30d": 21,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店39"
   },
   {
    "id": 257,
@@ -3606,7 +3830,8 @@
    "substrate": "",
    "watering_count_30d": 10,
    "mean_watering_interval_days": 3.0,
-   "last_watered": "2026-12-10"
+   "last_watered": "2026-12-10",
+   "purchase_source": "店39"
   },
   {
    "id": 258,
@@ -3622,7 +3847,8 @@
    "substrate": "",
    "watering_count_30d": 10,
    "mean_watering_interval_days": 3.0,
-   "last_watered": "2026-12-10"
+   "last_watered": "2026-12-10",
+   "purchase_source": "店39"
   },
   {
    "id": 259,
@@ -3638,7 +3864,8 @@
    "substrate": "",
    "watering_count_30d": 21,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店40"
   },
   {
    "id": 260,
@@ -3654,7 +3881,8 @@
    "substrate": "水苔",
    "watering_count_30d": 21,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店38"
   },
   {
    "id": 261,
@@ -3670,7 +3898,8 @@
    "substrate": "雑木用土＋山苔（パイプライン）",
    "watering_count_30d": 21,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店41"
   },
   {
    "id": 263,
@@ -3686,7 +3915,8 @@
    "substrate": "新しい水苔で植替え",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店36"
   },
   {
    "id": 264,
@@ -3702,7 +3932,8 @@
    "substrate": "",
    "watering_count_30d": 6,
    "mean_watering_interval_days": 5.4,
-   "last_watered": "2026-12-10"
+   "last_watered": "2026-12-10",
+   "purchase_source": "店36"
   },
   {
    "id": 265,
@@ -3718,7 +3949,8 @@
    "substrate": "",
    "watering_count_30d": 7,
    "mean_watering_interval_days": 4.5,
-   "last_watered": "2026-12-10"
+   "last_watered": "2026-12-10",
+   "purchase_source": "店36"
   },
   {
    "id": 268,
@@ -3734,7 +3966,8 @@
    "substrate": "水苔",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店37"
   },
   {
    "id": 269,
@@ -3750,7 +3983,8 @@
    "substrate": "",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店37"
   },
   {
    "id": 270,
@@ -3766,7 +4000,8 @@
    "substrate": "変えず、鉢を交換",
    "watering_count_30d": 21,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店36"
   },
   {
    "id": 272,
@@ -3782,7 +4017,8 @@
    "substrate": "板付け（土なし）",
    "watering_count_30d": 10,
    "mean_watering_interval_days": 3.0,
-   "last_watered": "2026-12-10"
+   "last_watered": "2026-12-10",
+   "purchase_source": "店36"
   },
   {
    "id": 274,
@@ -3798,7 +4034,8 @@
    "substrate": "水苔",
    "watering_count_30d": 24,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店43"
   },
   {
    "id": 275,
@@ -3814,7 +4051,8 @@
    "substrate": "水苔",
    "watering_count_30d": 22,
    "mean_watering_interval_days": 1.2,
-   "last_watered": "2026-12-08"
+   "last_watered": "2026-12-08",
+   "purchase_source": "店43"
   },
   {
    "id": 276,
@@ -3830,7 +4068,8 @@
    "substrate": "水苔",
    "watering_count_30d": 26,
    "mean_watering_interval_days": 1.2,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店43"
   },
   {
    "id": 277,
@@ -3846,7 +4085,8 @@
    "substrate": "水苔",
    "watering_count_30d": 8,
    "mean_watering_interval_days": 4.3,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店42"
   },
   {
    "id": 279,
@@ -3862,7 +4102,8 @@
    "substrate": "",
    "watering_count_30d": 2,
    "mean_watering_interval_days": 3.0,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店44"
   },
   {
    "id": 280,
@@ -3878,7 +4119,8 @@
    "substrate": "水苔",
    "watering_count_30d": 9,
    "mean_watering_interval_days": 3.0,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店44"
   },
   {
    "id": 281,
@@ -3894,7 +4136,8 @@
    "substrate": "水苔",
    "watering_count_30d": 20,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店45"
   },
   {
    "id": 282,
@@ -3910,7 +4153,8 @@
    "substrate": "水苔",
    "watering_count_30d": 9,
    "mean_watering_interval_days": 3.0,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店46"
   },
   {
    "id": 283,
@@ -3926,7 +4170,8 @@
    "substrate": "",
    "watering_count_30d": 9,
    "mean_watering_interval_days": 3.6,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店39"
   },
   {
    "id": 284,
@@ -3942,7 +4187,8 @@
    "substrate": "苔玉",
    "watering_count_30d": 8,
    "mean_watering_interval_days": 4.3,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店39"
   },
   {
    "id": 285,
@@ -3958,7 +4204,8 @@
    "substrate": "板付け（土なし）",
    "watering_count_30d": 4,
    "mean_watering_interval_days": 1.7,
-   "last_watered": "2026-11-18"
+   "last_watered": "2026-11-18",
+   "purchase_source": "店47"
   },
   {
    "id": 286,
@@ -3974,7 +4221,8 @@
    "substrate": "",
    "watering_count_30d": 7,
    "mean_watering_interval_days": 4.5,
-   "last_watered": "2026-12-10"
+   "last_watered": "2026-12-10",
+   "purchase_source": "店47"
   },
   {
    "id": 287,
@@ -3990,7 +4238,8 @@
    "substrate": "",
    "watering_count_30d": 22,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店47"
   },
   {
    "id": 288,
@@ -4006,7 +4255,8 @@
    "substrate": "",
    "watering_count_30d": 8,
    "mean_watering_interval_days": 3.9,
-   "last_watered": "2026-12-10"
+   "last_watered": "2026-12-10",
+   "purchase_source": "店47"
   },
   {
    "id": 289,
@@ -4022,7 +4272,8 @@
    "substrate": "苔玉",
    "watering_count_30d": 8,
    "mean_watering_interval_days": 3.3,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店39"
   },
   {
    "id": 290,
@@ -4038,7 +4289,8 @@
    "substrate": "苔玉",
    "watering_count_30d": 8,
    "mean_watering_interval_days": 3.9,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店39"
   },
   {
    "id": 291,
@@ -4054,7 +4306,8 @@
    "substrate": "",
    "watering_count_30d": 6,
    "mean_watering_interval_days": 5.4,
-   "last_watered": "2026-12-10"
+   "last_watered": "2026-12-10",
+   "purchase_source": "店39"
   },
   {
    "id": 292,
@@ -4070,7 +4323,8 @@
    "substrate": "",
    "watering_count_30d": 7,
    "mean_watering_interval_days": 4.5,
-   "last_watered": "2026-12-10"
+   "last_watered": "2026-12-10",
+   "purchase_source": "店39"
   },
   {
    "id": 293,
@@ -4086,7 +4340,8 @@
    "substrate": "水苔",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店48"
   },
   {
    "id": 294,
@@ -4102,7 +4357,8 @@
    "substrate": "素焼鉢から抜いて古い水苔を外す",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店48"
   },
   {
    "id": 295,
@@ -4118,7 +4374,8 @@
    "substrate": "素焼鉢から抜いて古い水苔を外す",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店48"
   },
   {
    "id": 296,
@@ -4134,7 +4391,8 @@
    "substrate": "山野草用土",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 297,
@@ -4150,7 +4408,8 @@
    "substrate": "",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 300,
@@ -4166,7 +4425,8 @@
    "substrate": "",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店49"
   },
   {
    "id": 302,
@@ -4182,7 +4442,8 @@
    "substrate": "",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店49"
   },
   {
    "id": 303,
@@ -4198,7 +4459,8 @@
    "substrate": "",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "unknown"
   },
   {
    "id": 304,
@@ -4214,7 +4476,8 @@
    "substrate": "",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "unknown"
   },
   {
    "id": 305,
@@ -4230,7 +4493,8 @@
    "substrate": "",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "unknown"
   },
   {
    "id": 306,
@@ -4246,7 +4510,8 @@
    "substrate": "",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "unknown"
   },
   {
    "id": 307,
@@ -4262,7 +4527,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "unknown"
   },
   {
    "id": 309,
@@ -4278,7 +4544,8 @@
    "substrate": "",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店12"
   },
   {
    "id": 310,
@@ -4294,7 +4561,8 @@
    "substrate": "",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "unknown"
   },
   {
    "id": 311,
@@ -4310,7 +4578,8 @@
    "substrate": "",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店12"
   },
   {
    "id": 314,
@@ -4326,7 +4595,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店13"
   },
   {
    "id": 315,
@@ -4342,7 +4612,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 317,
@@ -4358,7 +4629,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 318,
@@ -4374,7 +4646,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 319,
@@ -4390,7 +4663,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 321,
@@ -4406,7 +4680,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "unknown"
   },
   {
    "id": 326,
@@ -4422,7 +4697,8 @@
    "substrate": "",
    "watering_count_30d": 16,
    "mean_watering_interval_days": 1.7,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店52"
   },
   {
    "id": 327,
@@ -4438,7 +4714,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "unknown"
   },
   {
    "id": 328,
@@ -4454,7 +4731,8 @@
    "substrate": "雑木用土＋山苔（パイプライン）",
    "watering_count_30d": 21,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 330,
@@ -4470,7 +4748,8 @@
    "substrate": "",
    "watering_count_30d": 21,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店53"
   },
   {
    "id": 331,
@@ -4486,7 +4765,8 @@
    "substrate": "",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店39"
   },
   {
    "id": 332,
@@ -4502,7 +4782,8 @@
    "substrate": "変えず、鉢を交換",
    "watering_count_30d": 7,
    "mean_watering_interval_days": 4.3,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店39"
   },
   {
    "id": 333,
@@ -4518,7 +4799,8 @@
    "substrate": "",
    "watering_count_30d": 24,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店39"
   },
   {
    "id": 334,
@@ -4534,7 +4816,8 @@
    "substrate": "",
    "watering_count_30d": 19,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店35"
   },
   {
    "id": 335,
@@ -4550,7 +4833,8 @@
    "substrate": "",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店10"
   },
   {
    "id": 336,
@@ -4566,7 +4850,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店10"
   },
   {
    "id": 337,
@@ -4582,7 +4867,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店10"
   },
   {
    "id": 338,
@@ -4598,7 +4884,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店10"
   },
   {
    "id": 339,
@@ -4614,7 +4901,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店10"
   },
   {
    "id": 340,
@@ -4630,7 +4918,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店10"
   },
   {
    "id": 341,
@@ -4646,7 +4935,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店10"
   },
   {
    "id": 343,
@@ -4662,7 +4952,8 @@
    "substrate": "",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店49"
   },
   {
    "id": 344,
@@ -4678,7 +4969,8 @@
    "substrate": "",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店12"
   },
   {
    "id": 345,
@@ -4694,7 +4986,8 @@
    "substrate": "",
    "watering_count_30d": 20,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店56"
   },
   {
    "id": 346,
@@ -4710,7 +5003,8 @@
    "substrate": "",
    "watering_count_30d": 20,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店54"
   },
   {
    "id": 347,
@@ -4726,7 +5020,8 @@
    "substrate": "",
    "watering_count_30d": 20,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店54"
   },
   {
    "id": 348,
@@ -4742,7 +5037,8 @@
    "substrate": "板付け（土なし）",
    "watering_count_30d": 7,
    "mean_watering_interval_days": 2.7,
-   "last_watered": "2026-11-29"
+   "last_watered": "2026-11-29",
+   "purchase_source": "店55"
   },
   {
    "id": 349,
@@ -4758,7 +5054,8 @@
    "substrate": "",
    "watering_count_30d": 7,
    "mean_watering_interval_days": 4.5,
-   "last_watered": "2026-12-10"
+   "last_watered": "2026-12-10",
+   "purchase_source": "店47"
   },
   {
    "id": 350,
@@ -4774,7 +5071,8 @@
    "substrate": "",
    "watering_count_30d": 6,
    "mean_watering_interval_days": 5.4,
-   "last_watered": "2026-12-10"
+   "last_watered": "2026-12-10",
+   "purchase_source": "店47"
   },
   {
    "id": 351,
@@ -4790,7 +5088,8 @@
    "substrate": "",
    "watering_count_30d": 6,
    "mean_watering_interval_days": 5.4,
-   "last_watered": "2026-12-10"
+   "last_watered": "2026-12-10",
+   "purchase_source": "店47"
   },
   {
    "id": 352,
@@ -4806,7 +5105,8 @@
    "substrate": "水苔",
    "watering_count_30d": 7,
    "mean_watering_interval_days": 4.5,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店57"
   },
   {
    "id": 353,
@@ -4822,7 +5122,8 @@
    "substrate": "水苔",
    "watering_count_30d": 8,
    "mean_watering_interval_days": 4.3,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店57"
   },
   {
    "id": 354,
@@ -4838,7 +5139,8 @@
    "substrate": "",
    "watering_count_30d": 9,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店54"
   },
   {
    "id": 355,
@@ -4854,7 +5156,8 @@
    "substrate": "",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店54"
   },
   {
    "id": 356,
@@ -4870,7 +5173,8 @@
    "substrate": "",
    "watering_count_30d": 6,
    "mean_watering_interval_days": 5.4,
-   "last_watered": "2026-12-10"
+   "last_watered": "2026-12-10",
+   "purchase_source": "店42"
   },
   {
    "id": 357,
@@ -4886,7 +5190,8 @@
    "substrate": "水苔",
    "watering_count_30d": 5,
    "mean_watering_interval_days": 3.2,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店58"
   },
   {
    "id": 359,
@@ -4902,7 +5207,8 @@
    "substrate": "水苔",
    "watering_count_30d": 6,
    "mean_watering_interval_days": 4.8,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店58"
   },
   {
    "id": 360,
@@ -4918,7 +5224,8 @@
    "substrate": "水苔",
    "watering_count_30d": 9,
    "mean_watering_interval_days": 3.0,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店58"
   },
   {
    "id": 361,
@@ -4934,7 +5241,8 @@
    "substrate": "水苔",
    "watering_count_30d": 5,
    "mean_watering_interval_days": 7.0,
-   "last_watered": "2026-12-10"
+   "last_watered": "2026-12-10",
+   "purchase_source": "店58"
   },
   {
    "id": 362,
@@ -4950,7 +5258,8 @@
    "substrate": "水苔",
    "watering_count_30d": 2,
    "mean_watering_interval_days": 3.0,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店58"
   },
   {
    "id": 363,
@@ -4966,7 +5275,8 @@
    "substrate": "雑木用土＋山苔（パイプライン）",
    "watering_count_30d": 21,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 364,
@@ -4982,7 +5292,8 @@
    "substrate": "雑木用土＋山苔（パイプライン）",
    "watering_count_30d": 21,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 365,
@@ -4998,7 +5309,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 366,
@@ -5014,7 +5326,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 367,
@@ -5030,7 +5343,8 @@
    "substrate": "バーク",
    "watering_count_30d": 8,
    "mean_watering_interval_days": 3.9,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店58"
   },
   {
    "id": 368,
@@ -5046,7 +5360,8 @@
    "substrate": "水苔",
    "watering_count_30d": 7,
    "mean_watering_interval_days": 4.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店58"
   },
   {
    "id": 370,
@@ -5062,7 +5377,8 @@
    "substrate": "バーク",
    "watering_count_30d": 11,
    "mean_watering_interval_days": 2.9,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店58"
   },
   {
    "id": 372,
@@ -5078,7 +5394,8 @@
    "substrate": "水苔",
    "watering_count_30d": 10,
    "mean_watering_interval_days": 3.0,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店58"
   },
   {
    "id": 373,
@@ -5094,7 +5411,8 @@
    "substrate": "",
    "watering_count_30d": 6,
    "mean_watering_interval_days": 2.6,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店58"
   },
   {
    "id": 374,
@@ -5110,7 +5428,8 @@
    "substrate": "水苔",
    "watering_count_30d": 7,
    "mean_watering_interval_days": 4.7,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店58"
   },
   {
    "id": 375,
@@ -5126,7 +5445,8 @@
    "substrate": "バーク",
    "watering_count_30d": 8,
    "mean_watering_interval_days": 4.3,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店58"
   },
   {
    "id": 376,
@@ -5142,7 +5462,8 @@
    "substrate": "水苔",
    "watering_count_30d": 7,
    "mean_watering_interval_days": 4.7,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店58"
   },
   {
    "id": 377,
@@ -5158,7 +5479,8 @@
    "substrate": "水苔",
    "watering_count_30d": 10,
    "mean_watering_interval_days": 3.3,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店58"
   },
   {
    "id": 378,
@@ -5174,7 +5496,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 379,
@@ -5190,7 +5513,8 @@
    "substrate": "山野草用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 380,
@@ -5206,7 +5530,8 @@
    "substrate": "板付け（土なし）",
    "watering_count_30d": 7,
    "mean_watering_interval_days": 4.5,
-   "last_watered": "2026-12-10"
+   "last_watered": "2026-12-10",
+   "purchase_source": "店60"
   },
   {
    "id": 381,
@@ -5222,7 +5547,8 @@
    "substrate": "",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店59"
   },
   {
    "id": 382,
@@ -5238,7 +5564,8 @@
    "substrate": "",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店59"
   },
   {
    "id": 383,
@@ -5254,7 +5581,8 @@
    "substrate": "",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店59"
   },
   {
    "id": 384,
@@ -5270,7 +5598,8 @@
    "substrate": "バーク",
    "watering_count_30d": 21,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店61"
   },
   {
    "id": 385,
@@ -5286,7 +5615,8 @@
    "substrate": "",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店61"
   },
   {
    "id": 386,
@@ -5302,7 +5632,8 @@
    "substrate": "板付け（土なし）",
    "watering_count_30d": 5,
    "mean_watering_interval_days": 6.5,
-   "last_watered": "2026-12-10"
+   "last_watered": "2026-12-10",
+   "purchase_source": "店61"
   },
   {
    "id": 387,
@@ -5318,7 +5649,8 @@
    "substrate": "",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店37"
   },
   {
    "id": 388,
@@ -5334,7 +5666,8 @@
    "substrate": "",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店37"
   },
   {
    "id": 389,
@@ -5350,7 +5683,8 @@
    "substrate": "",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店37"
   },
   {
    "id": 390,
@@ -5366,7 +5700,8 @@
    "substrate": "水苔",
    "watering_count_30d": 8,
    "mean_watering_interval_days": 3.9,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店37"
   },
   {
    "id": 391,
@@ -5382,7 +5717,8 @@
    "substrate": "水苔",
    "watering_count_30d": 8,
    "mean_watering_interval_days": 3.9,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店63"
   },
   {
    "id": 392,
@@ -5398,7 +5734,8 @@
    "substrate": "水苔",
    "watering_count_30d": 8,
    "mean_watering_interval_days": 3.9,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店46"
   },
   {
    "id": 393,
@@ -5414,7 +5751,8 @@
    "substrate": "水苔",
    "watering_count_30d": 8,
    "mean_watering_interval_days": 3.9,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店64"
   },
   {
    "id": 394,
@@ -5430,7 +5768,8 @@
    "substrate": "水苔",
    "watering_count_30d": 8,
    "mean_watering_interval_days": 4.3,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店64"
   },
   {
    "id": 395,
@@ -5446,7 +5785,8 @@
    "substrate": "水苔",
    "watering_count_30d": 8,
    "mean_watering_interval_days": 3.9,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店64"
   },
   {
    "id": 396,
@@ -5462,7 +5802,8 @@
    "substrate": "水苔",
    "watering_count_30d": 13,
    "mean_watering_interval_days": 2.2,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店63"
   },
   {
    "id": 397,
@@ -5478,7 +5819,8 @@
    "substrate": "水苔",
    "watering_count_30d": 8,
    "mean_watering_interval_days": 3.9,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店63"
   },
   {
    "id": 398,
@@ -5494,7 +5836,8 @@
    "substrate": "水苔",
    "watering_count_30d": 3,
    "mean_watering_interval_days": 2.0,
-   "last_watered": "2026-12-10"
+   "last_watered": "2026-12-10",
+   "purchase_source": "店63"
   },
   {
    "id": 399,
@@ -5510,7 +5853,8 @@
    "substrate": "",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店62"
   },
   {
    "id": 400,
@@ -5526,7 +5870,8 @@
    "substrate": "",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店62"
   },
   {
    "id": 401,
@@ -5542,7 +5887,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 24,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店08"
   },
   {
    "id": 402,
@@ -5558,7 +5904,8 @@
    "substrate": "",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 403,
@@ -5574,7 +5921,8 @@
    "substrate": "",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 404,
@@ -5590,7 +5938,8 @@
    "substrate": "",
    "watering_count_30d": 15,
    "mean_watering_interval_days": 1.7,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 405,
@@ -5606,7 +5955,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 406,
@@ -5622,7 +5972,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 407,
@@ -5638,7 +5989,8 @@
    "substrate": "",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 408,
@@ -5654,7 +6006,8 @@
    "substrate": "",
    "watering_count_30d": 24,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": ""
   },
   {
    "id": 409,
@@ -5670,7 +6023,8 @@
    "substrate": "",
    "watering_count_30d": 21,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": ""
   },
   {
    "id": 410,
@@ -5686,7 +6040,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 411,
@@ -5702,7 +6057,8 @@
    "substrate": "",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 412,
@@ -5718,7 +6074,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 413,
@@ -5734,7 +6091,8 @@
    "substrate": "",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 414,
@@ -5750,7 +6108,8 @@
    "substrate": "",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 415,
@@ -5766,7 +6125,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 416,
@@ -5782,7 +6142,8 @@
    "substrate": "",
    "watering_count_30d": 19,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": ""
   },
   {
    "id": 417,
@@ -5798,7 +6159,8 @@
    "substrate": "",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 418,
@@ -5814,7 +6176,8 @@
    "substrate": "",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": ""
   },
   {
    "id": 419,
@@ -5830,7 +6193,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 420,
@@ -5846,7 +6210,8 @@
    "substrate": "",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 421,
@@ -5862,7 +6227,8 @@
    "substrate": "雑木用土＋山苔（パイプライン）",
    "watering_count_30d": 21,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 422,
@@ -5878,7 +6244,8 @@
    "substrate": "雑木用土＋山苔（パイプライン）",
    "watering_count_30d": 21,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 423,
@@ -5894,7 +6261,8 @@
    "substrate": "元の用土（鹿沼小粒）をほぼ残す、一部雑木用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 424,
@@ -5910,7 +6278,8 @@
    "substrate": "山野草用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 425,
@@ -5926,7 +6295,8 @@
    "substrate": "山野草用土",
    "watering_count_30d": 19,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 426,
@@ -5942,7 +6312,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 427,
@@ -5958,7 +6329,8 @@
    "substrate": "雑木用土+シダ用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 428,
@@ -5974,7 +6346,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 429,
@@ -5990,7 +6363,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店14"
   },
   {
    "id": 430,
@@ -6006,7 +6380,8 @@
    "substrate": "元の用土を使用＋シダ用土＋雑木用土",
    "watering_count_30d": 21,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店65"
   },
   {
    "id": 431,
@@ -6022,7 +6397,8 @@
    "substrate": "水苔",
    "watering_count_30d": 7,
    "mean_watering_interval_days": 4.7,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店39"
   },
   {
    "id": 432,
@@ -6038,7 +6414,8 @@
    "substrate": "",
    "watering_count_30d": 11,
    "mean_watering_interval_days": 2.7,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店66"
   },
   {
    "id": 433,
@@ -6054,7 +6431,8 @@
    "substrate": "",
    "watering_count_30d": 11,
    "mean_watering_interval_days": 2.7,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店66"
   },
   {
    "id": 434,
@@ -6070,7 +6448,8 @@
    "substrate": "バーク",
    "watering_count_30d": 20,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店37"
   },
   {
    "id": 435,
@@ -6086,7 +6465,8 @@
    "substrate": "",
    "watering_count_30d": 21,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店37"
   },
   {
    "id": 436,
@@ -6102,7 +6482,8 @@
    "substrate": "水苔",
    "watering_count_30d": 8,
    "mean_watering_interval_days": 3.9,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店44"
   },
   {
    "id": 437,
@@ -6118,7 +6499,8 @@
    "substrate": "水苔",
    "watering_count_30d": 12,
    "mean_watering_interval_days": 2.7,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店47"
   },
   {
    "id": 438,
@@ -6134,7 +6516,8 @@
    "substrate": "水苔",
    "watering_count_30d": 8,
    "mean_watering_interval_days": 3.9,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店55"
   },
   {
    "id": 439,
@@ -6150,7 +6533,8 @@
    "substrate": "",
    "watering_count_30d": 2,
    "mean_watering_interval_days": 3.0,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店41"
   },
   {
    "id": 441,
@@ -6166,7 +6550,8 @@
    "substrate": "",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店40"
   },
   {
    "id": 444,
@@ -6182,7 +6567,8 @@
    "substrate": "水苔",
    "watering_count_30d": 8,
    "mean_watering_interval_days": 3.4,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 445,
@@ -6198,7 +6584,8 @@
    "substrate": "水苔",
    "watering_count_30d": 8,
    "mean_watering_interval_days": 4.0,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": ""
   },
   {
    "id": 446,
@@ -6214,7 +6601,8 @@
    "substrate": "山野草用土＋骨粉",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 447,
@@ -6230,7 +6618,8 @@
    "substrate": "元の用土＋山野草用土＋骨粉",
    "watering_count_30d": 19,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 448,
@@ -6246,7 +6635,8 @@
    "substrate": "山野草用土＋骨粉",
    "watering_count_30d": 20,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": ""
   },
   {
    "id": 449,
@@ -6262,7 +6652,8 @@
    "substrate": "",
    "watering_count_30d": 1,
    "mean_watering_interval_days": "",
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": ""
   },
   {
    "id": 451,
@@ -6278,7 +6669,8 @@
    "substrate": "バーク",
    "watering_count_30d": 7,
    "mean_watering_interval_days": 4.5,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": ""
   },
   {
    "id": 452,
@@ -6294,7 +6686,8 @@
    "substrate": "水苔",
    "watering_count_30d": 6,
    "mean_watering_interval_days": 4.4,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 454,
@@ -6310,7 +6703,8 @@
    "substrate": "",
    "watering_count_30d": 7,
    "mean_watering_interval_days": 4.3,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 455,
@@ -6326,7 +6720,8 @@
    "substrate": "",
    "watering_count_30d": 10,
    "mean_watering_interval_days": 3.0,
-   "last_watered": "2026-12-10"
+   "last_watered": "2026-12-10",
+   "purchase_source": "店39"
   },
   {
    "id": 457,
@@ -6342,7 +6737,8 @@
    "substrate": "水苔",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店31"
   },
   {
    "id": 459,
@@ -6358,7 +6754,8 @@
    "substrate": "",
    "watering_count_30d": 19,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-07"
+   "last_watered": "2026-12-07",
+   "purchase_source": "店47"
   },
   {
    "id": 461,
@@ -6374,7 +6771,8 @@
    "substrate": "",
    "watering_count_30d": 20,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店53"
   },
   {
    "id": 462,
@@ -6390,7 +6788,8 @@
    "substrate": "",
    "watering_count_30d": 20,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店53"
   },
   {
    "id": 463,
@@ -6406,7 +6805,8 @@
    "substrate": "板付け（土なし）",
    "watering_count_30d": 5,
    "mean_watering_interval_days": 6.5,
-   "last_watered": "2026-12-10"
+   "last_watered": "2026-12-10",
+   "purchase_source": "店53"
   },
   {
    "id": 464,
@@ -6422,7 +6822,8 @@
    "substrate": "",
    "watering_count_30d": 21,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店54"
   },
   {
    "id": 465,
@@ -6438,7 +6839,8 @@
    "substrate": "",
    "watering_count_30d": 22,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店68"
   },
   {
    "id": 466,
@@ -6454,7 +6856,8 @@
    "substrate": "",
    "watering_count_30d": 0,
    "mean_watering_interval_days": "",
-   "last_watered": "2026-10-24"
+   "last_watered": "2026-10-24",
+   "purchase_source": "店69"
   },
   {
    "id": 467,
@@ -6470,7 +6873,8 @@
    "substrate": "",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店02"
   },
   {
    "id": 468,
@@ -6486,7 +6890,8 @@
    "substrate": "",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店02"
   },
   {
    "id": 469,
@@ -6502,7 +6907,8 @@
    "substrate": "",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店02"
   },
   {
    "id": 470,
@@ -6518,7 +6924,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 18,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 471,
@@ -6534,7 +6941,8 @@
    "substrate": "松柏用土",
    "watering_count_30d": 21,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": ""
   },
   {
    "id": 472,
@@ -6550,7 +6958,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 21,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 473,
@@ -6566,7 +6975,8 @@
    "substrate": "雑木用土",
    "watering_count_30d": 15,
    "mean_watering_interval_days": 1.7,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 474,
@@ -6582,7 +6992,8 @@
    "substrate": "",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 475,
@@ -6598,7 +7009,8 @@
    "substrate": "",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": ""
   },
   {
    "id": 476,
@@ -6614,7 +7026,8 @@
    "substrate": "板付け（土なし）",
    "watering_count_30d": 7,
    "mean_watering_interval_days": 4.3,
-   "last_watered": "2026-12-10"
+   "last_watered": "2026-12-10",
+   "purchase_source": "店47"
   },
   {
    "id": 477,
@@ -6630,7 +7043,8 @@
    "substrate": "板付け（土なし）",
    "watering_count_30d": 7,
    "mean_watering_interval_days": 4.3,
-   "last_watered": "2026-12-10"
+   "last_watered": "2026-12-10",
+   "purchase_source": "店47"
   },
   {
    "id": 478,
@@ -6646,7 +7060,8 @@
    "substrate": "",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店70"
   },
   {
    "id": 479,
@@ -6662,7 +7077,8 @@
    "substrate": "板付け（土なし）",
    "watering_count_30d": 5,
    "mean_watering_interval_days": 5.8,
-   "last_watered": "2026-12-10"
+   "last_watered": "2026-12-10",
+   "purchase_source": "店54"
   },
   {
    "id": 480,
@@ -6678,7 +7094,8 @@
    "substrate": "",
    "watering_count_30d": 8,
    "mean_watering_interval_days": 3.9,
-   "last_watered": "2026-12-10"
+   "last_watered": "2026-12-10",
+   "purchase_source": "店39"
   },
   {
    "id": 481,
@@ -6694,7 +7111,8 @@
    "substrate": "水苔",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店54"
   },
   {
    "id": 482,
@@ -6710,7 +7128,8 @@
    "substrate": "水苔",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店54"
   },
   {
    "id": 483,
@@ -6726,7 +7145,8 @@
    "substrate": "水苔",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店54"
   },
   {
    "id": 484,
@@ -6742,7 +7162,8 @@
    "substrate": "",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店54"
   },
   {
    "id": 485,
@@ -6758,7 +7179,8 @@
    "substrate": "",
    "watering_count_30d": 5,
    "mean_watering_interval_days": 6.5,
-   "last_watered": "2026-12-10"
+   "last_watered": "2026-12-10",
+   "purchase_source": "店43"
   },
   {
    "id": 486,
@@ -6774,7 +7196,8 @@
    "substrate": "水苔",
    "watering_count_30d": 22,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店43"
   },
   {
    "id": 487,
@@ -6790,7 +7213,8 @@
    "substrate": "バーク",
    "watering_count_30d": 12,
    "mean_watering_interval_days": 2.7,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店43"
   },
   {
    "id": 488,
@@ -6806,7 +7230,8 @@
    "substrate": "",
    "watering_count_30d": 21,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": ""
   },
   {
    "id": 489,
@@ -6822,7 +7247,8 @@
    "substrate": "水苔",
    "watering_count_30d": 10,
    "mean_watering_interval_days": 3.0,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店71"
   },
   {
    "id": 490,
@@ -6838,7 +7264,8 @@
    "substrate": "",
    "watering_count_30d": 4,
    "mean_watering_interval_days": 8.0,
-   "last_watered": "2026-12-07"
+   "last_watered": "2026-12-07",
+   "purchase_source": ""
   },
   {
    "id": 491,
@@ -6854,7 +7281,8 @@
    "substrate": "",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店01"
   },
   {
    "id": 492,
@@ -6870,7 +7298,8 @@
    "substrate": "バーク",
    "watering_count_30d": 7,
    "mean_watering_interval_days": 3.8,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店58"
   },
   {
    "id": 493,
@@ -6886,7 +7315,8 @@
    "substrate": "バーク",
    "watering_count_30d": 7,
    "mean_watering_interval_days": 4.7,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店58"
   },
   {
    "id": 494,
@@ -6902,7 +7332,8 @@
    "substrate": "水苔",
    "watering_count_30d": 5,
    "mean_watering_interval_days": 4.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店58"
   },
   {
    "id": 495,
@@ -6918,7 +7349,8 @@
    "substrate": "水苔",
    "watering_count_30d": 5,
    "mean_watering_interval_days": 5.5,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店58"
   },
   {
    "id": 496,
@@ -6934,7 +7366,8 @@
    "substrate": "水苔",
    "watering_count_30d": 7,
    "mean_watering_interval_days": 4.0,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店58"
   },
   {
    "id": 497,
@@ -6950,7 +7383,8 @@
    "substrate": "水苔",
    "watering_count_30d": 6,
    "mean_watering_interval_days": 4.8,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店58"
   },
   {
    "id": 498,
@@ -6966,7 +7400,8 @@
    "substrate": "水苔",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店58"
   },
   {
    "id": 499,
@@ -6982,7 +7417,8 @@
    "substrate": "",
    "watering_count_30d": 21,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店72"
   },
   {
    "id": 500,
@@ -6998,7 +7434,8 @@
    "substrate": "水苔",
    "watering_count_30d": 6,
    "mean_watering_interval_days": 4.4,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店58"
   },
   {
    "id": 501,
@@ -7014,7 +7451,8 @@
    "substrate": "",
    "watering_count_30d": 21,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 502,
@@ -7030,7 +7468,8 @@
    "substrate": "",
    "watering_count_30d": 21,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 503,
@@ -7046,7 +7485,8 @@
    "substrate": "",
    "watering_count_30d": 22,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 504,
@@ -7062,7 +7502,8 @@
    "substrate": "",
    "watering_count_30d": 22,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店14"
   },
   {
    "id": 505,
@@ -7078,7 +7519,8 @@
    "substrate": "",
    "watering_count_30d": 24,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店51"
   },
   {
    "id": 506,
@@ -7094,7 +7536,8 @@
    "substrate": "",
    "watering_count_30d": 22,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": ""
   },
   {
    "id": 507,
@@ -7110,7 +7553,8 @@
    "substrate": "",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 508,
@@ -7126,7 +7570,8 @@
    "substrate": "",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 509,
@@ -7142,7 +7587,8 @@
    "substrate": "",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 510,
@@ -7158,7 +7604,8 @@
    "substrate": "",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 511,
@@ -7174,7 +7621,8 @@
    "substrate": "",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 512,
@@ -7190,7 +7638,8 @@
    "substrate": "",
    "watering_count_30d": 3,
    "mean_watering_interval_days": 10.0,
-   "last_watered": "2026-12-02"
+   "last_watered": "2026-12-02",
+   "purchase_source": "店31"
   },
   {
    "id": 513,
@@ -7206,7 +7655,8 @@
    "substrate": "",
    "watering_count_30d": 22,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店72"
   },
   {
    "id": 514,
@@ -7222,7 +7672,8 @@
    "substrate": "",
    "watering_count_30d": 22,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店72"
   },
   {
    "id": 515,
@@ -7238,7 +7689,8 @@
    "substrate": "",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店31"
   },
   {
    "id": 516,
@@ -7254,7 +7706,8 @@
    "substrate": "",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店31"
   },
   {
    "id": 517,
@@ -7270,7 +7723,8 @@
    "substrate": "",
    "watering_count_30d": 23,
    "mean_watering_interval_days": 1.4,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店31"
   },
   {
    "id": 518,
@@ -7286,7 +7740,8 @@
    "substrate": "",
    "watering_count_30d": 6,
    "mean_watering_interval_days": 5.4,
-   "last_watered": "2026-12-10"
+   "last_watered": "2026-12-10",
+   "purchase_source": "店31"
   },
   {
    "id": 519,
@@ -7302,7 +7757,8 @@
    "substrate": "",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店07"
   },
   {
    "id": 520,
@@ -7318,7 +7774,8 @@
    "substrate": "",
    "watering_count_30d": 17,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店07"
   },
   {
    "id": 521,
@@ -7334,7 +7791,8 @@
    "substrate": "",
    "watering_count_30d": 16,
    "mean_watering_interval_days": 1.7,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店07"
   },
   {
    "id": 522,
@@ -7350,7 +7808,8 @@
    "substrate": "",
    "watering_count_30d": 16,
    "mean_watering_interval_days": 1.7,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店04"
   },
   {
    "id": 523,
@@ -7366,7 +7825,8 @@
    "substrate": "",
    "watering_count_30d": 22,
    "mean_watering_interval_days": 1.3,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店73"
   },
   {
    "id": 524,
@@ -7382,7 +7842,8 @@
    "substrate": "",
    "watering_count_30d": 14,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店44"
   },
   {
    "id": 525,
@@ -7398,7 +7859,8 @@
    "substrate": "",
    "watering_count_30d": 14,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店44"
   },
   {
    "id": 526,
@@ -7414,7 +7876,8 @@
    "substrate": "",
    "watering_count_30d": 15,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店44"
   },
   {
    "id": 527,
@@ -7430,7 +7893,8 @@
    "substrate": "",
    "watering_count_30d": 15,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店44"
   },
   {
    "id": 528,
@@ -7446,7 +7910,8 @@
    "substrate": "",
    "watering_count_30d": 15,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店75"
   },
   {
    "id": 529,
@@ -7462,7 +7927,8 @@
    "substrate": "",
    "watering_count_30d": 4,
    "mean_watering_interval_days": 4.3,
-   "last_watered": "2026-12-10"
+   "last_watered": "2026-12-10",
+   "purchase_source": "店75"
   },
   {
    "id": 530,
@@ -7478,7 +7944,8 @@
    "substrate": "",
    "watering_count_30d": 14,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店55"
   },
   {
    "id": 531,
@@ -7494,7 +7961,8 @@
    "substrate": "",
    "watering_count_30d": 15,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店55"
   },
   {
    "id": 532,
@@ -7510,7 +7978,8 @@
    "substrate": "",
    "watering_count_30d": 14,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店37"
   },
   {
    "id": 533,
@@ -7526,7 +7995,8 @@
    "substrate": "",
    "watering_count_30d": 15,
    "mean_watering_interval_days": 1.5,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店37"
   },
   {
    "id": 534,
@@ -7542,7 +8012,8 @@
    "substrate": "水苔",
    "watering_count_30d": 7,
    "mean_watering_interval_days": 3.5,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店74"
   },
   {
    "id": 535,
@@ -7558,7 +8029,8 @@
    "substrate": "水苔",
    "watering_count_30d": 4,
    "mean_watering_interval_days": 6.0,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "店74"
   },
   {
    "id": 536,
@@ -7574,7 +8046,8 @@
    "substrate": "水苔",
    "watering_count_30d": 12,
    "mean_watering_interval_days": 1.7,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店44"
   },
   {
    "id": 537,
@@ -7590,7 +8063,8 @@
    "substrate": "水苔",
    "watering_count_30d": 13,
    "mean_watering_interval_days": 1.6,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店44"
   },
   {
    "id": 538,
@@ -7606,7 +8080,8 @@
    "substrate": "水苔",
    "watering_count_30d": 4,
    "mean_watering_interval_days": 5.0,
-   "last_watered": "2026-12-08"
+   "last_watered": "2026-12-08",
+   "purchase_source": "店74"
   },
   {
    "id": 539,
@@ -7622,7 +8097,8 @@
    "substrate": "水苔",
    "watering_count_30d": 4,
    "mean_watering_interval_days": 5.0,
-   "last_watered": "2026-12-08"
+   "last_watered": "2026-12-08",
+   "purchase_source": "店74"
   },
   {
    "id": 540,
@@ -7638,7 +8114,8 @@
    "substrate": "水苔",
    "watering_count_30d": 4,
    "mean_watering_interval_days": 5.0,
-   "last_watered": "2026-12-08"
+   "last_watered": "2026-12-08",
+   "purchase_source": "店74"
   },
   {
    "id": 541,
@@ -7654,7 +8131,8 @@
    "substrate": "水苔",
    "watering_count_30d": 4,
    "mean_watering_interval_days": 5.0,
-   "last_watered": "2026-12-08"
+   "last_watered": "2026-12-08",
+   "purchase_source": "店74"
   },
   {
    "id": 542,
@@ -7670,7 +8148,8 @@
    "substrate": "水苔",
    "watering_count_30d": 4,
    "mean_watering_interval_days": 5.0,
-   "last_watered": "2026-12-08"
+   "last_watered": "2026-12-08",
+   "purchase_source": "店74"
   },
   {
    "id": 543,
@@ -7686,7 +8165,8 @@
    "substrate": "水苔",
    "watering_count_30d": 4,
    "mean_watering_interval_days": 5.0,
-   "last_watered": "2026-12-08"
+   "last_watered": "2026-12-08",
+   "purchase_source": "店74"
   },
   {
    "id": 544,
@@ -7702,7 +8182,8 @@
    "substrate": "水苔",
    "watering_count_30d": 4,
    "mean_watering_interval_days": 5.0,
-   "last_watered": "2026-12-08"
+   "last_watered": "2026-12-08",
+   "purchase_source": "店74"
   },
   {
    "id": 545,
@@ -7718,7 +8199,8 @@
    "substrate": "水苔",
    "watering_count_30d": 4,
    "mean_watering_interval_days": 5.0,
-   "last_watered": "2026-12-08"
+   "last_watered": "2026-12-08",
+   "purchase_source": "店74"
   },
   {
    "id": 546,
@@ -7734,7 +8216,8 @@
    "substrate": "水苔",
    "watering_count_30d": 9,
    "mean_watering_interval_days": 2.4,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店74"
   },
   {
    "id": 547,
@@ -7750,7 +8233,8 @@
    "substrate": "水苔",
    "watering_count_30d": 4,
    "mean_watering_interval_days": 4.3,
-   "last_watered": "2026-12-06"
+   "last_watered": "2026-12-06",
+   "purchase_source": "店38"
   },
   {
    "id": 548,
@@ -7766,7 +8250,8 @@
    "substrate": "水苔",
    "watering_count_30d": 4,
    "mean_watering_interval_days": 5.0,
-   "last_watered": "2026-12-08"
+   "last_watered": "2026-12-08",
+   "purchase_source": "店38"
   },
   {
    "id": 549,
@@ -7782,7 +8267,8 @@
    "substrate": "水苔",
    "watering_count_30d": 4,
    "mean_watering_interval_days": 4.3,
-   "last_watered": "2026-12-06"
+   "last_watered": "2026-12-06",
+   "purchase_source": "店38"
   },
   {
    "id": 550,
@@ -7798,7 +8284,8 @@
    "substrate": "水苔",
    "watering_count_30d": 4,
    "mean_watering_interval_days": 5.0,
-   "last_watered": "2026-12-08"
+   "last_watered": "2026-12-08",
+   "purchase_source": "店38"
   },
   {
    "id": 551,
@@ -7814,7 +8301,8 @@
    "substrate": "水苔",
    "watering_count_30d": 4,
    "mean_watering_interval_days": 5.0,
-   "last_watered": "2026-12-08"
+   "last_watered": "2026-12-08",
+   "purchase_source": "店38"
   },
   {
    "id": 552,
@@ -7830,7 +8318,8 @@
    "substrate": "水苔",
    "watering_count_30d": 4,
    "mean_watering_interval_days": 5.0,
-   "last_watered": "2026-12-08"
+   "last_watered": "2026-12-08",
+   "purchase_source": "店38"
   },
   {
    "id": 553,
@@ -7846,7 +8335,8 @@
    "substrate": "水苔",
    "watering_count_30d": 4,
    "mean_watering_interval_days": 5.0,
-   "last_watered": "2026-12-08"
+   "last_watered": "2026-12-08",
+   "purchase_source": "店38"
   },
   {
    "id": 554,
@@ -7862,7 +8352,8 @@
    "substrate": "水苔",
    "watering_count_30d": 4,
    "mean_watering_interval_days": 4.3,
-   "last_watered": "2026-12-06"
+   "last_watered": "2026-12-06",
+   "purchase_source": "店38"
   },
   {
    "id": 555,
@@ -7878,7 +8369,8 @@
    "substrate": "山野草",
    "watering_count_30d": 6,
    "mean_watering_interval_days": 1.8,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": ""
   },
   {
    "id": 556,
@@ -7894,7 +8386,8 @@
    "substrate": "",
    "watering_count_30d": 6,
    "mean_watering_interval_days": 1.8,
-   "last_watered": "2026-12-09"
+   "last_watered": "2026-12-09",
+   "purchase_source": "gift"
   },
   {
    "id": 557,
@@ -7910,7 +8403,8 @@
    "substrate": "水苔",
    "watering_count_30d": 5,
    "mean_watering_interval_days": 1.2,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店53"
   },
   {
    "id": 558,
@@ -7926,7 +8420,8 @@
    "substrate": "水苔",
    "watering_count_30d": 5,
    "mean_watering_interval_days": 1.2,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店53"
   },
   {
    "id": 559,
@@ -7942,7 +8437,8 @@
    "substrate": "水苔",
    "watering_count_30d": 5,
    "mean_watering_interval_days": 1.2,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店53"
   },
   {
    "id": 560,
@@ -7958,7 +8454,8 @@
    "substrate": "山野草用土",
    "watering_count_30d": 5,
    "mean_watering_interval_days": 1.2,
-   "last_watered": "2026-12-11"
+   "last_watered": "2026-12-11",
+   "purchase_source": "店77"
   },
   {
    "id": 561,
@@ -7974,7 +8471,8 @@
    "substrate": "山野草用土",
    "watering_count_30d": 4,
    "mean_watering_interval_days": 1.7,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店76"
   },
   {
    "id": 562,
@@ -7990,7 +8488,8 @@
    "substrate": "山野草用土",
    "watering_count_30d": 4,
    "mean_watering_interval_days": 1.7,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店76"
   },
   {
    "id": 563,
@@ -8006,7 +8505,8 @@
    "substrate": "水苔",
    "watering_count_30d": 2,
    "mean_watering_interval_days": 5.0,
-   "last_watered": "2026-12-12"
+   "last_watered": "2026-12-12",
+   "purchase_source": "店41"
   },
   {
    "id": 564,
@@ -8022,8 +8522,10 @@
    "substrate": "水苔",
    "watering_count_30d": 1,
    "mean_watering_interval_days": "",
-   "last_watered": "2026-12-08"
+   "last_watered": "2026-12-08",
+   "purchase_source": "店78"
   }
  ],
- "watering_as_of": "2026-12-12"
+ "watering_as_of": "2026-12-12",
+ "purchase_note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、unknown＝記録はあるが購入元が特定できない、空欄＝記録なし。胡蝶蘭43鉢のうち17鉢は同じ店（店58）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, unknown = recorded but not identifiable, empty = no record. 17 of 43 Phalaenopsis pots came from the same shop (店58); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
 }
