@@ -10,7 +10,7 @@
  "kind_en": "Tropical orchids",
  "family": "ラン科",
  "family_en": "Orchidaceae",
- "genus": "Guarianthe 属",
+ "genus": "グアリアンテ属（Guarianthe）",
  "genus_en": "Genus Guarianthe",
  "origin_region": "中南米",
  "origin_region_en": "Central and South America",
@@ -24,8 +24,8 @@
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
-  "text": "洋ランの原種のひと鉢。2026年5月に迎え、224日が経つ。ふるさとは中南米。花芽やつぼみがあり、開花を待っている。これまでに84件の世話と観察を記録した。",
-  "text_en": "A tropical orchid species in a pot. Acquired in May 2026; 224 days since. Native to Central and South America. It has flower buds and is waiting to bloom. 84 care and observation records so far.",
+  "text": "洋ランの原種のひと鉢。2026年5月に迎え、230日が経つ。ふるさとは中南米。これまでに89件の世話と観察を記録した。",
+  "text_en": "A tropical orchid species in a pot. Acquired in May 2026; 230 days since. Native to Central and South America. 89 care and observation records so far.",
   "trivia": [
    "カトレアの名は、19世紀の英国の園芸家ウィリアム・カトレイにちなむ。",
    "水をためるふくらんだ茎を「バルブ」と呼ぶ。乾季のある土地で生きのびるための貯水タンクである。",
@@ -39,9 +39,9 @@
  },
  "current_status": {
   "origin": "observed",
-  "date": "2026-11-02",
-  "text": "新芽の若い葉の間に淡い黄緑色のシースあり、みずみずしい　古いバルブ頂部に前回の花茎が乾いて残る　古い葉の多くに黒褐色の小斑点が散在（新しい葉には少ない）",
-  "text_en": "Fresh pale yellow-green sheath between the young leaves of the new growth. The previous flower spike remains, dried, at the top of an old pseudobulb. Many old leaves scattered with small dark brown spots (few on the new leaves)"
+  "date": "2026-12-17",
+  "text": "棚 に置いた姿　黒褐色に焦げた葉先（葉1枚の先半分）が最も高く、LED との間は空いている　ほかの葉は緑で張りあり　全景写真からの所見",
+  "text_en": "As placed on the rack. A black-brown scorched leaf tip (the outer half of 1 leaf) is the highest point, with a gap to the LED. Other leaves green and firm. Observation from the whole-plant photo"
  },
  "flowering": {
   "origin": "observed",
@@ -49,8 +49,7 @@
   "about_en": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered.",
   "bloom_recorded": true,
   "current_state_last_45_days": {
-   "state": "bud_or_spike",
-   "as_of": "2026-11-02"
+   "state": "no_recent_flower_note"
   },
   "events": [
    {
@@ -112,6 +111,20 @@
     "type_en": "Observation",
     "note": "新芽の若い葉の間に淡い黄緑色のシースあり、みずみずしい　古いバルブ頂部に前回の花茎が乾いて残る　古い葉の多くに黒褐色の小斑点が散在（新しい葉には少ない）",
     "note_en": "Fresh pale yellow-green sheath between the young leaves of the new growth. The previous flower spike remains, dried, at the top of an old pseudobulb. Many old leaves scattered with small dark brown spots (few on the new leaves)"
+   },
+   {
+    "date": "2026-12-17",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "葉1枚の先半分が黒褐色に焦げる（管理者 12/17: 棚 で葉が LED に当たった）　古い黄緑の葉に暗色の小斑点が多数　未開花で乾いたシース3本・開花後のシース跡4本、新芽なし（管理者 12/17）　鉢底から葉先まで 42cm（管理者の実測）　このあと 棚 へ移動",
+    "note_en": "Outer half of 1 leaf scorched black-brown (the grower, 12/17: the leaf touched the LED on the rack). Many small dark spots on the old yellow-green leaves. 3 dry sheaths that did not flower and 4 sheath scars from past flowering; no new shoots (the grower, 12/17). 42 cm from pot bottom to leaf tip (measured by the grower). Moved to the rack after this"
+   },
+   {
+    "date": "2026-12-17",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "棚 に置いた姿　黒褐色に焦げた葉先（葉1枚の先半分）が最も高く、LED との間は空いている　ほかの葉は緑で張りあり　全景写真からの所見",
+    "note_en": "As placed on the rack. A black-brown scorched leaf tip (the outer half of 1 leaf) is the highest point, with a gap to the LED. Other leaves green and firm. Observation from the whole-plant photo"
    }
   ]
  },
@@ -119,36 +132,6 @@
   "origin": "observed",
   "window_days": 56,
   "events": [
-   {
-    "date": "2026-10-18",
-    "action": "watered",
-    "basis": "bulk"
-   },
-   {
-    "date": "2026-10-19",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-20",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-21",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-22",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-23",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
    {
     "date": "2026-10-24",
     "action": "watered_with_fertilizer",
@@ -343,13 +326,18 @@
     "date": "2026-12-12",
     "action": "watered_with_fertilizer",
     "basis": "individual"
+   },
+   {
+    "date": "2026-12-16",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
    }
   ],
   "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "note_en": "basis: individual = watering recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\") expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
-  "count_30d": 21,
-  "mean_interval_days_30d": 1.5,
-  "last": "2026-12-12"
+  "count_30d": 16,
+  "mean_interval_days_30d": 1.8,
+  "last": "2026-12-16"
  },
  "fertilizer": {
   "origin": "observed",
@@ -431,14 +419,14 @@
     },
     {
      "a": "2026-12-12",
-     "b": "2026-12-12",
-     "n": 1,
-     "r": 1,
+     "b": "2026-12-16",
+     "n": 2,
+     "r": 2,
      "t": "OATハウスA処方 0.4単位",
      "t_en": "OAT House A formula, 0.4 units",
      "ec": [
       1040,
-      1040
+      1096
      ],
      "un": 0
     }
@@ -450,14 +438,14 @@
      "バイオゴールド　3個"
     ]
    ],
-   "rule": "毎回",
-   "rule_en": "Every watering"
+   "rule": "2回に1回",
+   "rule_en": "Every 2nd watering"
   }
  },
  "ppfd": {
   "origin": "measured",
-  "date": "2026-11-24",
-  "umol_m2_s": 595.0
+  "date": "2026-12-17",
+  "umol_m2_s": 441.0
  },
  "light": {
   "origin": "derived",
@@ -598,6 +586,48 @@
  },
  "photos": [
   {
+   "path": "photos/384/20261217-01.jpg",
+   "taken_on": "2026-12-17",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/384/20261217-02.jpg",
+   "taken_on": "2026-12-17",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/384/20261217-03.jpg",
+   "taken_on": "2026-12-17",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/384/20261217-04.jpg",
+   "taken_on": "2026-12-17",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/384/20261217-05.jpg",
+   "taken_on": "2026-12-17",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/384/20261217-06.jpg",
+   "taken_on": "2026-12-17",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
    "path": "photos/384/20261102-01.jpg",
    "taken_on": "2026-11-02",
    "origin": "photo",
@@ -643,8 +673,8 @@
  "photos_note": "写真の背景のグレーシートは、ホワイトバランスを補正するための基準として意図的に写している。金属製の直尺（金尺）が写っている写真は、株の大きさの目安として置いたもの（写真の解像度によっては目盛りを読めないことがある）。写真は撮影情報（EXIF）を付けずに保存している。 The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
  "photos_note_en": "The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
  "credit": {
-  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
-  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-12 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-18 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-18 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
   "author": "寧樹庵 (Yasukian)",
   "author_en": "Yasukian (寧樹庵)",
   "license_numeric_data": "CC-BY-4.0",

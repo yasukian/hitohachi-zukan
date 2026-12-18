@@ -8,8 +8,8 @@
  "kind_en": "Tropical orchids",
  "family": "ラン科",
  "family_en": "Orchidaceae",
- "genus": "Straurochilus 属",
- "genus_en": "Genus Staurochilus (spelled Straurochilus in the original)",
+ "genus": "トリコグロッティス属（Trichoglottis）　旧 Staurochilus",
+ "genus_en": "Genus Trichoglottis (formerly Staurochilus)",
  "acquired": "2026-04-12",
  "location": "室内のラン棚（LEDの光）",
  "location_en": "Indoor orchid rack (LED light)",
@@ -18,8 +18,8 @@
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
-  "text": "洋ランの原種のひと鉢。2026年4月に迎え、244日が経つ。これまでに126件の世話と観察を記録した。",
-  "text_en": "A tropical orchid species in a pot. Acquired in April 2026; 244 days since. 126 care and observation records so far.",
+  "text": "洋ランの原種のひと鉢。2026年4月に迎え、250日が経つ。これまでに137件の世話と観察を記録した。",
+  "text_en": "A tropical orchid species in a pot. Acquired in April 2026; 250 days since. 137 care and observation records so far.",
   "trivia": [
    "ランの種はほこりのように小さく、養分をほとんど持たない。自然界では、菌から栄養をもらって初めて芽を出す。"
   ],
@@ -74,36 +74,6 @@
   "origin": "observed",
   "window_days": 56,
   "events": [
-   {
-    "date": "2026-10-18",
-    "action": "watered",
-    "basis": "bulk"
-   },
-   {
-    "date": "2026-10-19",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-20",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-21",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-22",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-23",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
    {
     "date": "2026-10-24",
     "action": "watered_with_fertilizer",
@@ -338,13 +308,43 @@
     "date": "2026-12-12",
     "action": "misted",
     "basis": "individual"
+   },
+   {
+    "date": "2026-12-13",
+    "action": "misted",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-14",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-15",
+    "action": "misted",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-16",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-17",
+    "action": "misted",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-18",
+    "action": "misted",
+    "basis": "individual"
    }
   ],
   "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "note_en": "basis: individual = watering recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\") expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
-  "count_30d": 7,
-  "mean_interval_days_30d": 4.5,
-  "last": "2026-12-10"
+  "count_30d": 6,
+  "mean_interval_days_30d": 3.8,
+  "last": "2026-12-16"
  },
  "fertilizer": {
   "origin": "observed",
@@ -462,9 +462,9 @@
     },
     {
      "a": "2026-12-09",
-     "b": "2026-12-12",
-     "n": 3,
-     "r": 4,
+     "b": "2026-12-16",
+     "n": 6,
+     "r": 8,
      "t": "OATハウスA処方 0.4単位",
      "t_en": "OAT House A formula, 0.4 units",
      "h": [
@@ -474,14 +474,14 @@
       "Misting"
      ],
      "ec": [
-      1040,
+      1026,
       1101
      ],
      "un": 0
     }
    ],
-   "rule": "1日1回",
-   "rule_en": "Once a day"
+   "rule": "2回に1回",
+   "rule_en": "Every 2nd watering"
   }
  },
  "ppfd": {
@@ -627,8 +627,8 @@
   "note_en": "Purchase source as a code (店01…, 'Shop 01…'); the mapping to real shops is not published. own_propagation = own propagation, gift = gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
  },
  "credit": {
-  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
-  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-12 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-18 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-18 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
   "author": "寧樹庵 (Yasukian)",
   "author_en": "Yasukian (寧樹庵)",
   "license_numeric_data": "CC-BY-4.0",

@@ -6,8 +6,10 @@
  "category_en": "Other",
  "kind": "シダ",
  "kind_en": "Ferns",
- "family": "シダ植物",
- "family_en": "Ferns",
+ "family": "チャセンシダ科",
+ "family_en": "Aspleniaceae",
+ "genus": "チャセンシダ属（Asplenium）",
+ "genus_en": "Genus Asplenium",
  "acquired": "2025-11-24",
  "location": "庭の盆栽棚",
  "location_en": "Bonsai bench in the garden",
@@ -18,8 +20,8 @@
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
-  "text": "シダのひと鉢。2025年11月に迎え、383日が経つ。これまでに17件の世話と観察を記録した。",
-  "text_en": "A fern in a pot. Acquired in November 2025; 383 days since. 17 care and observation records so far.",
+  "text": "シダのひと鉢。2025年11月に迎え、389日が経つ。これまでに17件の世話と観察を記録した。",
+  "text_en": "A fern in a pot. Acquired in November 2025; 389 days since. 17 care and observation records so far.",
   "trivia": [
    "シダは花も種もつくらず、葉の裏の胞子で増える。恐竜の時代より前から姿を大きく変えていない。"
   ],
@@ -81,36 +83,6 @@
   "origin": "observed",
   "window_days": 56,
   "events": [
-   {
-    "date": "2026-10-18",
-    "action": "watered",
-    "basis": "bulk"
-   },
-   {
-    "date": "2026-10-19",
-    "action": "watered",
-    "basis": "bulk"
-   },
-   {
-    "date": "2026-10-20",
-    "action": "watered",
-    "basis": "bulk"
-   },
-   {
-    "date": "2026-10-21",
-    "action": "watered",
-    "basis": "bulk"
-   },
-   {
-    "date": "2026-10-22",
-    "action": "watered",
-    "basis": "bulk"
-   },
-   {
-    "date": "2026-10-23",
-    "action": "watered",
-    "basis": "bulk"
-   },
    {
     "date": "2026-10-24",
     "action": "watered",
@@ -260,13 +232,28 @@
     "date": "2026-12-09",
     "action": "watered",
     "basis": "rain"
+   },
+   {
+    "date": "2026-12-14",
+    "action": "watered",
+    "basis": "rain"
+   },
+   {
+    "date": "2026-12-15",
+    "action": "watered",
+    "basis": "rain"
+   },
+   {
+    "date": "2026-12-17",
+    "action": "watered",
+    "basis": "rain"
    }
   ],
   "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "note_en": "basis: individual = watering recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\") expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
-  "count_30d": 17,
-  "mean_interval_days_30d": 1.6,
-  "last": "2026-12-09"
+  "count_30d": 16,
+  "mean_interval_days_30d": 1.9,
+  "last": "2026-12-17"
  },
  "fertilizer": {
   "origin": "observed",
@@ -396,8 +383,8 @@
   "note_en": "Purchase source as a code (店01…, 'Shop 01…'); the mapping to real shops is not published. own_propagation = own propagation, gift = gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
  },
  "credit": {
-  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
-  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-12 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-18 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-18 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
   "author": "寧樹庵 (Yasukian)",
   "author_en": "Yasukian (寧樹庵)",
   "license_numeric_data": "CC-BY-4.0",

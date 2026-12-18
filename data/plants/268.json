@@ -8,7 +8,7 @@
  "kind_en": "Coelogyne",
  "family": "ラン科",
  "family_en": "Orchidaceae",
- "genus": "Coelogyne 属",
+ "genus": "セロジネ属（Coelogyne）",
  "genus_en": "Genus Coelogyne",
  "origin_region": "ヒマラヤから東南アジア",
  "origin_region_en": "Himalaya to Southeast Asia",
@@ -22,8 +22,8 @@
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
-  "text": "セロジネの原種のひと鉢。2026年1月に迎え、335日が経つ。ふるさとはヒマラヤから東南アジア。これまでに112件の世話と観察を記録した。",
-  "text_en": "A Coelogyne species in a pot. Acquired in January 2026; 335 days since. Native to Himalaya to Southeast Asia. 112 care and observation records so far.",
+  "text": "セロジネの原種のひと鉢。2026年1月に迎え、341日が経つ。ふるさとはヒマラヤから東南アジア。いま花を咲かせている。これまでに121件の世話と観察を記録した。",
+  "text_en": "A Coelogyne species in a pot. Acquired in January 2026; 341 days since. Native to Himalaya to Southeast Asia. Currently in bloom. 121 care and observation records so far.",
   "trivia": [
    "属名はギリシャ語の「くぼんだ雌しべ」に由来する。白い花に黄色や褐色の模様が入る種が多い。",
    "ランの種はほこりのように小さく、養分をほとんど持たない。自然界では、菌から栄養をもらって初めて芽を出す。"
@@ -35,17 +35,18 @@
  },
  "current_status": {
   "origin": "observed",
-  "date": "2026-07-17",
-  "text": "古いバルブの葉が離層形成の末、１葉脱落",
-  "text_en": "On an old pseudobulb, one leaf dropped after forming an abscission layer"
+  "date": "2026-12-15",
+  "text": "先端のバルブに花が1輪開花中、花弁は淡黄色、唇弁は褐色の模様で縁に毛（12/14は開花途中）　花弁は半開きで、開き切る前か萎れ始めかは写真では不明　ほかのバルブ3個以上の頂部、葉の間に黄緑の尖った鞘（花芽らしい、12/14の記録と同じ）　斑入りの葉は緑に黄白色の斑で張りあり　バルブは緑で縦じわ、茎は鉢の外へ這い出して根が空中に出る　鉢の表面に苔とカタバミ",
+  "text_en": "1 flower open on the top pseudobulb; petals pale yellow, lip with brown markings and hairy edges (opening on 12/14). Petals half open; from the photo it is unclear whether it has not fully opened yet or is starting to wilt. At the top of 3 or more other pseudobulbs, between the leaves, pointed yellow-green sheaths (probably flower buds, same as the 12/14 record). Variegated leaves green with yellowish-white variegation, firm. Pseudobulbs green with vertical wrinkles; the rhizome crawls out of the pot and roots are in the air. Moss and wood sorrel on the pot surface"
  },
  "flowering": {
   "origin": "observed",
   "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
   "about_en": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered.",
-  "bloom_recorded": false,
+  "bloom_recorded": true,
   "current_state_last_45_days": {
-   "state": "no_recent_flower_note"
+   "state": "blooming",
+   "as_of": "2026-12-15"
   },
   "events": [
    {
@@ -59,6 +60,18 @@
     "detected": "bud_or_spike",
     "note": "花芽2芽確認",
     "note_en": "2 flower buds seen"
+   },
+   {
+    "date": "2026-12-14",
+    "detected": "blooming",
+    "note": "トップバルブに花房1輪確認　既に開花途中　他の３つのバルブにも花芽らしき芽がある",
+    "note_en": "A 1-flower inflorescence seen on the top pseudobulb, already opening. Shoots that look like flower buds on the other 3 pseudobulbs as well"
+   },
+   {
+    "date": "2026-12-15",
+    "detected": "blooming",
+    "note": "先端のバルブに花が1輪開花中、花弁は淡黄色、唇弁は褐色の模様で縁に毛（12/14は開花途中）　花弁は半開きで、開き切る前か萎れ始めかは写真では不明　ほかのバルブ3個以上の頂部、葉の間に黄緑の尖った鞘（花芽らしい、12/14の記録と同じ）　斑…",
+    "note_en": "1 flower open on the top pseudobulb; petals pale yellow, lip with brown markings and hairy edges (opening on 12/14). Petals half open; from the photo it is unclear whether it has not fully opened yet or is starting to wilt. At the top of 3 or more other pseudobulbs, between the leaves, pointed yellow-green sheaths (probably flower buds, same as the 12/14 record). Var…"
    }
   ]
  },
@@ -122,6 +135,20 @@
     "type_en": "Observation",
     "note": "古いバルブの葉が離層形成の末、１葉脱落",
     "note_en": "On an old pseudobulb, one leaf dropped after forming an abscission layer"
+   },
+   {
+    "date": "2026-12-14",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "トップバルブに花房1輪確認　既に開花途中　他の３つのバルブにも花芽らしき芽がある",
+    "note_en": "A 1-flower inflorescence seen on the top pseudobulb, already opening. Shoots that look like flower buds on the other 3 pseudobulbs as well"
+   },
+   {
+    "date": "2026-12-15",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "先端のバルブに花が1輪開花中、花弁は淡黄色、唇弁は褐色の模様で縁に毛（12/14は開花途中）　花弁は半開きで、開き切る前か萎れ始めかは写真では不明　ほかのバルブ3個以上の頂部、葉の間に黄緑の尖った鞘（花芽らしい、12/14の記録と同じ）　斑入りの葉は緑に黄白色の斑で張りあり　バルブは緑で縦じわ、茎は鉢の外へ這い出して根…",
+    "note_en": "1 flower open on the top pseudobulb; petals pale yellow, lip with brown markings and hairy edges (opening on 12/14). Petals half open; from the photo it is unclear whether it has not fully opened yet or is starting to wilt. At the top of 3 or more other pseudobulbs, between the leaves, pointed yellow-green sheaths (probably flower buds, same as the 12/14 record). Variegated leaves green with yellowish-white variegation, firm. Pseudobulbs green with vertical wrinkles; the rhizome crawls out of the pot and roots…"
    }
   ]
  },
@@ -129,36 +156,6 @@
   "origin": "observed",
   "window_days": 56,
   "events": [
-   {
-    "date": "2026-10-18",
-    "action": "watered",
-    "basis": "bulk"
-   },
-   {
-    "date": "2026-10-19",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-20",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-21",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-22",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-23",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
    {
     "date": "2026-10-24",
     "action": "watered_with_fertilizer",
@@ -358,13 +355,28 @@
     "date": "2026-12-12",
     "action": "watered_with_fertilizer",
     "basis": "individual"
+   },
+   {
+    "date": "2026-12-13",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-15",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-16",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
    }
   ],
   "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "note_en": "basis: individual = watering recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\") expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
-  "count_30d": 23,
+  "count_30d": 20,
   "mean_interval_days_30d": 1.4,
-  "last": "2026-12-12"
+  "last": "2026-12-16"
  },
  "fertilizer": {
   "origin": "observed",
@@ -504,13 +516,13 @@
     },
     {
      "a": "2026-12-09",
-     "b": "2026-12-12",
-     "n": 2,
-     "r": 3,
+     "b": "2026-12-16",
+     "n": 5,
+     "r": 7,
      "t": "OATハウスA処方 0.4単位",
      "t_en": "OAT House A formula, 0.4 units",
      "ec": [
-      1040,
+      1026,
       1143
      ],
      "un": 0
@@ -521,6 +533,11 @@
      "2026-04-15",
      "施肥",
      "モルコート　1g"
+    ],
+    [
+     "2026-12-18",
+     "施肥解除",
+     "モルコートを除去（カゴ入り。の29鉢に続く追加分、時刻は報告の時刻）"
     ]
    ],
    "rule": "毎回",
@@ -529,8 +546,8 @@
  },
  "ppfd": {
   "origin": "measured",
-  "date": "2026-11-24",
-  "umol_m2_s": 161.0
+  "date": "2026-12-15",
+  "umol_m2_s": 344.0
  },
  "light": {
   "origin": "derived",
@@ -669,9 +686,48 @@
   "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined.",
   "note_en": "Purchase source as a code (店01…, 'Shop 01…'); the mapping to real shops is not published. own_propagation = own propagation, gift = gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
  },
+ "photos": [
+  {
+   "path": "photos/268/20261215-01.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": true
+  },
+  {
+   "path": "photos/268/20261215-02.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/268/20261215-03.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/268/20261215-04.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/268/20261215-05.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  }
+ ],
+ "photos_note": "写真の背景のグレーシートは、ホワイトバランスを補正するための基準として意図的に写している。金属製の直尺（金尺）が写っている写真は、株の大きさの目安として置いたもの（写真の解像度によっては目盛りを読めないことがある）。写真は撮影情報（EXIF）を付けずに保存している。 The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
+ "photos_note_en": "The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
  "credit": {
-  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
-  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-12 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-18 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-18 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
   "author": "寧樹庵 (Yasukian)",
   "author_en": "Yasukian (寧樹庵)",
   "license_numeric_data": "CC-BY-4.0",

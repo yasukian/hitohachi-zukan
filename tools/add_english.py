@@ -64,7 +64,27 @@ _SENT = [
 ]
 
 
+# 科・属の欄（図鑑の F・G 列）: 「カエデ属（Acer）」「シノブ属（Davallia）　旧 Humata」
+_GENUS = re.compile(r'^[^（）]+属（([A-Z][A-Za-z ×.\-]+)）(?:\u3000旧 ([A-Z][A-Za-z ×.\-]+))?$')
+_LEAFT = re.compile(r'^葉温 ([\d.]+)℃（管理者の測定、時刻は報告の時刻、LED 点灯中）$')
+_ROT = re.compile(r'^鉢を回転させ、葉温の最も高い点が (\d+)℃台に下がった（管理者の報告、時刻は報告の時刻。回転前は ([\d.]+)℃）$')
+_EVERY = re.compile(r'^(\d+)回に1回$')
+
+
 def rule(s):
+    m = _GENUS.match(s)
+    if m:
+        return f'Genus {m.group(1)}' + (f' (formerly {m.group(2)})' if m.group(2) else '')
+    m = _LEAFT.match(s)
+    if m:
+        return f'Leaf temperature {m.group(1)} °C (measured by the grower; time is the time of the report; LED on)'
+    m = _ROT.match(s)
+    if m:
+        return (f'Turned the pot; the hottest point on the leaves dropped to the {m.group(1)}s °C '
+                f'(reported by the grower; time is the time of the report; {m.group(2)} °C before turning)')
+    m = _EVERY.match(s)
+    if m:
+        return f'Once every {m.group(1)} times'
     m = _CITE.match(s)
     if m:
         return (f'Yasukian (寧樹庵), "Hitohachi Zukan" (You and the Plants and the CPS), {m.group(1)} edition, '
@@ -207,4 +227,6 @@ if missing:
     print(f'訳の無い日本語: {len(missing)} 種類 / {n} 箇所（英語欄なし）。tools/i18n/en.json に足してから公開する。先頭:')
     for s in list(missing)[:20]:
         print('  ', s[:80])
+    if os.environ.get('MISSING_OUT'):
+        dump(sorted(missing), os.environ['MISSING_OUT'])
     sys.exit(2 if os.environ.get('STRICT_EN') else 0)

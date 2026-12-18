@@ -8,7 +8,7 @@
  "kind_en": "Cattleya",
  "family": "ラン科",
  "family_en": "Orchidaceae",
- "genus": "Cattleya 属",
+ "genus": "カトレア属（Cattleya）",
  "genus_en": "Genus Cattleya",
  "origin_region": "中南米",
  "origin_region_en": "Central and South America",
@@ -22,8 +22,8 @@
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
-  "text": "カトレアの原種のひと鉢。2026年5月に迎え、222日が経つ。ふるさとは中南米。これまでに125件の世話と観察を記録した。",
-  "text_en": "A Cattleya species in a pot. Acquired in May 2026; 222 days since. Native to Central and South America. 125 care and observation records so far.",
+  "text": "カトレアの原種のひと鉢。2026年5月に迎え、228日が経つ。ふるさとは中南米。これまでに130件の世話と観察を記録した。",
+  "text_en": "A Cattleya species in a pot. Acquired in May 2026; 228 days since. Native to Central and South America. 130 care and observation records so far.",
   "trivia": [
    "カトレアの名は、19世紀の英国の園芸家ウィリアム・カトレイにちなむ。",
    "水をためるふくらんだ茎を「バルブ」と呼ぶ。乾季のある土地で生きのびるための貯水タンクである。",
@@ -37,9 +37,9 @@
  },
  "current_status": {
   "origin": "observed",
-  "date": "2026-10-30",
-  "text": "葉全体にしわと内巻き　数枚で葉先が褐変・枯れ込み　葉色は黄緑〜赤紫で細かい紫斑点が多数　葉表面に白い粉状の付着が残る　左側に紫色の新芽1つ、その基部などから白い新根数本が出て水苔表面を這う（潜っていない）　古い根は褐変　水苔は黒ずみ表面に藻・苔",
-  "text_en": "Wrinkling and inward curling over all leaves. Several leaves with browned, dying tips. Leaf colour yellow-green to reddish purple with many fine purple spots. White powdery deposit remains on the leaf surfaces. One purple new shoot on the left, from whose base several white new roots come out and crawl over the sphagnum surface (not burrowing in). Old roots browned. Sphagnum darkened, with algae and moss on the surface"
+  "date": "2026-12-17",
+  "text": "葉の大半が淡褐色に乾いて紙のようになり、ねじれて垂れる　バルブはしぼんで白っぽい　紫灰色の葉が数枚残る（10/28・10/30 は葉にしわと紫、11/08 に植え替え）　新芽・新根は写真では確認できない　全景写真からの所見",
+  "text_en": "Most leaves dried pale brown and papery, twisted and drooping. Pseudobulbs shrivelled and whitish. A few purplish-grey leaves remain (leaves wrinkled and purple on 10/28 and 10/30; repotted 11/08). New shoots or new roots cannot be confirmed in the photo. Observation from the whole-plant photo"
  },
  "flowering": {
   "origin": "observed",
@@ -104,6 +104,13 @@
     "type_en": "Repotting",
     "note": "素焼鉢2号　O2スノウ3個（鉢底ネット）　水苔　ゆる植え・浅植え　根剪定（強）、根洗あり　アルミ針金で鉢に固定　断水7日　無肥料30日",
     "note_en": "Terracotta pot size 2; 3 pieces of O2 Snow (pot-bottom net); sphagnum; planted loosely and shallowly; root pruning (hard); roots washed; fixed to the pot with aluminium wire; no watering for 7 days; no fertilizer for 30 days"
+   },
+   {
+    "date": "2026-12-17",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "葉の大半が淡褐色に乾いて紙のようになり、ねじれて垂れる　バルブはしぼんで白っぽい　紫灰色の葉が数枚残る（10/28・10/30 は葉にしわと紫、11/08 に植え替え）　新芽・新根は写真では確認できない　全景写真からの所見",
+    "note_en": "Most leaves dried pale brown and papery, twisted and drooping. Pseudobulbs shrivelled and whitish. A few purplish-grey leaves remain (leaves wrinkled and purple on 10/28 and 10/30; repotted 11/08). New shoots or new roots cannot be confirmed in the photo. Observation from the whole-plant photo"
    }
   ]
  },
@@ -111,31 +118,6 @@
   "origin": "observed",
   "window_days": 56,
   "events": [
-   {
-    "date": "2026-10-18",
-    "action": "watered",
-    "basis": "bulk"
-   },
-   {
-    "date": "2026-10-19",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-20",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-21",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-22",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
    {
     "date": "2026-10-24",
     "action": "watered_with_fertilizer",
@@ -275,13 +257,28 @@
     "date": "2026-12-12",
     "action": "watered_with_fertilizer",
     "basis": "individual"
+   },
+   {
+    "date": "2026-12-13",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-15",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-16",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
    }
   ],
   "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "note_en": "basis: individual = watering recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\") expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
-  "count_30d": 13,
-  "mean_interval_days_30d": 2.2,
-  "last": "2026-12-12"
+  "count_30d": 15,
+  "mean_interval_days_30d": 1.9,
+  "last": "2026-12-16"
  },
  "fertilizer": {
   "origin": "observed",
@@ -361,14 +358,14 @@
     },
     {
      "a": "2026-12-12",
-     "b": "2026-12-12",
-     "n": 1,
-     "r": 1,
+     "b": "2026-12-16",
+     "n": 2,
+     "r": 2,
      "t": "OATハウスA処方 0.4単位",
      "t_en": "OAT House A formula, 0.4 units",
      "ec": [
       1040,
-      1040
+      1100
      ],
      "un": 0
     }
@@ -385,8 +382,8 @@
      "根腐れのような状況なので、施肥解除して様子を見る"
     ]
    ],
-   "rule": "3回に1回",
-   "rule_en": "Every 3rd watering"
+   "rule": "2回に1回",
+   "rule_en": "Every 2nd watering"
   }
  },
  "ppfd": {
@@ -914,8 +911,8 @@
  "photos_note": "写真の背景のグレーシートは、ホワイトバランスを補正するための基準として意図的に写している。金属製の直尺（金尺）が写っている写真は、株の大きさの目安として置いたもの（写真の解像度によっては目盛りを読めないことがある）。写真は撮影情報（EXIF）を付けずに保存している。 The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
  "photos_note_en": "The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
  "credit": {
-  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
-  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-12 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-18 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-18 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
   "author": "寧樹庵 (Yasukian)",
   "author_en": "Yasukian (寧樹庵)",
   "license_numeric_data": "CC-BY-4.0",

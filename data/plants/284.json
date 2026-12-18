@@ -8,7 +8,7 @@
  "kind_en": "Cattleya",
  "family": "ラン科",
  "family_en": "Orchidaceae",
- "genus": "Cattleya 属",
+ "genus": "カトレア属（Cattleya）",
  "genus_en": "Genus Cattleya",
  "origin_region": "ブラジル中部の高原",
  "origin_region_en": "Plateaus of central Brazil",
@@ -20,8 +20,8 @@
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
-  "text": "カトレアの原種のひと鉢。2026年2月に迎え、309日が経つ。ふるさとはブラジル中部の高原。花芽やつぼみがあり、開花を待っている。これまでに203件の世話と観察を記録した。",
-  "text_en": "A Cattleya species in a pot. Acquired in February 2026; 309 days since. Native to Plateaus of central Brazil. It has flower buds and is waiting to bloom. 203 care and observation records so far.",
+  "text": "カトレアの原種のひと鉢。2026年2月に迎え、315日が経つ。ふるさとはブラジル中部の高原。花芽やつぼみがあり、開花を待っている。これまでに208件の世話と観察を記録した。",
+  "text_en": "A Cattleya species in a pot. Acquired in February 2026; 315 days since. Native to Plateaus of central Brazil. It has flower buds and is waiting to bloom. 208 care and observation records so far.",
   "trivia": [
    "ワルケリアナの花茎は、葉のない専用の短い茎から伸びることが多い。カトレアのなかでも珍しい咲き方である。",
    "小さな株に大きく香りのよい花を咲かせ、愛好家が多い。日本でも専門の品評会が開かれる。",
@@ -35,9 +35,9 @@
  },
  "current_status": {
   "origin": "observed",
-  "date": "2026-11-21",
-  "text": "花芽らしきもの確認　0.5cm",
-  "text_en": "Something like a flower bud seen, 0.5 cm"
+  "date": "2026-12-17",
+  "text": "葉温 37.2℃（管理者の測定、時刻は報告の時刻、LED 点灯中）",
+  "text_en": "Leaf temperature 37.2 °C (measured by the grower; time is the time of the report; LED on)"
  },
  "flowering": {
   "origin": "observed",
@@ -151,6 +151,27 @@
     "type_en": "Observation",
     "note": "花芽らしきもの確認　0.5cm",
     "note_en": "Something like a flower bud seen, 0.5 cm"
+   },
+   {
+    "date": "2026-12-17",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "新芽5ヶ所確認",
+    "note_en": "New shoots seen in 5 places"
+   },
+   {
+    "date": "2026-12-17",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "苔玉の吊り（管理者 12/17: LED 下でずっと吊りで育成）　上の葉は黄色く縁が褐色、葉1枚に暗色の小斑点が密集　株元に緑の新芽が複数（管理者の観察で5ヶ所）",
+    "note_en": "Hung moss ball (the grower, 12/17: always grown hanging under the LED). Upper leaves yellow with brown edges; dense small dark spots on 1 leaf. Several green new shoots at the base (5 by the grower’s observation)"
+   },
+   {
+    "date": "2026-12-17",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "葉温 37.2℃（管理者の測定、時刻は報告の時刻、LED 点灯中）",
+    "note_en": "Leaf temperature 37.2 °C (measured by the grower; time is the time of the report; LED on)"
    }
   ]
  },
@@ -158,31 +179,6 @@
   "origin": "observed",
   "window_days": 56,
   "events": [
-   {
-    "date": "2026-10-18",
-    "action": "watered",
-    "basis": "bulk"
-   },
-   {
-    "date": "2026-10-19",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-20",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-22",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-23",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
    {
     "date": "2026-10-24",
     "action": "watered_with_fertilizer",
@@ -332,13 +328,23 @@
     "date": "2026-12-12",
     "action": "watered_with_fertilizer",
     "basis": "individual"
+   },
+   {
+    "date": "2026-12-14",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-17",
+    "action": "watered",
+    "basis": "individual"
    }
   ],
   "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "note_en": "basis: individual = watering recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\") expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "count_30d": 8,
-  "mean_interval_days_30d": 4.3,
-  "last": "2026-12-12"
+  "mean_interval_days_30d": 3.7,
+  "last": "2026-12-17"
  },
  "fertilizer": {
   "origin": "observed",
@@ -549,8 +555,8 @@
      "un": 0
     }
    ],
-   "rule": "3回に1回",
-   "rule_en": "Every 3rd watering"
+   "rule": "2回に1回",
+   "rule_en": "Every 2nd watering"
   }
  },
  "pot_weight": {
@@ -809,9 +815,90 @@
   "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined.",
   "note_en": "Purchase source as a code (店01…, 'Shop 01…'); the mapping to real shops is not published. own_propagation = own propagation, gift = gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
  },
+ "photos": [
+  {
+   "path": "photos/284/20261217-01.jpg",
+   "taken_on": "2026-12-17",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": true
+  },
+  {
+   "path": "photos/284/20261217-02.jpg",
+   "taken_on": "2026-12-17",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/284/20261217-03.jpg",
+   "taken_on": "2026-12-17",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/284/20261217-04.jpg",
+   "taken_on": "2026-12-17",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/284/20261217-05.jpg",
+   "taken_on": "2026-12-17",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/284/20261217-06.jpg",
+   "taken_on": "2026-12-17",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/284/20261217-07.jpg",
+   "taken_on": "2026-12-17",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/284/20261217-08.jpg",
+   "taken_on": "2026-12-17",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/284/20261217-09.jpg",
+   "taken_on": "2026-12-17",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/284/20261217-10.jpg",
+   "taken_on": "2026-12-17",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/284/20261217-11.jpg",
+   "taken_on": "2026-12-17",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  }
+ ],
+ "photos_note": "写真の背景のグレーシートは、ホワイトバランスを補正するための基準として意図的に写している。金属製の直尺（金尺）が写っている写真は、株の大きさの目安として置いたもの（写真の解像度によっては目盛りを読めないことがある）。写真は撮影情報（EXIF）を付けずに保存している。 The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
+ "photos_note_en": "The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
  "credit": {
-  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
-  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-12 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-18 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-18 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
   "author": "寧樹庵 (Yasukian)",
   "author_en": "Yasukian (寧樹庵)",
   "license_numeric_data": "CC-BY-4.0",

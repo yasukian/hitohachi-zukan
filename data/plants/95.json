@@ -6,6 +6,10 @@
  "category_en": "Deciduous and flowering trees (zōki)",
  "kind": "雑木",
  "kind_en": "Deciduous trees (zōki)",
+ "family": "マメ科",
+ "family_en": "Fabaceae",
+ "genus": "ムレスズメ属（Caragana）",
+ "genus_en": "Genus Caragana",
  "acquired": "2025-09-06",
  "location": "2階ベランダの棚",
  "location_en": "Shelf on the 2nd-floor balcony",
@@ -16,8 +20,8 @@
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
-  "text": "雑木のひと鉢。2025年9月に迎え、462日が経つ。これまでに31件の世話と観察を記録した。",
-  "text_en": "A deciduous tree (zōki) in a pot. Acquired in September 2025; 462 days since. 31 care and observation records so far.",
+  "text": "雑木のひと鉢。2025年9月に迎え、468日が経つ。これまでに32件の世話と観察を記録した。",
+  "text_en": "A deciduous tree (zōki) in a pot. Acquired in September 2025; 468 days since. 32 care and observation records so far.",
   "trivia": [
    "雑木盆栽は、芽吹き、新緑、紅葉、葉を落とした冬木立と、四季の移ろいを一鉢で味わう。"
   ],
@@ -80,36 +84,6 @@
   "origin": "observed",
   "window_days": 56,
   "events": [
-   {
-    "date": "2026-10-18",
-    "action": "watered",
-    "basis": "bulk"
-   },
-   {
-    "date": "2026-10-19",
-    "action": "watered",
-    "basis": "bulk"
-   },
-   {
-    "date": "2026-10-20",
-    "action": "watered",
-    "basis": "bulk"
-   },
-   {
-    "date": "2026-10-21",
-    "action": "watered",
-    "basis": "bulk"
-   },
-   {
-    "date": "2026-10-22",
-    "action": "watered",
-    "basis": "bulk"
-   },
-   {
-    "date": "2026-10-23",
-    "action": "watered",
-    "basis": "bulk"
-   },
    {
     "date": "2026-10-24",
     "action": "watered",
@@ -274,13 +248,28 @@
     "date": "2026-12-11",
     "action": "watered",
     "basis": "individual"
+   },
+   {
+    "date": "2026-12-14",
+    "action": "watered",
+    "basis": "rain"
+   },
+   {
+    "date": "2026-12-15",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-17",
+    "action": "watered",
+    "basis": "rain"
    }
   ],
   "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "note_en": "basis: individual = watering recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\") expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
-  "count_30d": 20,
-  "mean_interval_days_30d": 1.5,
-  "last": "2026-12-11"
+  "count_30d": 19,
+  "mean_interval_days_30d": 1.6,
+  "last": "2026-12-17"
  },
  "fertilizer": {
   "origin": "observed",
@@ -435,8 +424,8 @@
   "note_en": "Purchase source as a code (店01…, 'Shop 01…'); the mapping to real shops is not published. own_propagation = own propagation, gift = gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
  },
  "credit": {
-  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
-  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-12 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-18 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-18 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
   "author": "寧樹庵 (Yasukian)",
   "author_en": "Yasukian (寧樹庵)",
   "license_numeric_data": "CC-BY-4.0",

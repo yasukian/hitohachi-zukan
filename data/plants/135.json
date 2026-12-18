@@ -8,13 +8,13 @@
  "kind_en": "Japanese orchids",
  "family": "ラン科",
  "family_en": "Orchidaceae",
- "genus": "セッコク属（Dendrobium 属）",
+ "genus": "セッコク属（Dendrobium）",
  "genus_en": "Genus Dendrobium",
  "origin_region": "アジアからオセアニア",
  "origin_region_en": "Asia to Oceania",
  "acquired": "2025-09-28",
- "location": "2階ベランダの棚",
- "location_en": "Shelf on the 2nd-floor balcony",
+ "location": "室内のラン棚（吊り下げ）",
+ "location_en": "Indoor orchid rack (hanging)",
  "pot": "素焼鉢 2.5号",
  "pot_en": "Terracotta pot size 2.5",
  "substrate": "着生ラン用土",
@@ -22,8 +22,8 @@
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
-  "text": "和ランのひと鉢。2025年9月に迎え、440日が経つ。ふるさとはアジアからオセアニア。これまでに90件の世話と観察を記録した。",
-  "text_en": "A Japanese orchid in a pot. Acquired in September 2025; 440 days since. Native to Asia to Oceania. 90 care and observation records so far.",
+  "text": "和ランのひと鉢。2025年9月に迎え、446日が経つ。ふるさとはアジアからオセアニア。花芽やつぼみがあり、開花を待っている。これまでに99件の世話と観察を記録した。",
+  "text_en": "A Japanese orchid in a pot. Acquired in September 2025; 446 days since. Native to Asia to Oceania. It has flower buds and is waiting to bloom. 99 care and observation records so far.",
   "trivia": [
    "デンドロビウムはギリシャ語で「木の上に生きるもの」。その名のとおり樹上に着生する。",
    "日本にも野生種のセッコクがあり、江戸時代には「長生蘭」と呼ばれて葉の変わりものが珍重された。",
@@ -37,9 +37,9 @@
  },
  "current_status": {
   "origin": "observed",
-  "date": "2026-03-21",
-  "text": "葉が茂る",
-  "text_en": "Leaves growing thick"
+  "date": "2026-12-18",
+  "text": "1/10 に少量（0.25〜1g）まいたモルコートは回収できないのでそのまま残す（管理者の判断）",
+  "text_en": "Osmocote scattered in a small amount (0.25–1 g) on 1/10 cannot be recovered, so it is left in place (the grower’s decision)"
  },
  "flowering": {
   "origin": "observed",
@@ -47,9 +47,17 @@
   "about_en": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered.",
   "bloom_recorded": false,
   "current_state_last_45_days": {
-   "state": "no_recent_flower_note"
+   "state": "bud_or_spike",
+   "as_of": "2026-12-15"
   },
-  "events": []
+  "events": [
+   {
+    "date": "2026-12-15",
+    "detected": "bud_or_spike",
+    "note": "葉は緑から暗い紫緑で、黄色や白に枯れた葉が多い　茎は細く暗紫褐色で縦じわ　節に花芽のふくらみは確認できない　鉢にイネ科の雑草（穂あり）",
+    "note_en": "Leaves green to dark purplish green, with many leaves dead yellow or white. Canes thin, dark purplish brown with vertical wrinkles. No flower-bud swelling at the nodes seen. A grass weed (with seed heads) in the pot"
+   }
+  ]
  },
  "history": {
   "origin": "observed",
@@ -83,6 +91,27 @@
     "type_en": "Observation",
     "note": "葉が茂る",
     "note_en": "Leaves growing thick"
+   },
+   {
+    "date": "2026-12-15",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "葉は緑から暗い紫緑で数枚残る　古い茎の葉は黄色から橙色、一部は白く枯れる　茎は細く縦じわあり　鉢の表面に白い根が見える　11/16 から無灌水（冬の断水）　茎の硬さは写真では判別できない　写真 IMG_7448（チャット添付、12/15 受領）",
+    "note_en": "A few leaves, green to dark purplish green. Leaves on old canes yellow to orange, some dead white. Canes thin with vertical wrinkles. White roots visible on the pot surface. No watering since 11/16 (winter dry rest). Cane firmness cannot be judged from the photo. Photo IMG_7448 (attached in chat, received 12/15)"
+   },
+   {
+    "date": "2026-12-15",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "葉は緑から暗い紫緑で、黄色や白に枯れた葉が多い　茎は細く暗紫褐色で縦じわ　節に花芽のふくらみは確認できない　鉢にイネ科の雑草（穂あり）",
+    "note_en": "Leaves green to dark purplish green, with many leaves dead yellow or white. Canes thin, dark purplish brown with vertical wrinkles. No flower-bud swelling at the nodes seen. A grass weed (with seed heads) in the pot"
+   },
+   {
+    "date": "2026-12-18",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "1/10 に少量（0.25〜1g）まいたモルコートは回収できないのでそのまま残す（管理者の判断）",
+    "note_en": "Osmocote scattered in a small amount (0.25–1 g) on 1/10 cannot be recovered, so it is left in place (the grower’s decision)"
    }
   ]
  },
@@ -90,36 +119,6 @@
   "origin": "observed",
   "window_days": 56,
   "events": [
-   {
-    "date": "2026-10-18",
-    "action": "watered",
-    "basis": "bulk"
-   },
-   {
-    "date": "2026-10-19",
-    "action": "watered",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-20",
-    "action": "watered",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-21",
-    "action": "watered",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-22",
-    "action": "watered",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-23",
-    "action": "watered",
-    "basis": "bulk"
-   },
    {
     "date": "2026-10-24",
     "action": "watered",
@@ -219,13 +218,28 @@
     "date": "2026-12-09",
     "action": "watered",
     "basis": "rain"
+   },
+   {
+    "date": "2026-12-14",
+    "action": "watered",
+    "basis": "rain"
+   },
+   {
+    "date": "2026-12-15",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-16",
+    "action": "watered",
+    "basis": "individual"
    }
   ],
   "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "note_en": "basis: individual = watering recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\") expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "count_30d": 7,
-  "mean_interval_days_30d": 4.3,
-  "last": "2026-12-09"
+  "mean_interval_days_30d": 4.7,
+  "last": "2026-12-16"
  },
  "fertilizer": {
   "origin": "observed",
@@ -302,8 +316,15 @@
      "施肥",
      "モルコート　1g"
     ]
-   ]
+   ],
+   "rule": "なし",
+   "rule_en": "None"
   }
+ },
+ "ppfd": {
+  "origin": "measured",
+  "date": "2026-12-15",
+  "umol_m2_s": 249.0
  },
  "light": {
   "origin": "derived",
@@ -412,9 +433,62 @@
   "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined.",
   "note_en": "Purchase source as a code (店01…, 'Shop 01…'); the mapping to real shops is not published. own_propagation = own propagation, gift = gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
  },
+ "photos": [
+  {
+   "path": "photos/135/20261215-01.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": true
+  },
+  {
+   "path": "photos/135/20261215-02.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/135/20261215-03.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/135/20261215-04.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/135/20261215-05.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/135/20261215-06.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/135/20261215-07.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  }
+ ],
+ "photos_note": "写真の背景のグレーシートは、ホワイトバランスを補正するための基準として意図的に写している。金属製の直尺（金尺）が写っている写真は、株の大きさの目安として置いたもの（写真の解像度によっては目盛りを読めないことがある）。写真は撮影情報（EXIF）を付けずに保存している。 The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
+ "photos_note_en": "The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
  "credit": {
-  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
-  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-12 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-18 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-18 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
   "author": "寧樹庵 (Yasukian)",
   "author_en": "Yasukian (寧樹庵)",
   "license_numeric_data": "CC-BY-4.0",

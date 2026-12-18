@@ -9,13 +9,13 @@
  "kind_en": "Japanese orchids",
  "family": "ラン科",
  "family_en": "Orchidaceae",
- "genus": "シュンラン属（Cymbidium 属）",
+ "genus": "シュンラン属（Cymbidium）",
  "genus_en": "Genus Cymbidium",
  "origin_region": "日本（本州南部〜沖縄）、台湾、中国南部",
  "origin_region_en": "Japan (southern Honshu to Okinawa), Taiwan, southern China",
  "acquired": "2025-10-17",
- "location": "屋内",
- "location_en": "Indoors",
+ "location": "室内のラン棚（LEDの光）",
+ "location_en": "Indoor orchid rack (LED light)",
  "pot": "3号の鉢（長鉢）",
  "pot_en": "Pot size 3 (tall)",
  "substrate": "地生ラン用土",
@@ -38,9 +38,9 @@
  },
  "current_status": {
   "origin": "observed",
-  "date": "2026-11-25",
-  "text": "花茎に花2輪が開花（花弁は赤褐色、唇弁は黄緑）　葉は濃緑　古い葉1～2枚が茶色く枯れる　温室では葉先が上の棚板に当たる",
-  "text_en": "2 flowers open on the flower spike (petals reddish brown, lip yellow-green). Leaves deep green. 1–2 old leaves dead brown. In the greenhouse the leaf tips touch the shelf board above"
+  "date": "2026-12-15",
+  "text": "葉は濃緑で長く弧を描く　数枚の葉は中ほどから先が黒褐色　鉢はネット掛けでトレイの外（棚 の右手前）　全景写真からの所見",
+  "text_en": "Leaves deep green, long and arching. Several leaves black-brown from the middle to the tip. Pot netted, outside the tray (front right of the rack). Observation from the whole-plant photo"
  },
  "flowering": {
   "origin": "observed",
@@ -145,6 +145,13 @@
     "type_en": "Observation",
     "note": "花茎に花2輪が開花（花弁は赤褐色、唇弁は黄緑）　葉は濃緑　古い葉1～2枚が茶色く枯れる　温室では葉先が上の棚板に当たる",
     "note_en": "2 flowers open on the flower spike (petals reddish brown, lip yellow-green). Leaves deep green. 1–2 old leaves dead brown. In the greenhouse the leaf tips touch the shelf board above"
+   },
+   {
+    "date": "2026-12-15",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "葉は濃緑で長く弧を描く　数枚の葉は中ほどから先が黒褐色　鉢はネット掛けでトレイの外（棚 の右手前）　全景写真からの所見",
+    "note_en": "Leaves deep green, long and arching. Several leaves black-brown from the middle to the tip. Pot netted, outside the tray (front right of the rack). Observation from the whole-plant photo"
    }
   ]
  },
@@ -152,36 +159,6 @@
   "origin": "observed",
   "window_days": 56,
   "events": [
-   {
-    "date": "2026-10-18",
-    "action": "watered",
-    "basis": "bulk"
-   },
-   {
-    "date": "2026-10-19",
-    "action": "watered",
-    "basis": "bulk"
-   },
-   {
-    "date": "2026-10-20",
-    "action": "watered",
-    "basis": "bulk"
-   },
-   {
-    "date": "2026-10-21",
-    "action": "watered",
-    "basis": "bulk"
-   },
-   {
-    "date": "2026-10-22",
-    "action": "watered",
-    "basis": "bulk"
-   },
-   {
-    "date": "2026-10-23",
-    "action": "watered",
-    "basis": "bulk"
-   },
    {
     "date": "2026-10-24",
     "action": "watered",
@@ -321,30 +298,67 @@
     "date": "2026-12-11",
     "action": "watered",
     "basis": "individual"
+   },
+   {
+    "date": "2026-12-14",
+    "action": "watered",
+    "basis": "rain"
+   },
+   {
+    "date": "2026-12-15",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-16",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-18",
+    "action": "watered",
+    "basis": "individual"
    }
   ],
   "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "note_en": "basis: individual = watering recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\") expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
-  "count_30d": 13,
-  "mean_interval_days_30d": 2.3,
-  "last": "2026-12-11"
+  "count_30d": 12,
+  "mean_interval_days_30d": 2.7,
+  "last": "2026-12-18"
  },
  "fertilizer": {
   "origin": "observed",
   "records": {
+   "liq": [
+    {
+     "a": "2026-12-15",
+     "b": "2026-12-16",
+     "n": 2,
+     "r": 2,
+     "t": "OATハウスA処方 0.4単位",
+     "t_en": "OAT House A formula, 0.4 units",
+     "ec": [
+      1096,
+      1100
+     ],
+     "un": 0
+    }
+   ],
    "ev": [
     [
      "2026-04-13",
      "施肥",
      "東商　超発酵油かす　おまかせ　小粒1個"
     ]
-   ]
+   ],
+   "rule": "2回に1回",
+   "rule_en": "Every 2nd watering"
   }
  },
  "ppfd": {
   "origin": "measured",
-  "date": "2026-11-26",
-  "umol_m2_s": 60.0
+  "date": "2026-12-15",
+  "umol_m2_s": 106.0
  },
  "light": {
   "origin": "derived",
@@ -518,8 +532,8 @@
  "photos_note": "写真の背景のグレーシートは、ホワイトバランスを補正するための基準として意図的に写している。金属製の直尺（金尺）が写っている写真は、株の大きさの目安として置いたもの（写真の解像度によっては目盛りを読めないことがある）。写真は撮影情報（EXIF）を付けずに保存している。 The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
  "photos_note_en": "The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
  "credit": {
-  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
-  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-12 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-18 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-18 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
   "author": "寧樹庵 (Yasukian)",
   "author_en": "Yasukian (寧樹庵)",
   "license_numeric_data": "CC-BY-4.0",

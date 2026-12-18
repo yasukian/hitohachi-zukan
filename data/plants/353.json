@@ -10,8 +10,8 @@
  "kind_en": "Cattleya alliance",
  "family": "ラン科",
  "family_en": "Orchidaceae",
- "genus": "Rhyncholaeliocattleya 属（人工属）",
- "genus_en": "Genus Rhyncholaeliocattleya (artificial hybrid genus)",
+ "genus": "リンコレリオカトレア属（Rhyncholaeliocattleya）",
+ "genus_en": "Genus Rhyncholaeliocattleya",
  "origin_region": "園芸交配種（親の属は中南米原産）",
  "origin_region_en": "Horticultural hybrid (parent genera native to Central and South America)",
  "acquired": "2026-04-12",
@@ -24,8 +24,8 @@
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
-  "text": "カトレアの仲間の交配種のひと鉢。2026年4月に迎え、244日が経つ。花芽やつぼみがあり、開花を待っている。これまでに67件の世話と観察を記録した。",
-  "text_en": "A Cattleya-alliance hybrid in a pot. Acquired in April 2026; 244 days since. It has flower buds and is waiting to bloom. 67 care and observation records so far.",
+  "text": "カトレアの仲間の交配種のひと鉢。2026年4月に迎え、250日が経つ。花芽やつぼみがあり、開花を待っている。これまでに74件の世話と観察を記録した。",
+  "text_en": "A Cattleya-alliance hybrid in a pot. Acquired in April 2026; 250 days since. It has flower buds and is waiting to bloom. 74 care and observation records so far.",
   "trivia": [
    "カトレアの仲間は属どうしの交配ができる。長い属名は、親になった属の名前をつなげたものである。",
    "カトレアの名は、19世紀の英国の園芸家ウィリアム・カトレイにちなむ。",
@@ -39,9 +39,9 @@
  },
  "current_status": {
   "origin": "observed",
-  "date": "2026-11-02",
-  "text": "バルブ頂部に二重シースあり、外側の長いシースは淡褐色の紙状に乾いているが、内側に緑色で大きく膨らんだ張りのあるシースを確認（健全）　株元の根茎から新芽1つ、緑色で先端付近に紫褐色の斑点　葉は濃緑で張りあり",
-  "text_en": "Double sheath at the top of the pseudobulb: the long outer sheath has dried to pale brown paper, but inside it a green, greatly swollen, firm sheath is seen (healthy). 1 new shoot from the rhizome at the base, green with purple-brown spots near the tip. Leaves deep green and firm"
+  "date": "2026-12-17",
+  "text": "葉温 35.0℃（管理者の測定、時刻は報告の時刻、LED 点灯中）",
+  "text_en": "Leaf temperature 35.0 °C (measured by the grower; time is the time of the report; LED on)"
  },
  "flowering": {
   "origin": "observed",
@@ -50,7 +50,7 @@
   "bloom_recorded": false,
   "current_state_last_45_days": {
    "state": "bud_or_spike",
-   "as_of": "2026-11-02"
+   "as_of": "2026-12-17"
   },
   "events": [
    {
@@ -64,6 +64,18 @@
     "detected": "bud_or_spike",
     "note": "バルブ頂部に二重シースあり、外側の長いシースは淡褐色の紙状に乾いているが、内側に緑色で大きく膨らんだ張りのあるシースを確認（健全）　株元の根茎から新芽1つ、緑色で先端付近に紫褐色の斑点　葉は濃緑で張りあり",
     "note_en": "Double sheath at the top of the pseudobulb: the long outer sheath has dried to pale brown paper, but inside it a green, greatly swollen, firm sheath is seen (healthy). 1 new shoot from the rhizome at the base, green with purple-brown spots near the tip. Leaves deep green and firm"
+   },
+   {
+    "date": "2026-12-17",
+    "detected": "bud_or_spike",
+    "note": "２つのトップバルブにそれぞれシースを確認　　8cm 8cm",
+    "note_en": "A sheath seen on each of the 2 top pseudobulbs, 8 cm and 8 cm"
+   },
+   {
+    "date": "2026-12-17",
+    "detected": "bud_or_spike",
+    "note": "葉は厚く黄緑で張りあり、焼けた跡は見えない　外側の葉1枚が黄橙色を帯びる　新しいバルブ2本に緑のシース（管理者の観察で各 8cm）　置いた面から葉先まで約37～40cm（写真の曲尺からの読み取り）",
+    "note_en": "Leaves thick, yellow-green and firm, no burn marks seen. 1 outer leaf tinged yellow-orange. Green sheaths on 2 new pseudobulbs (8 cm each by the grower’s observation). About 37–40 cm from the surface it stands on to the leaf tip (read from the ruler in the photo)"
    }
   ]
  },
@@ -106,6 +118,27 @@
     "type_en": "Observation",
     "note": "バルブ頂部に二重シースあり、外側の長いシースは淡褐色の紙状に乾いているが、内側に緑色で大きく膨らんだ張りのあるシースを確認（健全）　株元の根茎から新芽1つ、緑色で先端付近に紫褐色の斑点　葉は濃緑で張りあり",
     "note_en": "Double sheath at the top of the pseudobulb: the long outer sheath has dried to pale brown paper, but inside it a green, greatly swollen, firm sheath is seen (healthy). 1 new shoot from the rhizome at the base, green with purple-brown spots near the tip. Leaves deep green and firm"
+   },
+   {
+    "date": "2026-12-17",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "２つのトップバルブにそれぞれシースを確認　　8cm 8cm",
+    "note_en": "A sheath seen on each of the 2 top pseudobulbs, 8 cm and 8 cm"
+   },
+   {
+    "date": "2026-12-17",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "葉は厚く黄緑で張りあり、焼けた跡は見えない　外側の葉1枚が黄橙色を帯びる　新しいバルブ2本に緑のシース（管理者の観察で各 8cm）　置いた面から葉先まで約37～40cm（写真の曲尺からの読み取り）",
+    "note_en": "Leaves thick, yellow-green and firm, no burn marks seen. 1 outer leaf tinged yellow-orange. Green sheaths on 2 new pseudobulbs (8 cm each by the grower’s observation). About 37–40 cm from the surface it stands on to the leaf tip (read from the ruler in the photo)"
+   },
+   {
+    "date": "2026-12-17",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "葉温 35.0℃（管理者の測定、時刻は報告の時刻、LED 点灯中）",
+    "note_en": "Leaf temperature 35.0 °C (measured by the grower; time is the time of the report; LED on)"
    }
   ]
  },
@@ -113,31 +146,6 @@
   "origin": "observed",
   "window_days": 56,
   "events": [
-   {
-    "date": "2026-10-18",
-    "action": "watered",
-    "basis": "bulk"
-   },
-   {
-    "date": "2026-10-19",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-20",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-21",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-22",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
    {
     "date": "2026-10-24",
     "action": "watered_with_fertilizer",
@@ -262,13 +270,23 @@
     "date": "2026-12-12",
     "action": "watered",
     "basis": "individual"
+   },
+   {
+    "date": "2026-12-16",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-18",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
    }
   ],
   "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "note_en": "basis: individual = watering recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\") expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "count_30d": 8,
-  "mean_interval_days_30d": 4.3,
-  "last": "2026-12-12"
+  "mean_interval_days_30d": 3.9,
+  "last": "2026-12-18"
  },
  "fertilizer": {
   "origin": "observed",
@@ -321,13 +339,13 @@
     },
     {
      "a": "2026-12-08",
-     "b": "2026-12-08",
-     "n": 1,
-     "r": 1,
+     "b": "2026-12-18",
+     "n": 2,
+     "r": 2,
      "t": "OATハウスA処方 0.4単位",
      "t_en": "OAT House A formula, 0.4 units",
      "ec": [
-      1101,
+      1083,
       1101
      ],
      "un": 0
@@ -338,16 +356,21 @@
      "2026-04-13",
      "施肥",
      "バイオゴールド2粒"
+    ],
+    [
+     "2026-12-18",
+     "施肥解除",
+     "モルコートを除去（カゴ入り。12/17 に開始し 12/18 に番号を報告、時刻は報告の時刻）"
     ]
    ],
-   "rule": "3回に1回",
-   "rule_en": "Every 3rd watering"
+   "rule": "2回に1回",
+   "rule_en": "Every 2nd watering"
   }
  },
  "ppfd": {
   "origin": "measured",
-  "date": "2026-11-24",
-  "umol_m2_s": 334.0
+  "date": "2026-12-17",
+  "umol_m2_s": 348.0
  },
  "light": {
   "origin": "derived",
@@ -488,6 +511,41 @@
  },
  "photos": [
   {
+   "path": "photos/353/20261217-01.jpg",
+   "taken_on": "2026-12-17",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/353/20261217-02.jpg",
+   "taken_on": "2026-12-17",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/353/20261217-03.jpg",
+   "taken_on": "2026-12-17",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/353/20261217-04.jpg",
+   "taken_on": "2026-12-17",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/353/20261217-05.jpg",
+   "taken_on": "2026-12-17",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
    "path": "photos/353/20261103-01.jpg",
    "taken_on": "2026-11-03",
    "origin": "photo",
@@ -540,8 +598,8 @@
  "photos_note": "写真の背景のグレーシートは、ホワイトバランスを補正するための基準として意図的に写している。金属製の直尺（金尺）が写っている写真は、株の大きさの目安として置いたもの（写真の解像度によっては目盛りを読めないことがある）。写真は撮影情報（EXIF）を付けずに保存している。 The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
  "photos_note_en": "The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
  "credit": {
-  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
-  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-12 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-18 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-18 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
   "author": "寧樹庵 (Yasukian)",
   "author_en": "Yasukian (寧樹庵)",
   "license_numeric_data": "CC-BY-4.0",

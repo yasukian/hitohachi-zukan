@@ -42,9 +42,12 @@ PESTICIDE_NOTE = ('農薬・資材の名前が出てくる記録は、栽培者�
 PHOTO_NOTE = ('写真の背景のグレーシートは、ホワイトバランスを補正するための基準として意図的に写している。金属製の直尺（金尺）が写っている写真は、株の大きさの目安として置いたもの（写真の解像度によっては目盛りを読めないことがある）。写真は撮影情報（EXIF）を付けずに保存している。 '
               'The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.')
 
+# 写真の整理番号に撮影時刻が入っているもの（例「#棚02612152240」＝末尾10桁が年月日時分）は日付だけにする（12/18）
+_PHOTO_CODE = re.compile(r'（#[^（）\s]*?\d{2}(\d{2})(\d{2})\d{4}）')
 def scrub(s):
     if not isinstance(s, str): return s
     for a, b in SCRUB: s = s.replace(a, b)
+    s = _PHOTO_CODE.sub(lambda m: f'（{int(m.group(1))}/{int(m.group(2))} 撮影）', s)
     s = _T_AFTER_DATE.sub('', s)
     s = _T_OTHER.sub('', s)
     return s

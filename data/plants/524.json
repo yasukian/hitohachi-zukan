@@ -8,7 +8,7 @@
  "kind_en": "Coelogyne",
  "family": "ラン科",
  "family_en": "Orchidaceae",
- "genus": "Coelogyne 属",
+ "genus": "セロジネ属（Coelogyne）",
  "genus_en": "Genus Coelogyne",
  "origin_region": "ヒマラヤから東南アジア",
  "origin_region_en": "Himalaya to Southeast Asia",
@@ -20,8 +20,8 @@
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
-  "text": "セロジネの原種のひと鉢。2026年11月に迎え、22日が経つ。ふるさとはヒマラヤから東南アジア。これまでに23件の世話と観察を記録した。",
-  "text_en": "A Coelogyne species in a pot. Acquired in November 2026; 22 days since. Native to Himalaya to Southeast Asia. 23 care and observation records so far.",
+  "text": "セロジネの原種のひと鉢。2026年11月に迎え、28日が経つ。ふるさとはヒマラヤから東南アジア。花芽やつぼみがあり、開花を待っている。これまでに32件の世話と観察を記録した。",
+  "text_en": "A Coelogyne species in a pot. Acquired in November 2026; 28 days since. Native to Himalaya to Southeast Asia. It has flower buds and is waiting to bloom. 32 care and observation records so far.",
   "trivia": [
    "属名はギリシャ語の「くぼんだ雌しべ」に由来する。白い花に黄色や褐色の模様が入る種が多い。",
    "ランの種はほこりのように小さく、養分をほとんど持たない。自然界では、菌から栄養をもらって初めて芽を出す。"
@@ -33,9 +33,9 @@
  },
  "current_status": {
   "origin": "observed",
-  "date": "2026-11-20",
-  "text": "素焼鉢・水苔　新しいバルブ2本に葉が展開し濃緑で張りあり　古いバルブ3個は黄褐色で小さくしわあり",
-  "text_en": "Terracotta pot, sphagnum. Leaves unfolded on 2 new pseudobulbs, deep green and firm. 3 old pseudobulbs yellow-brown, small and wrinkled"
+  "date": "2026-12-15",
+  "text": "葉のあるバルブ2個の葉は緑で張りあり、うち1個のバルブは緑でふくらむ　古いバルブ3個は黄褐色でしわ（11/20と同じ）　株元に緑の尖った芽が3本（1～2cm、11/20の確認にはない）　新芽か花芽かは不明",
+  "text_en": "Leaves of the 2 leafy pseudobulbs green and firm; 1 of these pseudobulbs green and plump. 3 old pseudobulbs yellow-brown and wrinkled (same as 11/20). 3 pointed green shoots at the base (1–2 cm, not in the 11/20 check). Unclear whether new shoots or flower buds"
  },
  "flowering": {
   "origin": "observed",
@@ -43,9 +43,17 @@
   "about_en": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered.",
   "bloom_recorded": false,
   "current_state_last_45_days": {
-   "state": "no_recent_flower_note"
+   "state": "bud_or_spike",
+   "as_of": "2026-12-15"
   },
-  "events": []
+  "events": [
+   {
+    "date": "2026-12-15",
+    "detected": "bud_or_spike",
+    "note": "葉のあるバルブ2個の葉は緑で張りあり、うち1個のバルブは緑でふくらむ　古いバルブ3個は黄褐色でしわ（11/20と同じ）　株元に緑の尖った芽が3本（1～2cm、11/20の確認にはない）　新芽か花芽かは不明",
+    "note_en": "Leaves of the 2 leafy pseudobulbs green and firm; 1 of these pseudobulbs green and plump. 3 old pseudobulbs yellow-brown and wrinkled (same as 11/20). 3 pointed green shoots at the base (1–2 cm, not in the 11/20 check). Unclear whether new shoots or flower buds"
+   }
+  ]
  },
  "history": {
   "origin": "observed",
@@ -65,6 +73,13 @@
     "type_en": "Observation",
     "note": "素焼鉢・水苔　新しいバルブ2本に葉が展開し濃緑で張りあり　古いバルブ3個は黄褐色で小さくしわあり",
     "note_en": "Terracotta pot, sphagnum. Leaves unfolded on 2 new pseudobulbs, deep green and firm. 3 old pseudobulbs yellow-brown, small and wrinkled"
+   },
+   {
+    "date": "2026-12-15",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "葉のあるバルブ2個の葉は緑で張りあり、うち1個のバルブは緑でふくらむ　古いバルブ3個は黄褐色でしわ（11/20と同じ）　株元に緑の尖った芽が3本（1～2cm、11/20の確認にはない）　新芽か花芽かは不明",
+    "note_en": "Leaves of the 2 leafy pseudobulbs green and firm; 1 of these pseudobulbs green and plump. 3 old pseudobulbs yellow-brown and wrinkled (same as 11/20). 3 pointed green shoots at the base (1–2 cm, not in the 11/20 check). Unclear whether new shoots or flower buds"
    }
   ]
  },
@@ -146,13 +161,28 @@
     "date": "2026-12-12",
     "action": "watered",
     "basis": "individual"
+   },
+   {
+    "date": "2026-12-13",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-15",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-16",
+    "action": "watered",
+    "basis": "individual"
    }
   ],
   "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "note_en": "basis: individual = watering recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\") expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
-  "count_30d": 14,
+  "count_30d": 17,
   "mean_interval_days_30d": 1.6,
-  "last": "2026-12-12"
+  "last": "2026-12-16"
  },
  "fertilizer": {
   "origin": "observed",
@@ -189,25 +219,25 @@
     },
     {
      "a": "2026-12-09",
-     "b": "2026-12-09",
-     "n": 1,
-     "r": 1,
+     "b": "2026-12-15",
+     "n": 2,
+     "r": 2,
      "t": "OATハウスA処方 0.4単位",
      "t_en": "OAT House A formula, 0.4 units",
      "ec": [
-      1087,
+      1026,
       1087
      ],
      "un": 0
     }
    ],
-   "rule": "3回に1回",
-   "rule_en": "Every 3rd watering"
+   "rule": "毎回",
+   "rule_en": "Every watering"
   }
  },
  "ppfd": {
   "origin": "measured",
-  "date": "2026-11-24",
+  "date": "2026-12-16",
   "umol_m2_s": 258.0
  },
  "light": {
@@ -289,6 +319,20 @@
  },
  "photos": [
   {
+   "path": "photos/524/20261215-01.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/524/20261215-02.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
    "path": "photos/524/20261120-01.jpg",
    "taken_on": "2026-11-20",
    "origin": "photo",
@@ -313,8 +357,8 @@
  "photos_note": "写真の背景のグレーシートは、ホワイトバランスを補正するための基準として意図的に写している。金属製の直尺（金尺）が写っている写真は、株の大きさの目安として置いたもの（写真の解像度によっては目盛りを読めないことがある）。写真は撮影情報（EXIF）を付けずに保存している。 The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
  "photos_note_en": "The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
  "credit": {
-  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
-  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-12 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-18 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-18 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
   "author": "寧樹庵 (Yasukian)",
   "author_en": "Yasukian (寧樹庵)",
   "license_numeric_data": "CC-BY-4.0",

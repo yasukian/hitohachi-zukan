@@ -8,7 +8,7 @@
  "kind_en": "Phalaenopsis (moth orchids)",
  "family": "ラン科",
  "family_en": "Orchidaceae",
- "genus": "Phalaenopsis 属",
+ "genus": "コチョウラン属（Phalaenopsis）",
  "genus_en": "Genus Phalaenopsis",
  "origin_region": "東南アジアの熱帯（原種の自生地）",
  "origin_region_en": "Tropical Southeast Asia (native habitat of the species)",
@@ -22,8 +22,8 @@
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
-  "text": "胡蝶蘭のひと鉢。2026年4月に迎え、237日が経つ。ふるさとは東南アジアの熱帯（原種の自生地）。これまでに134件の世話と観察を記録した。",
-  "text_en": "A Phalaenopsis in a pot. Acquired in April 2026; 237 days since. Native to Tropical Southeast Asia (native habitat of the species). 134 care and observation records so far.",
+  "text": "胡蝶蘭のひと鉢。2026年4月に迎え、243日が経つ。ふるさとは東南アジアの熱帯（原種の自生地）。これまでに137件の世話と観察を記録した。",
+  "text_en": "A Phalaenopsis in a pot. Acquired in April 2026; 243 days since. Native to Tropical Southeast Asia (native habitat of the species). 137 care and observation records so far.",
   "trivia": [
    "学名ファレノプシスは、ギリシャ語で「蛾に似たもの」の意味。和名は蝶に、学名は蛾に見立てている。",
    "胡蝶蘭は夜に気孔を開いて二酸化炭素を取り込み、昼は閉じて水分を守る。乾いた樹上で暮らすための工夫である。",
@@ -37,9 +37,9 @@
  },
  "current_status": {
   "origin": "observed",
-  "date": "2026-11-14",
-  "text": "【経緯】10/23 若い葉の退色とクレーター状の凹みを確認（上部の葉のPPFD 230で全株中最高）、同夜にPPFD130以下へ減光。以後、確認の記録なし（11/02 棚、11/11 に棚へ移して隔離）　【現状】上から2番目の葉が黄褐色に縮み、縦じわと黒褐色の筋が入って枯れかけている　その下の大きな葉（上から3番目と思われる）は中央脈沿いの広い範囲が黄化し、黒褐色の小さな凹み点が多数、緑色の部分がまだら状に残る　他の成熟葉にも黄色のまだら　右下の下葉1枚が黄化して垂れる　最上部の新葉は小さく濃緑（やや赤紫み）で目立つ症状なし　気根は銀灰色で多数、一部の先端は褐色　棚の温湿度計 21℃台・湿度55%　【考察】10/23より明らかに進行し、3株の中で最も重い。上から2番目の葉が黄→橙→しわ→枯死となる経過は451・490と同じ。減光から3週間たっても大きな葉の黄化が広がっており、光の影響だけでは説明しにくい（ウイルス・斑点性の病害を否定できない）。10/23〜11/14の間の確認記録がなく、悪化が11/11の隔離の前か後かは分からない。棚で隔離を継続",
-  "text_en": "[History] 10/23: fading of young leaves and crater-like dents seen (PPFD 230 at the upper leaves, the highest of all plants); light reduced to PPFD 130 or less the same night. No check records after that (11/02 shelf; moved to the shelf and isolated on 11/11). [Current] The 2nd leaf from the top has shrunk yellow-brown with longitudinal wrinkles and dark brown streaks and is dying. The large leaf below it (probably 3rd from the top) is yellowed over a wide area along the midrib, with many small dark brown pits, and green parts remain in patches. Other mature leaves are also mottled yellow. One lower leaf at bottom right has yellowed and droops. The topmost new leaf is small and deep green (slightly reddish purple) with no conspicuous symptoms. Many silver-grey aerial roots, some tips brown. Shelf thermo-hygrometer: 21 °C range, humidity 55%. [Discussion] Clearly progressed since 10/23; the most severe of the 3 plants. The sequence of the 2nd leaf from the top going yellow → orange → wrinkled → dead is the same as in 451 and 490. Three weeks after reducing the light, yellowing of the large leaf is still spreading, which is hard to explain by light alone (virus or leaf-spot disease cannot be ruled out). There are no check records between 10/23 and 11/14, so it is unknown whether the worsening was before or after the isolation on 11/11. Isolation on the shelf continues"
+  "date": "2026-12-18",
+  "text": "6/4 に直撒きしたモルコートは回収できないのでそのまま残す（管理者の判断）",
+  "text_en": "Osmocote scattered directly on 6/4 cannot be recovered, so it is left in place (the grower’s decision)"
  },
  "flowering": {
   "origin": "observed",
@@ -124,6 +124,13 @@
     "type_en": "Observation",
     "note": "【経緯】10/23 若い葉の退色とクレーター状の凹みを確認（上部の葉のPPFD 230で全株中最高）、同夜にPPFD130以下へ減光。以後、確認の記録なし（11/02 棚、11/11 に棚へ移して隔離）　【現状】上から2番目の葉が黄褐色に縮み、縦じわと黒褐色の筋が入って枯れかけている　その下の大きな葉（上か…",
     "note_en": "[History] 10/23: fading of young leaves and crater-like dents seen (PPFD 230 at the upper leaves, the highest of all plants); light reduced to PPFD 130 or less the same night. No check records after that (11/02 shelf; moved to the shelf and isolated on 11/11). [Current] The 2nd leaf from the top has shrunk yellow-brown with longitudinal wrinkles and dark brown streaks and is dying. The large leaf below it (from the top…"
+   },
+   {
+    "date": "2026-12-18",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "6/4 に直撒きしたモルコートは回収できないのでそのまま残す（管理者の判断）",
+    "note_en": "Osmocote scattered directly on 6/4 cannot be recovered, so it is left in place (the grower’s decision)"
    }
   ]
  },
@@ -131,31 +138,6 @@
   "origin": "observed",
   "window_days": 56,
   "events": [
-   {
-    "date": "2026-10-18",
-    "action": "watered",
-    "basis": "bulk"
-   },
-   {
-    "date": "2026-10-19",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-20",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-21",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-22",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
    {
     "date": "2026-10-24",
     "action": "watered_with_fertilizer",
@@ -255,13 +237,23 @@
     "date": "2026-12-12",
     "action": "watered",
     "basis": "individual"
+   },
+   {
+    "date": "2026-12-15",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-18",
+    "action": "watered",
+    "basis": "individual"
    }
   ],
   "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "note_en": "basis: individual = watering recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\") expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
-  "count_30d": 8,
-  "mean_interval_days_30d": 3.9,
-  "last": "2026-12-12"
+  "count_30d": 9,
+  "mean_interval_days_30d": 3.4,
+  "last": "2026-12-18"
  },
  "fertilizer": {
   "origin": "observed",
@@ -368,8 +360,8 @@
      "モルコート2g　直撒き"
     ]
    ],
-   "rule": "3回に1回",
-   "rule_en": "Every 3rd watering"
+   "rule": "4回に1回",
+   "rule_en": "Once every 4 times"
   }
  },
  "ppfd": {
@@ -554,8 +546,8 @@
  "photos_note": "写真の背景のグレーシートは、ホワイトバランスを補正するための基準として意図的に写している。金属製の直尺（金尺）が写っている写真は、株の大きさの目安として置いたもの（写真の解像度によっては目盛りを読めないことがある）。写真は撮影情報（EXIF）を付けずに保存している。 The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
  "photos_note_en": "The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
  "credit": {
-  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
-  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-12 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-18 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-18 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
   "author": "寧樹庵 (Yasukian)",
   "author_en": "Yasukian (寧樹庵)",
   "license_numeric_data": "CC-BY-4.0",

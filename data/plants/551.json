@@ -8,8 +8,8 @@
  "kind_en": "Cattleya alliance",
  "family": "ラン科",
  "family_en": "Orchidaceae",
- "genus": "Rhyncattleanthe 属（人工属）",
- "genus_en": "Genus Rhyncattleanthe (artificial hybrid genus)",
+ "genus": "リンカトレアンテ属（Rhyncattleanthe）",
+ "genus_en": "Genus Rhyncattleanthe",
  "origin_region": "園芸交配種（親の属は中南米原産）",
  "origin_region_en": "Horticultural hybrid (parent genera native to Central and South America)",
  "acquired": "2026-11-23",
@@ -22,8 +22,8 @@
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
-  "text": "カトレアの仲間の交配種のひと鉢。2026年11月に迎え、19日が経つ。これまでに17件の世話と観察を記録した。",
-  "text_en": "A Cattleya-alliance hybrid in a pot. Acquired in November 2026; 19 days since. 17 care and observation records so far.",
+  "text": "カトレアの仲間の交配種のひと鉢。2026年11月に迎え、25日が経つ。これまでに24件の世話と観察を記録した。",
+  "text_en": "A Cattleya-alliance hybrid in a pot. Acquired in November 2026; 25 days since. 24 care and observation records so far.",
   "trivia": [
    "カトレアの仲間は属どうしの交配ができる。長い属名は、親になった属の名前をつなげたものである。",
    "カトレアの名は、19世紀の英国の園芸家ウィリアム・カトレイにちなむ。",
@@ -103,13 +103,23 @@
     "date": "2026-12-08",
     "action": "watered",
     "basis": "individual"
+   },
+   {
+    "date": "2026-12-13",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-16",
+    "action": "watered",
+    "basis": "individual"
    }
   ],
   "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "note_en": "basis: individual = watering recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\") expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
-  "count_30d": 4,
-  "mean_interval_days_30d": 5.0,
-  "last": "2026-12-08"
+  "count_30d": 6,
+  "mean_interval_days_30d": 4.6,
+  "last": "2026-12-16"
  },
  "fertilizer": {
   "origin": "observed",
@@ -161,6 +171,36 @@
    {
     "date": "2026-12-08",
     "grams": 79,
+    "note": "測定",
+    "note_en": "Measurement"
+   },
+   {
+    "date": "2026-12-13",
+    "grams": 47,
+    "note": "灌水前",
+    "note_en": "Before watering"
+   },
+   {
+    "date": "2026-12-13",
+    "grams": 91,
+    "note": "灌水後",
+    "note_en": "After watering"
+   },
+   {
+    "date": "2026-12-16",
+    "grams": 57,
+    "note": "測定",
+    "note_en": "Measurement"
+   },
+   {
+    "date": "2026-12-16",
+    "grams": 84,
+    "note": "灌水後",
+    "note_en": "After watering"
+   },
+   {
+    "date": "2026-12-17",
+    "grams": 80,
     "note": "測定",
     "note_en": "Measurement"
    }
@@ -268,8 +308,8 @@
  "photos_note": "写真の背景のグレーシートは、ホワイトバランスを補正するための基準として意図的に写している。金属製の直尺（金尺）が写っている写真は、株の大きさの目安として置いたもの（写真の解像度によっては目盛りを読めないことがある）。写真は撮影情報（EXIF）を付けずに保存している。 The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
  "photos_note_en": "The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
  "credit": {
-  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
-  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-12 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-18 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-18 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
   "author": "寧樹庵 (Yasukian)",
   "author_en": "Yasukian (寧樹庵)",
   "license_numeric_data": "CC-BY-4.0",

@@ -8,8 +8,8 @@
  "kind_en": "Cattleya alliance",
  "family": "ラン科",
  "family_en": "Orchidaceae",
- "genus": "Sophrocattleya 属（人工属）",
- "genus_en": "Genus Sophrocattleya (artificial hybrid genus)",
+ "genus": "カトレア属（Cattleya）　旧 Sophrocattleya",
+ "genus_en": "Genus Cattleya (formerly Sophrocattleya)",
  "origin_region": "園芸交配種（祖先の原種は南米原産）",
  "origin_region_en": "Horticultural hybrid (ancestral species native to South America)",
  "acquired": "2026-04-18",
@@ -37,9 +37,9 @@
  },
  "current_status": {
   "origin": "observed",
-  "date": "2026-12-11",
-  "text": "黄色の花3輪が開花中（12/02 から続く）、花弁に張りあり　葉は濃緑で一部が赤紫を帯びる　古い葉1枚の先が褐色に枯れ込む　バルブの薄皮は白く乾き赤紫の斑点　水苔の表面は緑",
-  "text_en": "3 yellow flowers still open (since 12/02); petals firm. Leaves deep green, some tinged reddish purple. Tip of 1 old leaf dying back brown. Thin skin on the pseudobulbs dry and white with reddish-purple spots. Sphagnum surface green"
+  "date": "2026-12-17",
+  "text": "黄色の花が開花中（写真では2輪が見える、12/14 は3輪中3輪）　全景写真からの所見",
+  "text_en": "Yellow flowers open (2 visible in the photo; 3 of 3 on 12/14). Observation from the whole-plant photo"
  },
  "flowering": {
   "origin": "observed",
@@ -48,7 +48,7 @@
   "bloom_recorded": true,
   "current_state_last_45_days": {
    "state": "blooming",
-   "as_of": "2026-12-11"
+   "as_of": "2026-12-17"
   },
   "events": [
    {
@@ -98,6 +98,18 @@
     "detected": "blooming",
     "note": "黄色の花3輪が開花中（12/02 から続く）、花弁に張りあり　葉は濃緑で一部が赤紫を帯びる　古い葉1枚の先が褐色に枯れ込む　バルブの薄皮は白く乾き赤紫の斑点　水苔の表面は緑",
     "note_en": "3 yellow flowers still open (since 12/02); petals firm. Leaves deep green, some tinged reddish purple. Tip of 1 old leaf dying back brown. Thin skin on the pseudobulbs dry and white with reddish-purple spots. Sphagnum surface green"
+   },
+   {
+    "date": "2026-12-14",
+    "detected": "blooming",
+    "note": "3輪中3輪開花中",
+    "note_en": "3 of 3 flowers open"
+   },
+   {
+    "date": "2026-12-17",
+    "detected": "blooming",
+    "note": "黄色の花が開花中（写真では2輪が見える、12/14 は3輪中3輪）　全景写真からの所見",
+    "note_en": "Yellow flowers open (2 visible in the photo; 3 of 3 on 12/14). Observation from the whole-plant photo"
    }
   ]
  },
@@ -182,6 +194,20 @@
     "type_en": "Observation",
     "note": "黄色の花3輪が開花中（12/02 から続く）、花弁に張りあり　葉は濃緑で一部が赤紫を帯びる　古い葉1枚の先が褐色に枯れ込む　バルブの薄皮は白く乾き赤紫の斑点　水苔の表面は緑",
     "note_en": "3 yellow flowers still open (since 12/02); petals firm. Leaves deep green, some tinged reddish purple. Tip of 1 old leaf dying back brown. Thin skin on the pseudobulbs dry and white with reddish-purple spots. Sphagnum surface green"
+   },
+   {
+    "date": "2026-12-14",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "3輪中3輪開花中",
+    "note_en": "3 of 3 flowers open"
+   },
+   {
+    "date": "2026-12-17",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "黄色の花が開花中（写真では2輪が見える、12/14 は3輪中3輪）　全景写真からの所見",
+    "note_en": "Yellow flowers open (2 visible in the photo; 3 of 3 on 12/14). Observation from the whole-plant photo"
    }
   ]
  },
@@ -189,31 +215,6 @@
   "origin": "observed",
   "window_days": 56,
   "events": [
-   {
-    "date": "2026-10-18",
-    "action": "watered",
-    "basis": "bulk"
-   },
-   {
-    "date": "2026-10-19",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-20",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-21",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-22",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
    {
     "date": "2026-10-24",
     "action": "watered_with_fertilizer",
@@ -313,13 +314,28 @@
     "date": "2026-12-09",
     "action": "watered_with_fertilizer",
     "basis": "individual"
+   },
+   {
+    "date": "2026-12-13",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-16",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-18",
+    "action": "watered",
+    "basis": "individual"
    }
   ],
   "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "note_en": "basis: individual = watering recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\") expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
-  "count_30d": 9,
-  "mean_interval_days_30d": 3.0,
-  "last": "2026-12-09"
+  "count_30d": 11,
+  "mean_interval_days_30d": 2.9,
+  "last": "2026-12-18"
  },
  "fertilizer": {
   "origin": "observed",
@@ -428,25 +444,32 @@
     },
     {
      "a": "2026-12-09",
-     "b": "2026-12-09",
-     "n": 1,
-     "r": 2,
+     "b": "2026-12-16",
+     "n": 3,
+     "r": 4,
      "t": "OATハウスA処方 0.4単位",
      "t_en": "OAT House A formula, 0.4 units",
      "ec": [
-      1087,
+      1076,
       1143
      ],
      "un": 0
     }
+   ],
+   "ev": [
+    [
+     "2026-12-18",
+     "施肥解除",
+     "モルコートを除去（カゴ入り。12/17 に開始し 12/18 に番号を報告、時刻は報告の時刻）"
+    ]
    ],
    "nn": [
     "2026-05-19",
     "2026-06-24",
     2
    ],
-   "rule": "毎回",
-   "rule_en": "Every watering"
+   "rule": "2回に1回",
+   "rule_en": "Every 2nd watering"
   }
  },
  "ppfd": {
@@ -680,8 +703,8 @@
  "photos_note": "写真の背景のグレーシートは、ホワイトバランスを補正するための基準として意図的に写している。金属製の直尺（金尺）が写っている写真は、株の大きさの目安として置いたもの（写真の解像度によっては目盛りを読めないことがある）。写真は撮影情報（EXIF）を付けずに保存している。 The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
  "photos_note_en": "The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
  "credit": {
-  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
-  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-12 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-18 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-18 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
   "author": "寧樹庵 (Yasukian)",
   "author_en": "Yasukian (寧樹庵)",
   "license_numeric_data": "CC-BY-4.0",

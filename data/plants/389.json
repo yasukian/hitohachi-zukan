@@ -8,7 +8,7 @@
  "kind_en": "Coelogyne",
  "family": "ラン科",
  "family_en": "Orchidaceae",
- "genus": "Coelogyne 属",
+ "genus": "セロジネ属（Coelogyne）",
  "genus_en": "Genus Coelogyne",
  "origin_region": "ヒマラヤから東南アジア",
  "origin_region_en": "Himalaya to Southeast Asia",
@@ -20,8 +20,8 @@
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
-  "text": "セロジネの交配種のひと鉢。2026年5月に迎え、224日が経つ。ふるさとはヒマラヤから東南アジア。これまでに90件の世話と観察を記録した。",
-  "text_en": "A Coelogyne hybrid in a pot. Acquired in May 2026; 224 days since. Native to Himalaya to Southeast Asia. 90 care and observation records so far.",
+  "text": "セロジネの交配種のひと鉢。2026年5月に迎え、230日が経つ。ふるさとはヒマラヤから東南アジア。これまでに96件の世話と観察を記録した。",
+  "text_en": "A Coelogyne hybrid in a pot. Acquired in May 2026; 230 days since. Native to Himalaya to Southeast Asia. 96 care and observation records so far.",
   "trivia": [
    "属名はギリシャ語の「くぼんだ雌しべ」に由来する。白い花に黄色や褐色の模様が入る種が多い。",
    "ランの種はほこりのように小さく、養分をほとんど持たない。自然界では、菌から栄養をもらって初めて芽を出す。"
@@ -86,36 +86,6 @@
   "origin": "observed",
   "window_days": 56,
   "events": [
-   {
-    "date": "2026-10-18",
-    "action": "watered",
-    "basis": "bulk"
-   },
-   {
-    "date": "2026-10-19",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-20",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-21",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-22",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-23",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
    {
     "date": "2026-10-24",
     "action": "watered_with_fertilizer",
@@ -315,13 +285,33 @@
     "date": "2026-12-12",
     "action": "watered_with_fertilizer",
     "basis": "individual"
+   },
+   {
+    "date": "2026-12-13",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-15",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-16",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-17",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
    }
   ],
   "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "note_en": "basis: individual = watering recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\") expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
-  "count_30d": 23,
+  "count_30d": 21,
   "mean_interval_days_30d": 1.4,
-  "last": "2026-12-12"
+  "last": "2026-12-17"
  },
  "fertilizer": {
   "origin": "observed",
@@ -419,13 +409,13 @@
     },
     {
      "a": "2026-12-09",
-     "b": "2026-12-12",
-     "n": 2,
-     "r": 3,
+     "b": "2026-12-17",
+     "n": 6,
+     "r": 8,
      "t": "OATハウスA処方 0.4単位",
      "t_en": "OAT House A formula, 0.4 units",
      "ec": [
-      1040,
+      1026,
       1143
      ],
      "un": 0
@@ -436,10 +426,15 @@
      "2026-05-13",
      "施肥",
      "モルコート 1g"
+    ],
+    [
+     "2026-12-18",
+     "施肥解除",
+     "モルコートを除去（カゴ入り。12/17 に開始し 12/18 に番号を報告、時刻は報告の時刻）"
     ]
    ],
-   "rule": "毎回",
-   "rule_en": "Every watering"
+   "rule": "2回に1回",
+   "rule_en": "Every 2nd watering"
   }
  },
  "ppfd": {
@@ -585,8 +580,8 @@
   "note_en": "Purchase source as a code (店01…, 'Shop 01…'); the mapping to real shops is not published. own_propagation = own propagation, gift = gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
  },
  "credit": {
-  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
-  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-12 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-18 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-18 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
   "author": "寧樹庵 (Yasukian)",
   "author_en": "Yasukian (寧樹庵)",
   "license_numeric_data": "CC-BY-4.0",

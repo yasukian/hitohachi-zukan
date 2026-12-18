@@ -6,6 +6,10 @@
  "category_en": "Other",
  "kind": "多肉植物",
  "kind_en": "Succulents",
+ "family": "ススキノキ科",
+ "family_en": "Asphodelaceae",
+ "genus": "ハオルチア属（Haworthia）",
+ "genus_en": "Genus Haworthia",
  "acquired": "2025-12-26",
  "location": "屋内",
  "location_en": "Indoors",
@@ -14,8 +18,8 @@
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
-  "text": "多肉植物のひと鉢。2025年12月に迎え、351日が経つ。これまでに13件の世話と観察を記録した。",
-  "text_en": "A succulent in a pot. Acquired in December 2025; 351 days since. 13 care and observation records so far.",
+  "text": "多肉植物のひと鉢。2025年12月に迎え、357日が経つ。これまでに13件の世話と観察を記録した。",
+  "text_en": "A succulent in a pot. Acquired in December 2025; 357 days since. 13 care and observation records so far.",
   "trivia": null
  },
  "current_status": {
@@ -112,8 +116,8 @@
   "note_en": "Purchase source as a code (店01…, 'Shop 01…'); the mapping to real shops is not published. own_propagation = own propagation, gift = gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
  },
  "credit": {
-  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
-  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-12 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-18 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-18 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
   "author": "寧樹庵 (Yasukian)",
   "author_en": "Yasukian (寧樹庵)",
   "license_numeric_data": "CC-BY-4.0",

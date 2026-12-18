@@ -8,7 +8,7 @@
  "kind_en": "Japanese orchids",
  "family": "ラン科",
  "family_en": "Orchidaceae",
- "genus": "セッコク属（Dendrobium 属）",
+ "genus": "セッコク属（Dendrobium）",
  "genus_en": "Genus Dendrobium",
  "origin_region": "アジアからオセアニア",
  "origin_region_en": "Asia to Oceania",
@@ -22,8 +22,8 @@
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
-  "text": "和ランのひと鉢。2025年10月に迎え、421日が経つ。ふるさとはアジアからオセアニア。これまでに120件の世話と観察を記録した。",
-  "text_en": "A Japanese orchid in a pot. Acquired in October 2025; 421 days since. Native to Asia to Oceania. 120 care and observation records so far.",
+  "text": "和ランのひと鉢。2025年10月に迎え、427日が経つ。ふるさとはアジアからオセアニア。花芽やつぼみがあり、開花を待っている。これまでに131件の世話と観察を記録した。",
+  "text_en": "A Japanese orchid in a pot. Acquired in October 2025; 427 days since. Native to Asia to Oceania. It has flower buds and is waiting to bloom. 131 care and observation records so far.",
   "trivia": [
    "デンドロビウムはギリシャ語で「木の上に生きるもの」。その名のとおり樹上に着生する。",
    "日本にも野生種のセッコクがあり、江戸時代には「長生蘭」と呼ばれて葉の変わりものが珍重された。",
@@ -37,9 +37,9 @@
  },
  "current_status": {
   "origin": "observed",
-  "date": "2026-10-09",
-  "text": "3輪開花",
-  "text_en": "3 flowers opened"
+  "date": "2026-12-18",
+  "text": "1/10 に少量（0.25〜1g）まいたモルコートは回収できないのでそのまま残す（管理者の判断）",
+  "text_en": "Osmocote scattered in a small amount (0.25–1 g) on 1/10 cannot be recovered, so it is left in place (the grower’s decision)"
  },
  "flowering": {
   "origin": "observed",
@@ -47,7 +47,8 @@
   "about_en": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered.",
   "bloom_recorded": true,
   "current_state_last_45_days": {
-   "state": "no_recent_flower_note"
+   "state": "bud_or_spike",
+   "as_of": "2026-12-15"
   },
   "events": [
    {
@@ -61,6 +62,12 @@
     "detected": "blooming",
     "note": "3輪開花",
     "note_en": "3 flowers opened"
+   },
+   {
+    "date": "2026-12-15",
+    "detected": "bud_or_spike",
+    "note": "葉は数枚で緑から紫緑、1枚は橙色　新しい茎は短く緑に褐色の縞でふくらみ、白い新根が伸びる　古い茎は灰色で葉なし　節の鞘の一部が赤桃色　花芽は確認できない",
+    "note_en": "A few leaves, green to purplish green, 1 orange. New canes short, green with brown stripes, plump, with white new roots growing. Old canes grey and leafless. Some node sheaths reddish pink. No flower buds seen"
    }
   ]
  },
@@ -110,6 +117,20 @@
     "type_en": "Observation",
     "note": "3輪開花",
     "note_en": "3 flowers opened"
+   },
+   {
+    "date": "2026-12-15",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "葉は数枚で緑から紫緑、1枚は橙色　新しい茎は短く緑に褐色の縞でふくらみ、白い新根が伸びる　古い茎は灰色で葉なし　節の鞘の一部が赤桃色　花芽は確認できない",
+    "note_en": "A few leaves, green to purplish green, 1 orange. New canes short, green with brown stripes, plump, with white new roots growing. Old canes grey and leafless. Some node sheaths reddish pink. No flower buds seen"
+   },
+   {
+    "date": "2026-12-18",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "1/10 に少量（0.25〜1g）まいたモルコートは回収できないのでそのまま残す（管理者の判断）",
+    "note_en": "Osmocote scattered in a small amount (0.25–1 g) on 1/10 cannot be recovered, so it is left in place (the grower’s decision)"
    }
   ]
  },
@@ -117,36 +138,6 @@
   "origin": "observed",
   "window_days": 56,
   "events": [
-   {
-    "date": "2026-10-18",
-    "action": "watered",
-    "basis": "bulk"
-   },
-   {
-    "date": "2026-10-19",
-    "action": "watered",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-20",
-    "action": "watered",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-21",
-    "action": "watered",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-22",
-    "action": "watered",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-23",
-    "action": "watered",
-    "basis": "bulk"
-   },
    {
     "date": "2026-10-24",
     "action": "watered",
@@ -346,13 +337,38 @@
     "date": "2026-12-12",
     "action": "watered",
     "basis": "individual"
+   },
+   {
+    "date": "2026-12-13",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-14",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-15",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-16",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-18",
+    "action": "watered",
+    "basis": "individual"
    }
   ],
   "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "note_en": "basis: individual = watering recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\") expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
-  "count_30d": 22,
+  "count_30d": 21,
   "mean_interval_days_30d": 1.4,
-  "last": "2026-12-12"
+  "last": "2026-12-18"
  },
  "fertilizer": {
   "origin": "observed",
@@ -458,8 +474,8 @@
  },
  "ppfd": {
   "origin": "measured",
-  "date": "2026-11-24",
-  "umol_m2_s": 288.0
+  "date": "2026-12-16",
+  "umol_m2_s": 383.0
  },
  "light": {
   "origin": "derived",
@@ -600,6 +616,48 @@
  },
  "photos": [
   {
+   "path": "photos/157/20261215-01.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/157/20261215-02.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/157/20261215-03.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/157/20261215-04.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/157/20261215-05.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/157/20261215-06.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
    "path": "photos/157/20261006-01.jpg",
    "taken_on": "2026-10-06",
    "origin": "photo",
@@ -610,8 +668,8 @@
  "photos_note": "写真の背景のグレーシートは、ホワイトバランスを補正するための基準として意図的に写している。金属製の直尺（金尺）が写っている写真は、株の大きさの目安として置いたもの（写真の解像度によっては目盛りを読めないことがある）。写真は撮影情報（EXIF）を付けずに保存している。 The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
  "photos_note_en": "The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
  "credit": {
-  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
-  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-12 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-18 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-18 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
   "author": "寧樹庵 (Yasukian)",
   "author_en": "Yasukian (寧樹庵)",
   "license_numeric_data": "CC-BY-4.0",

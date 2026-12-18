@@ -8,7 +8,7 @@
  "kind_en": "Cattleya",
  "family": "ラン科",
  "family_en": "Orchidaceae",
- "genus": "Cattleya 属",
+ "genus": "カトレア属（Cattleya）",
  "genus_en": "Genus Cattleya",
  "origin_region": "ブラジル中部の高原",
  "origin_region_en": "Plateaus of central Brazil",
@@ -22,8 +22,8 @@
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
-  "text": "カトレアの原種のひと鉢。2026年1月に迎え、334日が経つ。ふるさとはブラジル中部の高原。花芽やつぼみがあり、開花を待っている。これまでに177件の世話と観察を記録した。",
-  "text_en": "A Cattleya species in a pot. Acquired in January 2026; 334 days since. Native to Plateaus of central Brazil. It has flower buds and is waiting to bloom. 177 care and observation records so far.",
+  "text": "カトレアの原種のひと鉢。2026年1月に迎え、340日が経つ。ふるさとはブラジル中部の高原。いま花を咲かせている。これまでに187件の世話と観察を記録した。",
+  "text_en": "A Cattleya species in a pot. Acquired in January 2026; 340 days since. Native to Plateaus of central Brazil. Currently in bloom. 187 care and observation records so far.",
   "trivia": [
    "ワルケリアナの花茎は、葉のない専用の短い茎から伸びることが多い。カトレアのなかでも珍しい咲き方である。",
    "小さな株に大きく香りのよい花を咲かせ、愛好家が多い。日本でも専門の品評会が開かれる。",
@@ -37,18 +37,18 @@
  },
  "current_status": {
   "origin": "observed",
-  "date": "2026-12-12",
-  "text": "花茎の先に蕾1個（淡黄緑、ふくらんでいるが未開花。12/04 は花芽 10cm）　葉は緑で張りあり、古い葉1枚の先が欠けて褐色　バルブは白い薄皮に包まれる　根は白く多数で鉢の外へ長く伸び、根先は緑",
-  "text_en": "1 bud at the tip of the flower spike (pale yellow-green, swollen but not open; flower bud 10 cm on 12/04). Leaves green and firm; tip of 1 old leaf missing and brown. Pseudobulbs wrapped in thin white skin. Many white roots extending long outside the pot, root tips green"
+  "date": "2026-12-17",
+  "text": "葉温 35.4℃（管理者の測定、時刻は報告の時刻、LED 点灯中）",
+  "text_en": "Leaf temperature 35.4 °C (measured by the grower; time is the time of the report; LED on)"
  },
  "flowering": {
   "origin": "observed",
   "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
   "about_en": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered.",
-  "bloom_recorded": false,
+  "bloom_recorded": true,
   "current_state_last_45_days": {
-   "state": "bud_or_spike",
-   "as_of": "2026-12-12"
+   "state": "blooming",
+   "as_of": "2026-12-17"
   },
   "events": [
    {
@@ -68,6 +68,30 @@
     "detected": "bud_or_spike",
     "note": "花茎の先に蕾1個（淡黄緑、ふくらんでいるが未開花。12/04 は花芽 10cm）　葉は緑で張りあり、古い葉1枚の先が欠けて褐色　バルブは白い薄皮に包まれる　根は白く多数で鉢の外へ長く伸び、根先は緑",
     "note_en": "1 bud at the tip of the flower spike (pale yellow-green, swollen but not open; flower bud 10 cm on 12/04). Leaves green and firm; tip of 1 old leaf missing and brown. Pseudobulbs wrapped in thin white skin. Many white roots extending long outside the pot, root tips green"
+   },
+   {
+    "date": "2026-12-15",
+    "detected": "blooming",
+    "note": "1輪中1輪開花中　セルレア　ワルケリアナで初めての開花　花被片は淡いピンクを帯びた白、リップの前方は淡い紫、喉は黄緑　ドーサルセパルの先端に緑色　鉢の外に白い根が数本長く伸びる",
+    "note_en": "1 of 1 flower open. Coerulea. First flowering of a walkeriana. Tepals white tinged pale pink, front of the lip pale purple, throat yellow-green. Green at the tip of the dorsal sepal. Several long white roots outside the pot"
+   },
+   {
+    "date": "2026-12-15",
+    "detected": "blooming",
+    "note": "花茎は根茎から出た細い新芽（緑の鞘2〜3枚・小葉2枚）の先端から　1輪開花中　花被片は淡桃藤色　リップ先は淡菫色　喉は黄緑　ドーサル先端に緑　古バルブ3〜4本は薄皮あり一部に黒い縦すじ　ほかに新芽なし　気根多数で根先緑4〜5本　葉1枚の先端…",
+    "note_en": "The inflorescence comes from the tip of a thin new shoot from the rhizome (2–3 green sheaths, 2 small leaves). 1 flower open. Tepals pale pinkish lilac, lip tip pale violet, throat yellow-green, green at the dorsal tip. 3–4 old pseudobulbs with thin papery sheaths, some with black vertical streaks. No other new shoots. Many aerial roots, 4–5 with green tips. Tip of 1 leaf…"
+   },
+   {
+    "date": "2026-12-16",
+    "detected": "blooming",
+    "note": "開花株の評価（グレイボード背景の写真6枚、灰色板で色を補正）　1輪咲き　色彩型はセルレアと判断（補正後の色相は花被片・リップとも約290度の青みのある藤色〜菫色）　花被片は淡い藤色で濃色ではない　リップ中裂片は一段濃い菫色に濃い脈、基部〜喉…",
+    "note_en": "Assessment of the flowering plant (6 photos on a grey board, colour corrected with the grey board). Single flower. Colour form judged to be coerulea (corrected hue about 290° for both tepals and lip, a bluish lilac to violet). Tepals pale lilac, not dark. Lip midlobe a shade darker violet with dark veins; base to throat…"
+   },
+   {
+    "date": "2026-12-17",
+    "detected": "blooming",
+    "note": "1輪開花中（12/15 から続く、淡い藤色）　葉は緑　白い根が鉢の外へ長く伸びる",
+    "note_en": "1 flower open (continuing since 12/15, pale wisteria-lilac). Leaves green. Long white roots extend outside the pot"
    }
   ]
  },
@@ -166,6 +190,48 @@
     "type_en": "Observation",
     "note": "花茎の先に蕾1個（淡黄緑、ふくらんでいるが未開花。12/04 は花芽 10cm）　葉は緑で張りあり、古い葉1枚の先が欠けて褐色　バルブは白い薄皮に包まれる　根は白く多数で鉢の外へ長く伸び、根先は緑",
     "note_en": "1 bud at the tip of the flower spike (pale yellow-green, swollen but not open; flower bud 10 cm on 12/04). Leaves green and firm; tip of 1 old leaf missing and brown. Pseudobulbs wrapped in thin white skin. Many white roots extending long outside the pot, root tips green"
+   },
+   {
+    "date": "2026-12-15",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "1輪中1輪開花中　セルレア　ワルケリアナで初めての開花　花被片は淡いピンクを帯びた白、リップの前方は淡い紫、喉は黄緑　ドーサルセパルの先端に緑色　鉢の外に白い根が数本長く伸びる",
+    "note_en": "1 of 1 flower open. Coerulea. First flowering of a walkeriana. Tepals white tinged pale pink, front of the lip pale purple, throat yellow-green. Green at the tip of the dorsal sepal. Several long white roots outside the pot"
+   },
+   {
+    "date": "2026-12-15",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "花茎は根茎から出た細い新芽（緑の鞘2〜3枚・小葉2枚）の先端から　1輪開花中　花被片は淡桃藤色　リップ先は淡菫色　喉は黄緑　ドーサル先端に緑　古バルブ3〜4本は薄皮あり一部に黒い縦すじ　ほかに新芽なし　気根多数で根先緑4〜5本　葉1枚の先端欠け褐変　水苔表面は緑　根茎は鉢縁に到達　鉢内に茶色の網状ケース",
+    "note_en": "The inflorescence comes from the tip of a thin new shoot from the rhizome (2–3 green sheaths, 2 small leaves). 1 flower open. Tepals pale pinkish lilac, lip tip pale violet, throat yellow-green, green at the dorsal tip. 3–4 old pseudobulbs with thin papery sheaths, some with black vertical streaks. No other new shoots. Many aerial roots, 4–5 with green tips. Tip of 1 leaf missing and browned. Sphagnum surface green. Rhizome has reached the pot rim. A brown mesh case inside the pot"
+   },
+   {
+    "date": "2026-12-16",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "開花株の評価（グレイボード背景の写真6枚、灰色板で色を補正）　1輪咲き　色彩型はセルレアと判断（補正後の色相は花被片・リップとも約290度の青みのある藤色〜菫色）　花被片は淡い藤色で濃色ではない　リップ中裂片は一段濃い菫色に濃い脈、基部〜喉は黄緑　ペタルは幅広の菱形（幅は長さの約0.7倍）でドーサルの基部に重なる　右ペ…",
+    "note_en": "Assessment of the flowering plant (6 photos on a grey board, colour corrected with the grey board). Single flower. Colour form judged to be coerulea (corrected hue about 290° for both tepals and lip, a bluish lilac to violet). Tepals pale lilac, not dark. Lip midlobe a shade darker violet with dark veins; base to throat yellow-green. Petals broad and rhomboid (width about 0.7× length), overlapping the base of the dorsal. Right pe…"
+   },
+   {
+    "date": "2026-12-16",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "花径の測定（曲尺を花の横に当てた写真から読み取り）　花径（左右のペタルの先端間、自然のまま）約7.5cm（3枚で 7.4・7.4・7.6cm）　縦（ドーサルの先端〜リップの下端）約7.1cm　リップ中裂片の横幅 約4.2cm　ドーサルの幅 約1.6cm　ペタルの幅 約3cm　曲尺と花の奥行きの差があるので誤差は±0.3…",
+    "note_en": "Flower size measured (read from photos with a carpenter’s square held beside the flower). Natural spread (between the tips of the left and right petals) about 7.5 cm (7.4, 7.4, 7.6 cm in 3 photos). Height (dorsal tip to the lower end of the lip) about 7.1 cm. Width of the lip midlobe about 4.2 cm. Dorsal width about 1.6 cm. Petal width about 3 cm. Because of the depth difference between the square and the flower, the error is ±0.3…"
+   },
+   {
+    "date": "2026-12-17",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "1輪開花中（12/15 から続く、淡い藤色）　葉は緑　白い根が鉢の外へ長く伸びる",
+    "note_en": "1 flower open (continuing since 12/15, pale wisteria-lilac). Leaves green. Long white roots extend outside the pot"
+   },
+   {
+    "date": "2026-12-17",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "葉温 35.4℃（管理者の測定、時刻は報告の時刻、LED 点灯中）",
+    "note_en": "Leaf temperature 35.4 °C (measured by the grower; time is the time of the report; LED on)"
    }
   ]
  },
@@ -173,31 +239,6 @@
   "origin": "observed",
   "window_days": 56,
   "events": [
-   {
-    "date": "2026-10-18",
-    "action": "watered",
-    "basis": "bulk"
-   },
-   {
-    "date": "2026-10-19",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-20",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-21",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
-   {
-    "date": "2026-10-22",
-    "action": "watered_with_fertilizer",
-    "basis": "individual"
-   },
    {
     "date": "2026-10-24",
     "action": "watered_with_fertilizer",
@@ -292,13 +333,23 @@
     "date": "2026-12-12",
     "action": "watered",
     "basis": "individual"
+   },
+   {
+    "date": "2026-12-16",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-18",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
    }
   ],
   "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "note_en": "basis: individual = watering recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\") expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "count_30d": 8,
-  "mean_interval_days_30d": 4.3,
-  "last": "2026-12-12"
+  "mean_interval_days_30d": 3.9,
+  "last": "2026-12-18"
  },
  "fertilizer": {
   "origin": "observed",
@@ -392,13 +443,13 @@
     },
     {
      "a": "2026-12-08",
-     "b": "2026-12-08",
-     "n": 1,
-     "r": 1,
+     "b": "2026-12-18",
+     "n": 2,
+     "r": 2,
      "t": "OATハウスA処方 0.4単位",
      "t_en": "OAT House A formula, 0.4 units",
      "ec": [
-      1101,
+      1083,
       1101
      ],
      "un": 0
@@ -409,10 +460,15 @@
      "2026-04-15",
      "施肥",
      "モルコート　1g"
+    ],
+    [
+     "2026-12-18",
+     "施肥解除",
+     "モルコートを除去（カゴ入り。12/17 に開始し 12/18 に番号を報告、時刻は報告の時刻）"
     ]
    ],
-   "rule": "3回に1回",
-   "rule_en": "Every 3rd watering"
+   "rule": "2回に1回",
+   "rule_en": "Every 2nd watering"
   }
  },
  "pot_weight": {
@@ -514,6 +570,12 @@
     "grams": 300,
     "note": "灌水後",
     "note_en": "After watering"
+   },
+   {
+    "date": "2026-12-13",
+    "grams": 285,
+    "note": "測定",
+    "note_en": "Measurement"
    }
   ]
  },
@@ -661,6 +723,265 @@
  },
  "photos": [
   {
+   "path": "photos/277/20261217-01.jpg",
+   "taken_on": "2026-12-17",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/277/20261217-02.jpg",
+   "taken_on": "2026-12-17",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/277/20261217-03.jpg",
+   "taken_on": "2026-12-17",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/277/20261217-04.jpg",
+   "taken_on": "2026-12-17",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/277/20261217-05.jpg",
+   "taken_on": "2026-12-17",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/277/20261216-01.jpg",
+   "taken_on": "2026-12-16",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/277/20261216-02.jpg",
+   "taken_on": "2026-12-16",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/277/20261216-03.jpg",
+   "taken_on": "2026-12-16",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/277/20261216-04.jpg",
+   "taken_on": "2026-12-16",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/277/20261216-05.jpg",
+   "taken_on": "2026-12-16",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/277/20261216-06.jpg",
+   "taken_on": "2026-12-16",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/277/20261216-07.jpg",
+   "taken_on": "2026-12-16",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/277/20261216-08.jpg",
+   "taken_on": "2026-12-16",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/277/20261216-09.jpg",
+   "taken_on": "2026-12-16",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/277/20261216-10.jpg",
+   "taken_on": "2026-12-16",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/277/20261216-11.jpg",
+   "taken_on": "2026-12-16",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/277/20261216-12.jpg",
+   "taken_on": "2026-12-16",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/277/20261215-01.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/277/20261215-02.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/277/20261215-03.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/277/20261215-04.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/277/20261215-05.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/277/20261215-06.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/277/20261215-07.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/277/20261215-08.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/277/20261215-09.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/277/20261215-10.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/277/20261215-11.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/277/20261215-12.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/277/20261215-13.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/277/20261215-14.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/277/20261215-15.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/277/20261215-16.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/277/20261215-17.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/277/20261215-18.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/277/20261215-19.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/277/20261215-20.jpg",
+   "taken_on": "2026-12-15",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
    "path": "photos/277/20261212-01.jpg",
    "taken_on": "2026-12-12",
    "origin": "photo",
@@ -804,8 +1125,8 @@
  "photos_note": "写真の背景のグレーシートは、ホワイトバランスを補正するための基準として意図的に写している。金属製の直尺（金尺）が写っている写真は、株の大きさの目安として置いたもの（写真の解像度によっては目盛りを読めないことがある）。写真は撮影情報（EXIF）を付けずに保存している。 The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
  "photos_note_en": "The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
  "credit": {
-  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
-  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-12 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-18 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-18 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
   "author": "寧樹庵 (Yasukian)",
   "author_en": "Yasukian (寧樹庵)",
   "license_numeric_data": "CC-BY-4.0",
