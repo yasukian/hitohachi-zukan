@@ -1,33 +1,50 @@
 {
  "id": 479,
  "name": "Aranda Salaya Red (MC) 板付",
+ "name_en": "Aranda Salaya Red (MC), mounted",
  "scientific_name": "Aranda Salaya Red (MC) 板付",
+ "scientific_name_en": "Aranda Salaya Red (MC), mounted",
  "category": "洋ラン",
+ "category_en": "Tropical orchids",
  "kind": "バンダの仲間",
+ "kind_en": "Vanda alliance",
  "family": "ラン科",
+ "family_en": "Orchidaceae",
  "genus": "Aranda 属",
+ "genus_en": "Genus Aranda",
  "origin_region": "熱帯アジア",
+ "origin_region_en": "Tropical Asia",
  "acquired": "2026-09-21",
  "location": "室内のラン棚（吊り下げ）",
+ "location_en": "Indoor orchid rack (hanging)",
  "substrate": "板付け（土なし）",
+ "substrate_en": "Mounted (no substrate)",
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
   "text": "バンダの仲間の交配種のひと鉢。2026年9月に迎え、82日が経つ。ふるさとは熱帯アジア。これまでに88件の世話と観察を記録した。",
+  "text_en": "A Vanda-alliance hybrid in a pot. Acquired in September 2026; 82 days since. Native to Tropical Asia. 88 care and observation records so far.",
   "trivia": [
    "太い根を空中に垂らし、雨と湿った空気から水を得る。土を使わず、吊るして育てることが多い。",
    "日本のフウランもこの仲間。江戸時代には「富貴蘭」の名で大名や旗本に愛された。",
    "ランの種はほこりのように小さく、養分をほとんど持たない。自然界では、菌から栄養をもらって初めて芽を出す。"
+  ],
+  "trivia_en": [
+   "It hangs its thick roots in the air and gets water from rain and humid air. It is usually grown hanging, without soil.",
+   "Japan's fūran (Vanda falcata) belongs to this group. In the Edo period, as \"fūkiran\", it was loved by feudal lords and samurai retainers.",
+   "Orchid seeds are as small as dust and carry almost no nutrients. In nature they germinate only after receiving nourishment from fungi."
   ]
  },
  "current_status": {
   "origin": "observed",
   "date": "2026-12-05",
-  "text": "発根を3本確認"
+  "text": "発根を3本確認",
+  "text_en": "3 new roots seen"
  },
  "flowering": {
   "origin": "observed",
   "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "about_en": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered.",
   "bloom_recorded": true,
   "current_state_last_45_days": {
    "state": "no_recent_flower_note"
@@ -36,7 +53,8 @@
    {
     "date": "2026-09-26",
     "detected": "blooming",
-    "note": "開花中"
+    "note": "開花中",
+    "note_en": "In bloom"
    }
   ]
  },
@@ -44,36 +62,48 @@
   "origin": "observed",
   "license_of_notes": "CC-BY-SA-4.0",
   "note": "農薬・資材の名前が出てくる記録は、栽培者が使った事実の記録で、使い方を勧めるものではない。使うときは製品のラベルの適用と使用方法に従うこと。 Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "note_en": "Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
   "events": [
    {
     "date": "2026-09-21",
     "type": "迎え入れ",
+    "type_en": "Acquisition",
     "note": ""
    },
    {
     "date": "2026-09-26",
     "type": "観察",
-    "note": "開花中"
+    "type_en": "Observation",
+    "note": "開花中",
+    "note_en": "In bloom"
    },
    {
     "date": "2026-10-09",
     "type": "剪定",
-    "note": "花期終了につき、花茎を除去"
+    "type_en": "Pruning",
+    "note": "花期終了につき、花茎を除去",
+    "note_en": "Flowering season over, so the flower spike was removed"
    },
    {
     "date": "2026-10-31",
     "type": "観察",
-    "note": "下葉3枚が橙黄色に変色し褐色の点あり　上部の葉は緑色　袋内の根は緑色で白い斑あり、先端は黒褐色（伸長中の先端は見えない）　根の周りに細い白い毛状のもの（根毛かカビか不明）"
+    "type_en": "Observation",
+    "note": "下葉3枚が橙黄色に変色し褐色の点あり　上部の葉は緑色　袋内の根は緑色で白い斑あり、先端は黒褐色（伸長中の先端は見えない）　根の周りに細い白い毛状のもの（根毛かカビか不明）",
+    "note_en": "3 lower leaves turned orange-yellow with brown dots. Upper leaves green. Roots in the bag green with white spots, tips dark brown (no extending tips seen). Fine white hair-like material around the roots (unclear whether root hairs or mould)"
    },
    {
     "date": "2026-11-14",
     "type": "観察",
-    "note": "葉は黄緑色で張りあり　茎の頂部で新しい葉が1枚展開中（先端がやや傷む）　一部の葉の付け根に褐色の小点　下葉の縁が黄化し褐色の点あり（10/31の下葉の黄変が続く）　袋の中の茎の基部は褐色、袋の底に黒緑色の塊（水苔の残りか藻か不明）　袋の中の根は緑色で黒い斑あり"
+    "type_en": "Observation",
+    "note": "葉は黄緑色で張りあり　茎の頂部で新しい葉が1枚展開中（先端がやや傷む）　一部の葉の付け根に褐色の小点　下葉の縁が黄化し褐色の点あり（10/31の下葉の黄変が続く）　袋の中の茎の基部は褐色、袋の底に黒緑色の塊（水苔の残りか藻か不明）　袋の中の根は緑色で黒い斑あり",
+    "note_en": "Leaves yellow-green and firm. One new leaf unfolding at the top of the stem (tip slightly damaged). Small brown dots at the bases of some leaves. Margins of lower leaves yellowing with brown dots (the yellowing of lower leaves of 10/31 continues). Base of the stem inside the bag brown; a dark green lump at the bottom of the bag (unclear whether leftover sphagnum or algae). Roots in the bag green with black spots"
    },
    {
     "date": "2026-12-05",
     "type": "観察",
-    "note": "発根を3本確認"
+    "type_en": "Observation",
+    "note": "発根を3本確認",
+    "note_en": "3 new roots seen"
    }
   ]
  },
@@ -293,6 +323,7 @@
    }
   ],
   "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
+  "note_en": "basis: individual = watering recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\") expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "count_30d": 5,
   "mean_interval_days_30d": 5.8,
   "last": "2026-12-10"
@@ -307,8 +338,12 @@
      "n": 12,
      "r": 12,
      "t": "ガビオタ 5000倍＋硫酸マグネシウム 16666倍＋HB-101 10000倍",
+     "t_en": "Gaviota 1:5000 + magnesium sulfate 1:16666 + HB-101 1:10000",
      "h": [
       "霧吹き"
+     ],
+     "h_en": [
+      "Misting"
      ]
     },
     {
@@ -317,8 +352,12 @@
      "n": 3,
      "r": 3,
      "t": "OATハウスA処方 0.4倍濃度",
+     "t_en": "OAT House A formula, 0.4× strength",
      "h": [
       "霧吹き"
+     ],
+     "h_en": [
+      "Misting"
      ],
      "ec": [
       1062,
@@ -332,8 +371,12 @@
      "n": 3,
      "r": 4,
      "t": "OATハウスA処方 0.4単位",
+     "t_en": "OAT House A formula, 0.4 units",
      "h": [
       "霧吹き"
+     ],
+     "h_en": [
+      "Misting"
      ],
      "ec": [
       1040,
@@ -342,7 +385,8 @@
      "un": 0
     }
    ],
-   "rule": "なし"
+   "rule": "なし",
+   "rule_en": "None"
   }
  },
  "ppfd": {
@@ -353,6 +397,7 @@
  "light": {
   "origin": "derived",
   "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "method_en": "Daily light integral (DLI) estimated per location from measurements with the DANOPLUS light meter. Rank A/B/C indicates how firm the basis is",
   "unit": "mol/m2/day",
   "daily": [
    {
@@ -482,7 +527,9 @@
  "purchase": {
   "origin": "observed",
   "source": "店55",
-  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
+  "source_en": "Shop 55",
+  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined.",
+  "note_en": "Purchase source as a code (店01…, 'Shop 01…'); the mapping to real shops is not published. own_propagation = own propagation, gift = gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
  },
  "photos": [
   {
@@ -718,11 +765,24 @@
   }
  ],
  "photos_note": "写真の背景のグレーシートは、ホワイトバランスを補正するための基準として意図的に写している。金属製の直尺（金尺）が写っている写真は、株の大きさの目安として置いたもの（写真の解像度によっては目盛りを読めないことがある）。写真は撮影情報（EXIF）を付けずに保存している。 The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
+ "photos_note_en": "The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
  "credit": {
   "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-12 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
   "author": "寧樹庵 (Yasukian)",
+  "author_en": "Yasukian (寧樹庵)",
   "license_numeric_data": "CC-BY-4.0",
   "license_text_and_photos": "CC-BY-SA-4.0",
-  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors."
+  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors.",
+  "disclaimer_en": "We take great care to keep the data accurate, but the records and computed values may contain errors."
+ },
+ "translation": {
+  "original_language": "ja",
+  "authoritative": "ja",
+  "fields": "Every Japanese text field k has an English translation in k_en (a list for lists). / 日本語の欄 k の英訳は k_en。",
+  "origin": "ai_translated",
+  "translator": "Claude (Anthropic), translated once and stored; reviewed terms are in the glossary",
+  "note": "English text is a machine translation of the grower's Japanese records and texts. The Japanese original is authoritative; when in doubt, read it. Numbers, dates and measured values are not translated and are identical. 英訳は AI による翻訳。原文（日本語）が正。数値・日付・実測値は訳していない。",
+  "glossary": "https://yasukian.github.io/hitohachi-zukan/glossary.json"
  }
 }

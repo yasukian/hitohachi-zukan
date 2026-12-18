@@ -3,31 +3,46 @@
  "name": "Dialaeliocattleya Multiplicity 'Cherry Angel'",
  "scientific_name": "Dialaeliocattleya Multiplicity 'Cherry Angel'",
  "category": "洋ラン",
+ "category_en": "Tropical orchids",
  "kind": "カトレアの仲間",
+ "kind_en": "Cattleya alliance",
  "family": "ラン科",
+ "family_en": "Orchidaceae",
  "genus": "Dialaeliocattleya 属（人工属）",
+ "genus_en": "Genus Dialaeliocattleya (artificial hybrid genus)",
  "origin_region": "園芸交配種（親の属は中南米原産）",
+ "origin_region_en": "Horticultural hybrid (parent genera native to Central and South America)",
  "acquired": "2026-01-11",
  "location": "リビングで観賞中",
+ "location_en": "On display in the living room",
  "pot": "プラ鉢 3号",
+ "pot_en": "Plastic pot size 3",
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
   "text": "カトレアの仲間に、中米の小型ラン（旧ディアクリウム属）を掛け合わせて生まれた交配種。株は小ぶりで、淡い桃色の花びらと、白い唇弁の奥の黄色が上品に映える。この株は2026年1月に迎えた直後に咲き、11月にふたたび3輪を咲かせた。12月に入っても2輪が咲き、別の新芽の先にはつぼみが控えている。鉢のまわりに白い根がたくさん伸びているのは、よく育っているしるしである。",
+  "text_en": "A hybrid made by crossing the Cattleya alliance with a small Central American orchid (formerly the genus Diacrium). The plant is compact, and its pale pink petals and the yellow deep inside the white lip look elegant. This plant flowered right after it was acquired in January 2026 and bloomed again with 3 flowers in November. Two flowers are still open in December, and buds are waiting at the tip of another new shoot. The many white roots growing around the pot are a sign that it is growing well.",
   "trivia": [
    "ラン科は花を咲かせる植物のなかで最大級の科で、約2万8千種が知られる。野生のランだけで、鳥類の種数のおよそ2倍半にあたる。",
    "カトレアの名は、19世紀の英国の園芸家ウィリアム・カトレイにちなむ。彼の温室で咲いた株をもとに属が名づけられた。",
    "根の白い部分は「ベラメン」と呼ばれるスポンジ状の層。雨や霧をすばやく吸い込み、ぬれると緑色に透ける。"
+  ],
+  "trivia_en": [
+   "The orchid family is among the largest families of flowering plants, with about 28,000 known species. Wild orchids alone number about two and a half times the number of bird species.",
+   "The name Cattleya honours William Cattley, a 19th-century English horticulturist. The genus was named from a plant that flowered in his greenhouse.",
+   "The white part of the roots is a spongy layer called velamen. It quickly absorbs rain and mist and turns translucent green when wet."
   ]
  },
  "current_status": {
   "origin": "observed",
   "date": "2026-12-03",
-  "text": "2輪開花（淡いピンク）、ほかの新芽の先につぼみ　白い根が多数、鉢の外まで伸びる"
+  "text": "2輪開花（淡いピンク）、ほかの新芽の先につぼみ　白い根が多数、鉢の外まで伸びる",
+  "text_en": "2 flowers open (pale pink); buds at the tips of other new shoots. Many white roots, growing out of the pot"
  },
  "flowering": {
   "origin": "observed",
   "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "about_en": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered.",
   "bloom_recorded": true,
   "current_state_last_45_days": {
    "state": "blooming",
@@ -37,47 +52,56 @@
    {
     "date": "2026-01-14",
     "detected": "blooming",
-    "note": "開花"
+    "note": "開花",
+    "note_en": "Flowering"
    },
    {
     "date": "2026-02-09",
     "detected": "blooming",
-    "note": "満開キープ"
+    "note": "満開キープ",
+    "note_en": "Full bloom continues"
    },
    {
     "date": "2026-02-13",
     "detected": "ended",
-    "note": "花終了　花芽を切る"
+    "note": "花終了　花芽を切る",
+    "note_en": "Flowering over; flower spike cut"
    },
    {
     "date": "2026-09-26",
     "detected": "bud_or_spike",
-    "note": "シースの中の花芽を確認"
+    "note": "シースの中の花芽を確認",
+    "note_en": "Flower bud seen inside the sheath"
    },
    {
     "date": "2026-10-27",
     "detected": "bud_or_spike",
-    "note": "花芽確認　5cm"
+    "note": "花芽確認　5cm",
+    "note_en": "Flower bud seen, 5 cm"
    },
    {
     "date": "2026-11-02",
     "detected": "bud_or_spike",
-    "note": "茎の先から花茎2〜3本が伸び、先端の蕾の塊は緑色で張りあり（10/27の花芽5cmから伸長）　別の茎の頂部に赤褐色の新しいシース（または新葉）1つ　白い気根が鉢の周囲に多数伸び根は良好"
+    "note": "茎の先から花茎2〜3本が伸び、先端の蕾の塊は緑色で張りあり（10/27の花芽5cmから伸長）　別の茎の頂部に赤褐色の新しいシース（または新葉）1つ　白い気根が鉢の周囲に多数伸び根は良好",
+    "note_en": "2–3 flower stems extend from the stem tip; the clusters of buds at the tips are green and firm (extended from the 5 cm flower bud of 10/27). One new reddish-brown sheath (or new leaf) at the top of another stem. Many white aerial roots extend around the pot; roots good"
    },
    {
     "date": "2026-11-11",
     "detected": "blooming",
-    "note": "3輪中2輪開花中　花は淡い桃色で唇弁は白く喉が黄色　別の茎の頂部に緑色で先端が紫色のつぼみ1つ　葉は緑色で張りあり　白い気根が鉢の周囲に多数伸びている　リビングで観賞中"
+    "note": "3輪中2輪開花中　花は淡い桃色で唇弁は白く喉が黄色　別の茎の頂部に緑色で先端が紫色のつぼみ1つ　葉は緑色で張りあり　白い気根が鉢の周囲に多数伸びている　リビングで観賞中",
+    "note_en": "2 of 3 flowers open. Flowers pale pink, lip white with a yellow throat. At the top of another stem, 1 green bud with a purple tip. Leaves green and firm. Many white aerial roots extend around the pot. On display in the living room"
    },
    {
     "date": "2026-11-17",
     "detected": "blooming",
-    "note": "3輪中3輪開花中"
+    "note": "3輪中3輪開花中",
+    "note_en": "3 of 3 flowers open"
    },
    {
     "date": "2026-12-03",
     "detected": "blooming",
-    "note": "2輪開花（淡いピンク）、ほかの新芽の先につぼみ　白い根が多数、鉢の外まで伸びる"
+    "note": "2輪開花（淡いピンク）、ほかの新芽の先につぼみ　白い根が多数、鉢の外まで伸びる",
+    "note_en": "2 flowers open (pale pink); buds at the tips of other new shoots. Many white roots, growing out of the pot"
    }
   ]
  },
@@ -85,96 +109,132 @@
   "origin": "observed",
   "license_of_notes": "CC-BY-SA-4.0",
   "note": "農薬・資材の名前が出てくる記録は、栽培者が使った事実の記録で、使い方を勧めるものではない。使うときは製品のラベルの適用と使用方法に従うこと。 Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "note_en": "Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
   "events": [
    {
     "date": "2026-01-11",
     "type": "迎え入れ",
+    "type_en": "Acquisition",
     "note": ""
    },
    {
     "date": "2026-01-14",
     "type": "観察",
-    "note": "開花"
+    "type_en": "Observation",
+    "note": "開花",
+    "note_en": "Flowering"
    },
    {
     "date": "2026-01-19",
     "type": "展示",
-    "note": "展示先での展示のため移動・展示（1/26まで）"
+    "type_en": "Display",
+    "note": "展示先での展示のため移動・展示（1/26まで）",
+    "note_en": "Moved to and displayed at the display site (until 1/26)"
    },
    {
     "date": "2026-02-09",
     "type": "観察",
-    "note": "満開キープ"
+    "type_en": "Observation",
+    "note": "満開キープ",
+    "note_en": "Full bloom continues"
    },
    {
     "date": "2026-02-13",
     "type": "観察",
-    "note": "花終了　花芽を切る"
+    "type_en": "Observation",
+    "note": "花終了　花芽を切る",
+    "note_en": "Flowering over; flower spike cut"
    },
    {
     "date": "2026-03-21",
     "type": "観察",
-    "note": "新芽成長中"
+    "type_en": "Observation",
+    "note": "新芽成長中",
+    "note_en": "New shoot growing"
    },
    {
     "date": "2026-04-15",
     "type": "観察",
-    "note": "新芽2cm"
+    "type_en": "Observation",
+    "note": "新芽2cm",
+    "note_en": "New shoot, 2 cm"
    },
    {
     "date": "2026-04-17",
     "type": "観察",
-    "note": "新芽1つ確認　1.5cm"
+    "type_en": "Observation",
+    "note": "新芽1つ確認　1.5cm",
+    "note_en": "1 new shoot seen, 1.5 cm"
    },
    {
     "date": "2026-05-07",
     "type": "観察",
-    "note": "新芽、葉が展開　5cm"
+    "type_en": "Observation",
+    "note": "新芽、葉が展開　5cm",
+    "note_en": "New shoot; leaves unfolding, 5 cm"
    },
    {
     "date": "2026-05-28",
     "type": "観察",
-    "note": "根張りが強い　新芽9cm　新根確認"
+    "type_en": "Observation",
+    "note": "根張りが強い　新芽9cm　新根確認",
+    "note_en": "Strong root system; new shoot 9 cm; new roots seen"
    },
    {
     "date": "2026-05-28",
     "type": "剪定",
-    "note": "古い根を除去"
+    "type_en": "Pruning",
+    "note": "古い根を除去",
+    "note_en": "Old roots removed"
    },
    {
     "date": "2026-07-15",
     "type": "剪定",
-    "note": "雑草の除去　枯根の除去　薄皮の除去"
+    "type_en": "Pruning",
+    "note": "雑草の除去　枯根の除去　薄皮の除去",
+    "note_en": "Weeds removed; dead roots removed; thin outer skin removed"
    },
    {
     "date": "2026-09-26",
     "type": "観察",
-    "note": "シースの中の花芽を確認"
+    "type_en": "Observation",
+    "note": "シースの中の花芽を確認",
+    "note_en": "Flower bud seen inside the sheath"
    },
    {
     "date": "2026-10-27",
     "type": "観察",
-    "note": "花芽確認　5cm"
+    "type_en": "Observation",
+    "note": "花芽確認　5cm",
+    "note_en": "Flower bud seen, 5 cm"
    },
    {
     "date": "2026-11-02",
     "type": "観察",
-    "note": "茎の先から花茎2〜3本が伸び、先端の蕾の塊は緑色で張りあり（10/27の花芽5cmから伸長）　別の茎の頂部に赤褐色の新しいシース（または新葉）1つ　白い気根が鉢の周囲に多数伸び根は良好"
+    "type_en": "Observation",
+    "note": "茎の先から花茎2〜3本が伸び、先端の蕾の塊は緑色で張りあり（10/27の花芽5cmから伸長）　別の茎の頂部に赤褐色の新しいシース（または新葉）1つ　白い気根が鉢の周囲に多数伸び根は良好",
+    "note_en": "2–3 flower stems extend from the stem tip; the clusters of buds at the tips are green and firm (extended from the 5 cm flower bud of 10/27). One new reddish-brown sheath (or new leaf) at the top of another stem. Many white aerial roots extend around the pot; roots good"
    },
    {
     "date": "2026-11-11",
     "type": "観察",
-    "note": "3輪中2輪開花中　花は淡い桃色で唇弁は白く喉が黄色　別の茎の頂部に緑色で先端が紫色のつぼみ1つ　葉は緑色で張りあり　白い気根が鉢の周囲に多数伸びている　リビングで観賞中"
+    "type_en": "Observation",
+    "note": "3輪中2輪開花中　花は淡い桃色で唇弁は白く喉が黄色　別の茎の頂部に緑色で先端が紫色のつぼみ1つ　葉は緑色で張りあり　白い気根が鉢の周囲に多数伸びている　リビングで観賞中",
+    "note_en": "2 of 3 flowers open. Flowers pale pink, lip white with a yellow throat. At the top of another stem, 1 green bud with a purple tip. Leaves green and firm. Many white aerial roots extend around the pot. On display in the living room"
    },
    {
     "date": "2026-11-17",
     "type": "観察",
-    "note": "3輪中3輪開花中"
+    "type_en": "Observation",
+    "note": "3輪中3輪開花中",
+    "note_en": "3 of 3 flowers open"
    },
    {
     "date": "2026-12-03",
     "type": "観察",
-    "note": "2輪開花（淡いピンク）、ほかの新芽の先につぼみ　白い根が多数、鉢の外まで伸びる"
+    "type_en": "Observation",
+    "note": "2輪開花（淡いピンク）、ほかの新芽の先につぼみ　白い根が多数、鉢の外まで伸びる",
+    "note_en": "2 flowers open (pale pink); buds at the tips of other new shoots. Many white roots, growing out of the pot"
    }
   ]
  },
@@ -419,6 +479,7 @@
    }
   ],
   "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
+  "note_en": "basis: individual = watering recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\") expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "count_30d": 21,
   "mean_interval_days_30d": 1.4,
   "last": "2026-12-11"
@@ -432,49 +493,56 @@
      "b": "2026-06-05",
      "n": 22,
      "r": 24,
-     "t": "ハイポネックス 3000倍"
+     "t": "ハイポネックス 3000倍",
+     "t_en": "Hyponex 1:3000"
     },
     {
      "a": "2026-05-16",
      "b": "2026-05-16",
      "n": 1,
      "r": 1,
-     "t": "ハイポネックス 2000倍"
+     "t": "ハイポネックス 2000倍",
+     "t_en": "Hyponex 1:2000"
     },
     {
      "a": "2026-06-09",
      "b": "2026-06-09",
      "n": 1,
      "r": 1,
-     "t": "ガビオタ 6000倍＋HB-101 60000倍"
+     "t": "ガビオタ 6000倍＋HB-101 60000倍",
+     "t_en": "Gaviota 1:6000 + HB-101 1:60000"
     },
     {
      "a": "2026-06-10",
      "b": "2026-06-14",
      "n": 2,
      "r": 2,
-     "t": "ガビオタ 2000倍＋HB-101 5000倍"
+     "t": "ガビオタ 2000倍＋HB-101 5000倍",
+     "t_en": "Gaviota 1:2000 + HB-101 1:5000"
     },
     {
      "a": "2026-06-12",
      "b": "2026-06-13",
      "n": 2,
      "r": 2,
-     "t": "ガビオタneo 4000倍"
+     "t": "ガビオタneo 4000倍",
+     "t_en": "Gaviota neo 1:4000"
     },
     {
      "a": "2026-09-26",
      "b": "2026-10-05",
      "n": 10,
      "r": 10,
-     "t": "ガビオタ 4000倍＋HB-101 10000倍"
+     "t": "ガビオタ 4000倍＋HB-101 10000倍",
+     "t_en": "Gaviota 1:4000 + HB-101 1:10000"
     },
     {
      "a": "2026-10-07",
      "b": "2026-10-16",
      "n": 7,
      "r": 7,
-     "t": "ガビオタ 5000倍＋HB-101 10000倍"
+     "t": "ガビオタ 5000倍＋HB-101 10000倍",
+     "t_en": "Gaviota 1:5000 + HB-101 1:10000"
     },
     {
      "a": "2026-10-17",
@@ -482,8 +550,13 @@
      "n": 18,
      "r": 18,
      "t": "ガビオタ 5000倍＋硫酸マグネシウム 16666倍＋HB-101 10000倍",
+     "t_en": "Gaviota 1:5000 + magnesium sulfate 1:16666 + HB-101 1:10000",
      "h": [
       "霧吹き",
+      ""
+     ],
+     "h_en": [
+      "Misting",
       ""
      ]
     },
@@ -493,8 +566,13 @@
      "n": 2,
      "r": 2,
      "t": "OATハウスA処方 0.4倍濃度",
+     "t_en": "OAT House A formula, 0.4× strength",
      "h": [
       "霧吹き",
+      ""
+     ],
+     "h_en": [
+      "Misting",
       ""
      ],
      "ec": [
@@ -509,6 +587,7 @@
      "n": 1,
      "r": 1,
      "t": "OATハウスA処方 0.4単位",
+     "t_en": "OAT House A formula, 0.4 units",
      "ec": [
       1087,
       1087
@@ -528,12 +607,14 @@
     "2026-05-19",
     1
    ],
-   "rule": "3回に1回"
+   "rule": "3回に1回",
+   "rule_en": "Every 3rd watering"
   }
  },
  "light": {
   "origin": "derived",
   "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "method_en": "Daily light integral (DLI) estimated per location from measurements with the DANOPLUS light meter. Rank A/B/C indicates how firm the basis is",
   "unit": "mol/m2/day",
   "daily": [
    {
@@ -563,7 +644,9 @@
  "purchase": {
   "origin": "observed",
   "source": "店40",
-  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
+  "source_en": "Shop 40",
+  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined.",
+  "note_en": "Purchase source as a code (店01…, 'Shop 01…'); the mapping to real shops is not published. own_propagation = own propagation, gift = gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
  },
  "photos": [
   {
@@ -764,11 +847,24 @@
   }
  ],
  "photos_note": "写真の背景のグレーシートは、ホワイトバランスを補正するための基準として意図的に写している。金属製の直尺（金尺）が写っている写真は、株の大きさの目安として置いたもの（写真の解像度によっては目盛りを読めないことがある）。写真は撮影情報（EXIF）を付けずに保存している。 The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
+ "photos_note_en": "The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
  "credit": {
   "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-12 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
   "author": "寧樹庵 (Yasukian)",
+  "author_en": "Yasukian (寧樹庵)",
   "license_numeric_data": "CC-BY-4.0",
   "license_text_and_photos": "CC-BY-SA-4.0",
-  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors."
+  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors.",
+  "disclaimer_en": "We take great care to keep the data accurate, but the records and computed values may contain errors."
+ },
+ "translation": {
+  "original_language": "ja",
+  "authoritative": "ja",
+  "fields": "Every Japanese text field k has an English translation in k_en (a list for lists). / 日本語の欄 k の英訳は k_en。",
+  "origin": "ai_translated",
+  "translator": "Claude (Anthropic), translated once and stored; reviewed terms are in the glossary",
+  "note": "English text is a machine translation of the grower's Japanese records and texts. The Japanese original is authoritative; when in doubt, read it. Numbers, dates and measured values are not translated and are identical. 英訳は AI による翻訳。原文（日本語）が正。数値・日付・実測値は訳していない。",
+  "glossary": "https://yasukian.github.io/hitohachi-zukan/glossary.json"
  }
 }

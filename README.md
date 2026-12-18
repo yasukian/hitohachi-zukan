@@ -12,6 +12,11 @@ and a read-only MCP server for AI agents.
 | `observed` | 栽培者の観察・作業の記録（灌水、植替え、開花） / grower's own record |
 | `derived` | 実測からの計算値（DANOPLUS 照度計からの DLI 推定など） / computed from measurements |
 | `ai_written` | Claude が書いた紹介文・豆知識 / text written by Claude |
+| `ai_translated` | Claude による英訳（`*_en` の欄。原文の日本語が正） / English translation by Claude (fields ending in `_en`; the Japanese original is authoritative) |
+
+## 言語 / Languages
+記録の原文は日本語です。日本語の欄 `k` には英訳 `k_en` を並べています（Claude が訳して保存したもの。原文が正）。専門用語の対訳表は `data/glossary.csv`。
+The records are in Japanese, and the Japanese is authoritative. Every Japanese text field `k` has an English translation `k_en` next to it, made once by Claude and stored with the data (`origin: ai_translated`). Specialist terms: `data/glossary.csv`. Translations live in `tools/i18n/en.json`; corrections are welcome.
 
 ## ご注意 / Note
 データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。
@@ -24,6 +29,7 @@ We take great care to keep the data accurate, but the records and computed value
 - `data/plants.csv`, `data/plants.json` — 個体の一覧 / one row per pot
 - `data/plants/<id>.json` — 1鉢の記録 / full record of one pot
 - `data/environment/` — 置き場ごとの日別の気温・湿度、基準DLI、東京の天気 / daily climate per location
+- `data/glossary.csv` — 専門用語の対訳表 / Japanese–English glossary
 - `data/datapackage.json` — [Frictionless Data Package](https://datapackage.org/)：列の意味・単位・ライセンス・来歴
 
 ## MCP サーバー / MCP server
@@ -36,6 +42,9 @@ https://hitohachi-zukan.yasukian-gardener.workers.dev/mcp
 
 Tools: `search_plants`, `get_plant`, `get_watering`, `get_environment`, `get_photos`（読むだけ・認証なし / read-only, no auth）, `send_feedback`
 
+言語: データのツールは `lang` を受け付けます。`"en"` で英訳（原文は `<欄>_ja`）、`"ja"` で日本語だけ、省くと両方。
+Language: the data tools take `lang`. `"en"` returns English in the usual fields with the Japanese original in `<field>_ja`; `"ja"` returns Japanese only; omit it to get both (`<field>` and `<field>_en`).
+
 ## 出典とライセンス / Citation & license
 寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), https://doi.org/10.5281/zenodo.24967475 — 使うときは出典を示してください。 Please cite when you use it.
 
@@ -44,7 +53,7 @@ Tools: `search_plants`, `get_plant`, `get_watering`, `get_environment`, `get_pho
 | 対象 / Scope | ライセンス / License |
 | --- | --- |
 | 数値データ（温湿度・DLI・灌水日・重さなどの値、表の項目） / numeric data | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 文章（紹介文・生育記録の文）と写真 / texts and photos | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| 文章（紹介文・生育記録の文とその英訳、対訳表）と写真 / texts (incl. translations and glossary) and photos | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | コード（`mcp/`） / code | MIT |
 
 ## フィードバック / Feedback

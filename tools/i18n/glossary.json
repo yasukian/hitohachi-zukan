@@ -1,0 +1,526 @@
+{
+ "about": "Glossary of specialist terms used in the English translations of Hitohachi Zukan. The Japanese original is authoritative; English text is machine-assisted (ai_translated). 図鑑の英訳で使った専門用語の対訳表。日本語の原文が正。",
+ "license": "CC-BY-SA-4.0",
+ "terms": [
+  {
+   "ja": "水苔",
+   "en": "sphagnum moss",
+   "note": "Dried Sphagnum moss used as a potting medium for orchids. NZ 3A = a New Zealand grade."
+  },
+  {
+   "ja": "バルブ",
+   "en": "pseudobulb",
+   "note": "The swollen, water-storing stem of many orchids."
+  },
+  {
+   "ja": "リードバルブ",
+   "en": "lead pseudobulb",
+   "note": "The newest pseudobulb, at the growing end of the rhizome."
+  },
+  {
+   "ja": "トップバルブ",
+   "en": "top pseudobulb",
+   "note": "The newest/uppermost pseudobulb (used by the grower like 'lead pseudobulb')."
+  },
+  {
+   "ja": "バックバルブ",
+   "en": "back bulb",
+   "note": "An older pseudobulb behind the lead."
+  },
+  {
+   "ja": "シース",
+   "en": "sheath",
+   "note": "The leaf-like sheath at the top of a Cattleya pseudobulb from which the flower spike emerges."
+  },
+  {
+   "ja": "花茎",
+   "en": "flower spike / flower stem",
+   "note": "The stalk that bears the flowers."
+  },
+  {
+   "ja": "花芽",
+   "en": "flower bud",
+   "note": "An undeveloped flower or inflorescence; in early stages the grower cannot always tell it from a vegetative bud, and records say so."
+  },
+  {
+   "ja": "つぼみ／蕾",
+   "en": "bud",
+   "note": "An unopened flower."
+  },
+  {
+   "ja": "高芽",
+   "en": "keiki",
+   "note": "A plantlet that forms on a stem or flower spike (Dendrobium, Phalaenopsis)."
+  },
+  {
+   "ja": "子株",
+   "en": "offshoot",
+   "note": "A small plant formed at the base of the parent."
+  },
+  {
+   "ja": "新芽",
+   "en": "new shoot",
+   "note": "A new vegetative growth."
+  },
+  {
+   "ja": "新根",
+   "en": "new root",
+   "note": "A newly emerged root."
+  },
+  {
+   "ja": "気根",
+   "en": "aerial root",
+   "note": "A root growing in the air outside the potting medium."
+  },
+  {
+   "ja": "離層",
+   "en": "abscission layer",
+   "note": "The layer that forms at a leaf base before the leaf is shed."
+  },
+  {
+   "ja": "作落ち",
+   "en": "poor flowering year (sakuochi)",
+   "note": "A growth that fails to flower or a season with markedly poorer flowering."
+  },
+  {
+   "ja": "芽動き",
+   "en": "buds are moving",
+   "note": "Visible bud activity after dormancy."
+  },
+  {
+   "ja": "ロウソク芽",
+   "en": "candle bud",
+   "note": "Elongated spring shoot of a pine."
+  },
+  {
+   "ja": "コンペイトウ芽",
+   "en": "kompeitō bud",
+   "note": "Small, knobbly cluster of buds on a pine (named after a star-shaped sugar candy)."
+  },
+  {
+   "ja": "みどり",
+   "en": "candle",
+   "note": "Spring shoot of a pine (bonsai term)."
+  },
+  {
+   "ja": "とや",
+   "en": "toya (old needles to be shed)",
+   "note": "Old pine needles that turn yellow-brown before shedding; removing them is 'toya removal'."
+  },
+  {
+   "ja": "ふるい葉 / 古葉落とし",
+   "en": "old needles shaken off / old-needle removal",
+   "note": "Removing old needles (bonsai)."
+  },
+  {
+   "ja": "芽切り",
+   "en": "candle cutting (mekiri)",
+   "note": "Cutting the new shoots of Japanese black pine in summer so the needles come out short and even."
+  },
+  {
+   "ja": "芽摘み",
+   "en": "pinching",
+   "note": "Removing the tips of new shoots."
+  },
+  {
+   "ja": "葉刈り",
+   "en": "defoliation",
+   "note": "Cutting off leaves of deciduous bonsai to get smaller leaves."
+  },
+  {
+   "ja": "葉空かし／葉すかし",
+   "en": "leaf thinning",
+   "note": "Removing or halving leaves to let in light and air."
+  },
+  {
+   "ja": "片葉落とし",
+   "en": "halving leaves",
+   "note": "Cutting each large leaf in half."
+  },
+  {
+   "ja": "徒長枝",
+   "en": "leggy shoot",
+   "note": "An over-extended, vigorous shoot."
+  },
+  {
+   "ja": "忌み枝",
+   "en": "undesirable branches (imieda)",
+   "note": "Branches that spoil a bonsai design (crossing, bar branches, etc.)."
+  },
+  {
+   "ja": "ふところ",
+   "en": "inner part (of the tree)",
+   "note": "Area near the trunk inside the crown."
+  },
+  {
+   "ja": "ひこばえ",
+   "en": "sucker",
+   "note": "Shoots from the base or roots."
+  },
+  {
+   "ja": "切り戻し",
+   "en": "cut back",
+   "note": "Shortening a shoot or branch."
+  },
+  {
+   "ja": "剪定",
+   "en": "pruning",
+   "note": ""
+  },
+  {
+   "ja": "針金",
+   "en": "wiring",
+   "note": "Shaping branches with wire."
+  },
+  {
+   "ja": "模様木",
+   "en": "informal upright (moyōgi)",
+   "note": "Bonsai style."
+  },
+  {
+   "ja": "懸崖",
+   "en": "cascade (kengai)",
+   "note": "Bonsai style."
+  },
+  {
+   "ja": "半懸崖",
+   "en": "semi-cascade",
+   "note": "Bonsai style."
+  },
+  {
+   "ja": "文人木",
+   "en": "literati (bunjingi)",
+   "note": "Bonsai style."
+  },
+  {
+   "ja": "根連なり",
+   "en": "raft (netsuranari)",
+   "note": "Bonsai style with several trunks joined by roots."
+  },
+  {
+   "ja": "流し",
+   "en": "windswept (nagashi)",
+   "note": "Bonsai style."
+  },
+  {
+   "ja": "根上がり",
+   "en": "exposed-root style (neagari)",
+   "note": "Bonsai style."
+  },
+  {
+   "ja": "寄せ植え",
+   "en": "group planting",
+   "note": ""
+  },
+  {
+   "ja": "株立ち",
+   "en": "clump style",
+   "note": ""
+  },
+  {
+   "ja": "まめ鉢",
+   "en": "mame pot",
+   "note": "A very small bonsai pot."
+  },
+  {
+   "ja": "号",
+   "en": "pot size (gō)",
+   "note": "Japanese pot size: 1 gō ≈ 3 cm (one sun) in top diameter; 'size 3' ≈ 9 cm."
+  },
+  {
+   "ja": "素焼鉢",
+   "en": "terracotta pot",
+   "note": "Unglazed, low-fired clay pot."
+  },
+  {
+   "ja": "駄温鉢",
+   "en": "earthenware (datō) pot",
+   "note": "Japanese semi-glazed earthenware pot."
+  },
+  {
+   "ja": "化粧鉢",
+   "en": "glazed display pot",
+   "note": "Ornamental bonsai pot."
+  },
+  {
+   "ja": "泥鉢",
+   "en": "unglazed clay pot",
+   "note": ""
+  },
+  {
+   "ja": "平鉢",
+   "en": "shallow pot",
+   "note": ""
+  },
+  {
+   "ja": "長鉢",
+   "en": "tall pot",
+   "note": ""
+  },
+  {
+   "ja": "プレステラ",
+   "en": "Prestera",
+   "note": "A brand of plastic slit pot."
+  },
+  {
+   "ja": "ガーデンタワー",
+   "en": "Garden Tower",
+   "note": "A product inserted at the pot bottom for drainage and aeration."
+  },
+  {
+   "ja": "立体底網",
+   "en": "3D bottom mesh",
+   "note": "A raised mesh put at the pot bottom."
+  },
+  {
+   "ja": "鉢底用土",
+   "en": "bottom-layer substrate",
+   "note": "Coarse substrate placed at the bottom of the pot."
+  },
+  {
+   "ja": "雑木用土",
+   "en": "deciduous-tree mix",
+   "note": "Substrate mix for deciduous bonsai."
+  },
+  {
+   "ja": "松柏用土",
+   "en": "conifer substrate",
+   "note": "Substrate mix for pines and junipers."
+  },
+  {
+   "ja": "山野草用土",
+   "en": "wild-plant substrate",
+   "note": "Substrate mix for Japanese wild plants."
+  },
+  {
+   "ja": "赤玉土",
+   "en": "akadama",
+   "note": "Granular Japanese clay soil; 'fired akadama' is kiln-fired."
+  },
+  {
+   "ja": "鹿沼土",
+   "en": "kanuma",
+   "note": "Granular, acidic pumice soil from Kanuma."
+  },
+  {
+   "ja": "日向土／ひゅうが土",
+   "en": "Hyuga pumice",
+   "note": "Pumice from Miyazaki."
+  },
+  {
+   "ja": "桐生砂",
+   "en": "Kiryu sand",
+   "note": "Weathered granitic sand from Kiryu."
+  },
+  {
+   "ja": "苦土石灰",
+   "en": "magnesium lime",
+   "note": "Dolomitic lime."
+  },
+  {
+   "ja": "骨粉",
+   "en": "bone meal",
+   "note": ""
+  },
+  {
+   "ja": "苔玉",
+   "en": "moss ball (kokedama)",
+   "note": "Root ball wrapped in moss, often hung."
+  },
+  {
+   "ja": "板付け",
+   "en": "mounted",
+   "note": "Grown on a cork or wooden plaque without a pot."
+  },
+  {
+   "ja": "腰水",
+   "en": "standing in a water tray",
+   "note": "Pot standing in shallow water."
+  },
+  {
+   "ja": "どぼづけ",
+   "en": "immersion (pot dunked)",
+   "note": "Watering by dunking the whole pot."
+  },
+  {
+   "ja": "ムロ",
+   "en": "muro (winter protection frame)",
+   "note": "A frame or box to protect plants in winter."
+  },
+  {
+   "ja": "単位（液肥）",
+   "en": "units of standard strength",
+   "note": "Liquid-fertilizer strength relative to the standard recipe: 0.2 units = 1/5 of standard strength."
+  },
+  {
+   "ja": "○倍（希釈）",
+   "en": "1:○ dilution",
+   "note": "e.g. 1000倍 = diluted 1:1000."
+  },
+  {
+   "ja": "OATハウスA処方",
+   "en": "OAT House A formula",
+   "note": "A two-part hydroponic nutrient recipe (OAT Agrio)."
+  },
+  {
+   "ja": "灌水",
+   "en": "watering",
+   "note": ""
+  },
+  {
+   "ja": "施肥",
+   "en": "fertilizing",
+   "note": ""
+  },
+  {
+   "ja": "置き肥",
+   "en": "solid fertilizer placed on the surface",
+   "note": ""
+  },
+  {
+   "ja": "植替え",
+   "en": "repotting",
+   "note": ""
+  },
+  {
+   "ja": "根剪定（弱・中・強）",
+   "en": "root pruning (light / medium / hard)",
+   "note": ""
+  },
+  {
+   "ja": "根洗",
+   "en": "roots washed",
+   "note": "Old substrate washed off the roots."
+  },
+  {
+   "ja": "迎え入れ",
+   "en": "acquisition",
+   "note": "The day the plant joined the collection."
+  },
+  {
+   "ja": "展示先",
+   "en": "display site",
+   "note": "A place away from home where plants are displayed for a period."
+  },
+  {
+   "ja": "室内管理",
+   "en": "kept indoors",
+   "note": ""
+  },
+  {
+   "ja": "紅葉",
+   "en": "autumn colour",
+   "note": ""
+  },
+  {
+   "ja": "黄葉",
+   "en": "yellow autumn foliage",
+   "note": ""
+  },
+  {
+   "ja": "着果／結実",
+   "en": "fruit set",
+   "note": ""
+  },
+  {
+   "ja": "雌株／雄株",
+   "en": "female plant / male plant",
+   "note": ""
+  },
+  {
+   "ja": "実生",
+   "en": "seedling",
+   "note": "Grown from seed."
+  },
+  {
+   "ja": "挿し木",
+   "en": "cutting",
+   "note": ""
+  },
+  {
+   "ja": "接ぎ木",
+   "en": "grafted",
+   "note": ""
+  },
+  {
+   "ja": "八房",
+   "en": "dwarf (yatsubusa)",
+   "note": "Dwarf cultivar with dense small leaves and buds."
+  },
+  {
+   "ja": "斑入り",
+   "en": "variegated",
+   "note": ""
+  },
+  {
+   "ja": "人工属",
+   "en": "artificial hybrid genus (nothogenus)",
+   "note": ""
+  },
+  {
+   "ja": "交配種",
+   "en": "hybrid",
+   "note": ""
+  },
+  {
+   "ja": "原種",
+   "en": "species",
+   "note": "A wild species (not a hybrid)."
+  },
+  {
+   "ja": "和ラン／東洋ラン",
+   "en": "Japanese orchids / oriental orchids",
+   "note": ""
+  },
+  {
+   "ja": "洋ラン",
+   "en": "tropical orchids",
+   "note": "Orchids of foreign (mostly tropical) origin as grown in Japan."
+  },
+  {
+   "ja": "山野草",
+   "en": "wild plants (sansōsō)",
+   "note": "Japanese wild and alpine plants grown in pots."
+  },
+  {
+   "ja": "雑木",
+   "en": "deciduous trees (zōki)",
+   "note": "Deciduous and flowering trees grown as bonsai."
+  },
+  {
+   "ja": "松柏",
+   "en": "conifers (shōhaku)",
+   "note": "Pines, junipers and other conifers grown as bonsai."
+  },
+  {
+   "ja": "ハダニ",
+   "en": "spider mites",
+   "note": ""
+  },
+  {
+   "ja": "藍藻",
+   "en": "cyanobacteria (blue-green algae)",
+   "note": ""
+  },
+  {
+   "ja": "トップジンMペースト",
+   "en": "Topsin M paste",
+   "note": "A fungicidal wound paste (thiophanate-methyl)."
+  },
+  {
+   "ja": "PPFD",
+   "en": "PPFD",
+   "note": "Photosynthetic photon flux density, µmol/m²/s."
+  },
+  {
+   "ja": "DLI",
+   "en": "DLI (daily light integral)",
+   "note": "mol/m²/day."
+  },
+  {
+   "ja": "店NN",
+   "en": "Shop NN",
+   "note": "Anonymised code of the purchase source."
+  }
+ ]
+}

@@ -2,24 +2,30 @@
  "name": "hitohachi-zukan",
  "id": "https://doi.org/10.5281/zenodo.24967475",
  "title": "ひと鉢図鑑 Hitohachi Zukan — orchid & bonsai growing records",
+ "title_en": "Hitohachi Zukan (One-Pot Encyclopedia) — orchid & bonsai growing records",
  "version": "2026-12-12",
  "description": "東京の個人宅で育てているラン・盆栽約500鉢の実測・実記録データ。灌水・施肥・植替え・開花の記録、置き場ごとの温湿度、推定DLI。 Real-world records (not AI-generated) of ~500 potted orchids and bonsai grown at a home in Tokyo: watering, fertilizer, repotting, flowering, daily temperature/humidity per location and estimated daily light integral. Introductory texts marked ai_written were written by Claude. データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors. 農薬・資材の名前が出てくる記録は、栽培者が使った事実の記録で、使い方を勧めるものではない。使うときは製品のラベルの適用と使用方法に従うこと。 Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them. 写真の背景のグレーシートは、ホワイトバランスを補正するための基準として意図的に写している。金属製の直尺（金尺）が写っている写真は、株の大きさの目安として置いたもの（写真の解像度によっては目盛りを読めないことがある）。写真は撮影情報（EXIF）を付けずに保存している。 The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
+ "description_en": "Real-world records (not AI-generated) of ~500 potted orchids and bonsai grown at a home in Tokyo: watering, fertilizer, repotting, flowering, daily temperature/humidity per location and estimated daily light integral. Introductory texts marked ai_written were written by Claude. We take great care to keep the data accurate, but the records and computed values may contain errors. Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them. The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
  "licenses": [
   {
    "name": "CC-BY-4.0",
    "path": "https://creativecommons.org/licenses/by/4.0/",
-   "title": "Creative Commons Attribution 4.0 (numeric data / 数値データ)"
+   "title": "Creative Commons Attribution 4.0 (numeric data / 数値データ)",
+   "title_en": "Creative Commons Attribution 4.0 (numeric data)"
   },
   {
    "name": "CC-BY-SA-4.0",
    "path": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "title": "Creative Commons Attribution-ShareAlike 4.0 (texts and photos / 文章・写真)"
+   "title": "Creative Commons Attribution-ShareAlike 4.0 (texts and photos / 文章・写真)",
+   "title_en": "Creative Commons Attribution-ShareAlike 4.0 (texts and photos)"
   }
  ],
  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors.",
+ "disclaimer_en": "We take great care to keep the data accurate, but the records and computed values may contain errors.",
  "contributors": [
   {
    "title": "寧樹庵 (Yasukian)",
+   "title_en": "Yasukian (寧樹庵)",
    "role": "author"
   }
  ],
@@ -35,22 +41,45 @@
   "ラン",
   "盆栽"
  ],
- "created": "2026-12-12",
+ "keywords_en": [
+  "orchid",
+  "bonsai",
+  "cyber-physical system",
+  "plant cultivation",
+  "watering",
+  "DLI",
+  "temperature",
+  "humidity",
+  "Orchids",
+  "Bonsai"
+ ],
  "citation": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+ "citation_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-12 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
  "provenance": {
   "origin_values": {
    "measured": "計器の実測",
+   "measured_en": "Instrument measurement",
    "observed": "本人の観察・作業の記録",
+   "observed_en": "Grower's own observations and work records",
    "derived": "実測からの計算値",
-   "ai_written": "Claude が書いた文"
+   "derived_en": "Value calculated from measurements",
+   "ai_written": "Claude が書いた文",
+   "ai_written_en": "Text written by Claude"
   },
   "instruments": [
    "SwitchBot 温湿度計（置き場ごと）",
    "DANOPLUS 照度計（DLI 推定の元）",
    "電子はかり（鉢の重さ）"
   ],
+  "instruments_en": [
+   "SwitchBot thermo-hygrometer (one per location)",
+   "DANOPLUS light meter (basis for DLI estimates)",
+   "Digital scale (pot weight)"
+  ],
   "weather": "気象庁 東京の天気概況",
-  "process": "記録Excel（正本）→ 図鑑の作り直しの道具（build2.py・env.py）→ 本スクリプトで公開用に書き出し"
+  "weather_en": "Japan Meteorological Agency: Tokyo weather summary",
+  "process": "記録Excel（正本）→ 図鑑の作り直しの道具（build2.py・env.py）→ 本スクリプトで公開用に書き出し",
+  "process_en": "Record Excel workbook (master) → the zukan rebuild tools (build2.py, env.py) → exported for publication by this script"
  },
  "resources": [
   {
@@ -64,6 +93,7 @@
     }
    ],
    "description": "個体の一覧 / list of plants (one row per pot)",
+   "description_en": "List of plants (one row per pot)",
    "schema": {
     "fields": [
      {
@@ -77,6 +107,11 @@
       "description": "name"
      },
      {
+      "name": "name_en",
+      "type": "string",
+      "description": "English translation of name (origin: ai_translated; the Japanese column name is authoritative)"
+     },
+     {
       "name": "scientific_name",
       "type": "string",
       "description": "scientific_name"
@@ -87,9 +122,19 @@
       "description": "category"
      },
      {
+      "name": "category_en",
+      "type": "string",
+      "description": "English translation of category (origin: ai_translated; the Japanese column category is authoritative)"
+     },
+     {
       "name": "kind",
       "type": "string",
       "description": "kind"
+     },
+     {
+      "name": "kind_en",
+      "type": "string",
+      "description": "English translation of kind (origin: ai_translated; the Japanese column kind is authoritative)"
      },
      {
       "name": "family",
@@ -97,9 +142,19 @@
       "description": "family"
      },
      {
+      "name": "family_en",
+      "type": "string",
+      "description": "English translation of family (origin: ai_translated; the Japanese column family is authoritative)"
+     },
+     {
       "name": "genus",
       "type": "string",
       "description": "genus"
+     },
+     {
+      "name": "genus_en",
+      "type": "string",
+      "description": "English translation of genus (origin: ai_translated; the Japanese column genus is authoritative)"
      },
      {
       "name": "acquired",
@@ -112,14 +167,29 @@
       "description": "location"
      },
      {
+      "name": "location_en",
+      "type": "string",
+      "description": "English translation of location (origin: ai_translated; the Japanese column location is authoritative)"
+     },
+     {
       "name": "pot",
       "type": "string",
       "description": "pot"
      },
      {
+      "name": "pot_en",
+      "type": "string",
+      "description": "English translation of pot (origin: ai_translated; the Japanese column pot is authoritative)"
+     },
+     {
       "name": "substrate",
       "type": "string",
       "description": "substrate"
+     },
+     {
+      "name": "substrate_en",
+      "type": "string",
+      "description": "English translation of substrate (origin: ai_translated; the Japanese column substrate is authoritative)"
      },
      {
       "name": "watering_count_30d",
@@ -140,10 +210,15 @@
       "name": "purchase_source",
       "type": "string",
       "description": "purchase_source"
+     },
+     {
+      "name": "purchase_source_en",
+      "type": "string",
+      "description": "English translation of purchase_source (origin: ai_translated; the Japanese column purchase_source is authoritative)"
      }
     ]
    },
-   "hash": "sha256:da5b66520730209784db7a8fe1405f166a0c9fdf743ebd0a7b947f4c5e916555"
+   "hash": "sha256:ab5b552ffbfcb1afd8bc57c1785c13f12764b7f33ff1a29de1e90b57c8319902"
   },
   {
    "name": "reference-dli-weather",
@@ -151,12 +226,13 @@
    "format": "csv",
    "origin": "derived",
    "description": "基準の日DLI（DANOPLUS の実測から推定）と気象庁の東京の天気概況",
+   "description_en": "Reference daily DLI (estimated from DANOPLUS measurements) and the Japan Meteorological Agency's Tokyo weather summary",
    "licenses": [
     {
      "name": "CC-BY-4.0"
     }
    ],
-   "hash": "sha256:e7dd3cd3a3dbc68c18e17a27fbec089054c59f75d9ff323b35483516f7f21067"
+   "hash": "sha256:2f0d2894b768de11b26e24650c6c38ed267a828f5a094d9a6ee91d2fec7d1da6"
   },
   {
    "name": "environment-a",
@@ -164,7 +240,9 @@
    "format": "csv",
    "origin": "measured",
    "description": "室内のラン棚（床の上） の日別の気温・湿度（SwitchBot 温湿度計の記録を日ごとに集計） / daily temperature & humidity",
+   "description_en": "Daily temperature & humidity on the indoor orchid rack (on the floor) (SwitchBot thermo-hygrometer logs aggregated per day)",
    "instrument": "SwitchBot 温湿度計",
+   "instrument_en": "SwitchBot thermo-hygrometer",
    "licenses": [
     {
      "name": "CC-BY-4.0"
@@ -175,60 +253,70 @@
      {
       "name": "date",
       "type": "date",
-      "description": "日付 (JST)"
+      "description": "日付 (JST)",
+      "description_en": "Date (JST)"
      },
      {
       "name": "t_min_c",
       "type": "number",
       "description": "日最低気温",
+      "description_en": "Daily minimum temperature",
       "unit": "°C"
      },
      {
       "name": "t_max_c",
       "type": "number",
       "description": "日最高気温",
+      "description_en": "Daily maximum temperature",
       "unit": "°C"
      },
      {
       "name": "t_mean_c",
       "type": "number",
       "description": "日平均気温",
+      "description_en": "Daily mean temperature",
       "unit": "°C"
      },
      {
       "name": "rh_min_pct",
       "type": "integer",
       "description": "日最低湿度",
+      "description_en": "Daily minimum humidity",
       "unit": "%"
      },
      {
       "name": "rh_max_pct",
       "type": "integer",
       "description": "日最高湿度",
+      "description_en": "Daily maximum humidity",
       "unit": "%"
      },
      {
       "name": "rh_mean_pct",
       "type": "integer",
       "description": "日平均湿度",
+      "description_en": "Daily mean humidity",
       "unit": "%"
      },
      {
       "name": "t_day_mean_c",
       "type": "number",
       "description": "6〜18時の平均気温",
+      "description_en": "Mean temperature 6:00–18:00",
       "unit": "°C"
      },
      {
       "name": "t_night_mean_c",
       "type": "number",
       "description": "18〜6時の平均気温",
+      "description_en": "Mean temperature 18:00–6:00",
       "unit": "°C"
      },
      {
       "name": "full_day_coverage",
       "type": "integer",
-      "description": "22時間以上記録がある日は1"
+      "description": "22時間以上記録がある日は1",
+      "description_en": "1 if the day has 22 hours or more of records"
      }
     ]
    },
@@ -240,7 +328,9 @@
    "format": "csv",
    "origin": "measured",
    "description": "室内のラン棚（床から約160cmの高さ） の日別の気温・湿度（SwitchBot 温湿度計の記録を日ごとに集計） / daily temperature & humidity",
+   "description_en": "Daily temperature & humidity on the indoor orchid rack (about 160 cm above the floor) (SwitchBot thermo-hygrometer logs aggregated per day)",
    "instrument": "SwitchBot 温湿度計",
+   "instrument_en": "SwitchBot thermo-hygrometer",
    "licenses": [
     {
      "name": "CC-BY-4.0"
@@ -251,60 +341,70 @@
      {
       "name": "date",
       "type": "date",
-      "description": "日付 (JST)"
+      "description": "日付 (JST)",
+      "description_en": "Date (JST)"
      },
      {
       "name": "t_min_c",
       "type": "number",
       "description": "日最低気温",
+      "description_en": "Daily minimum temperature",
       "unit": "°C"
      },
      {
       "name": "t_max_c",
       "type": "number",
       "description": "日最高気温",
+      "description_en": "Daily maximum temperature",
       "unit": "°C"
      },
      {
       "name": "t_mean_c",
       "type": "number",
       "description": "日平均気温",
+      "description_en": "Daily mean temperature",
       "unit": "°C"
      },
      {
       "name": "rh_min_pct",
       "type": "integer",
       "description": "日最低湿度",
+      "description_en": "Daily minimum humidity",
       "unit": "%"
      },
      {
       "name": "rh_max_pct",
       "type": "integer",
       "description": "日最高湿度",
+      "description_en": "Daily maximum humidity",
       "unit": "%"
      },
      {
       "name": "rh_mean_pct",
       "type": "integer",
       "description": "日平均湿度",
+      "description_en": "Daily mean humidity",
       "unit": "%"
      },
      {
       "name": "t_day_mean_c",
       "type": "number",
       "description": "6〜18時の平均気温",
+      "description_en": "Mean temperature 6:00–18:00",
       "unit": "°C"
      },
      {
       "name": "t_night_mean_c",
       "type": "number",
       "description": "18〜6時の平均気温",
+      "description_en": "Mean temperature 18:00–6:00",
       "unit": "°C"
      },
      {
       "name": "full_day_coverage",
       "type": "integer",
-      "description": "22時間以上記録がある日は1"
+      "description": "22時間以上記録がある日は1",
+      "description_en": "1 if the day has 22 hours or more of records"
      }
     ]
    },
@@ -316,7 +416,9 @@
    "format": "csv",
    "origin": "measured",
    "description": "庭の盆栽棚のあいだ の日別の気温・湿度（SwitchBot 温湿度計の記録を日ごとに集計） / daily temperature & humidity",
+   "description_en": "Daily temperature & humidity between the bonsai benches in the garden (SwitchBot thermo-hygrometer logs aggregated per day)",
    "instrument": "SwitchBot 温湿度計",
+   "instrument_en": "SwitchBot thermo-hygrometer",
    "licenses": [
     {
      "name": "CC-BY-4.0"
@@ -327,60 +429,70 @@
      {
       "name": "date",
       "type": "date",
-      "description": "日付 (JST)"
+      "description": "日付 (JST)",
+      "description_en": "Date (JST)"
      },
      {
       "name": "t_min_c",
       "type": "number",
       "description": "日最低気温",
+      "description_en": "Daily minimum temperature",
       "unit": "°C"
      },
      {
       "name": "t_max_c",
       "type": "number",
       "description": "日最高気温",
+      "description_en": "Daily maximum temperature",
       "unit": "°C"
      },
      {
       "name": "t_mean_c",
       "type": "number",
       "description": "日平均気温",
+      "description_en": "Daily mean temperature",
       "unit": "°C"
      },
      {
       "name": "rh_min_pct",
       "type": "integer",
       "description": "日最低湿度",
+      "description_en": "Daily minimum humidity",
       "unit": "%"
      },
      {
       "name": "rh_max_pct",
       "type": "integer",
       "description": "日最高湿度",
+      "description_en": "Daily maximum humidity",
       "unit": "%"
      },
      {
       "name": "rh_mean_pct",
       "type": "integer",
       "description": "日平均湿度",
+      "description_en": "Daily mean humidity",
       "unit": "%"
      },
      {
       "name": "t_day_mean_c",
       "type": "number",
       "description": "6〜18時の平均気温",
+      "description_en": "Mean temperature 6:00–18:00",
       "unit": "°C"
      },
      {
       "name": "t_night_mean_c",
       "type": "number",
       "description": "18〜6時の平均気温",
+      "description_en": "Mean temperature 18:00–6:00",
       "unit": "°C"
      },
      {
       "name": "full_day_coverage",
       "type": "integer",
-      "description": "22時間以上記録がある日は1"
+      "description": "22時間以上記録がある日は1",
+      "description_en": "1 if the day has 22 hours or more of records"
      }
     ]
    },
@@ -392,7 +504,9 @@
    "format": "csv",
    "origin": "measured",
    "description": "庭の簡易温室（ビニールの覆いの中） の日別の気温・湿度（SwitchBot 温湿度計の記録を日ごとに集計） / daily temperature & humidity",
+   "description_en": "Daily temperature & humidity in the simple greenhouse in the garden (inside the plastic cover) (SwitchBot thermo-hygrometer logs aggregated per day)",
    "instrument": "SwitchBot 温湿度計",
+   "instrument_en": "SwitchBot thermo-hygrometer",
    "licenses": [
     {
      "name": "CC-BY-4.0"
@@ -403,60 +517,70 @@
      {
       "name": "date",
       "type": "date",
-      "description": "日付 (JST)"
+      "description": "日付 (JST)",
+      "description_en": "Date (JST)"
      },
      {
       "name": "t_min_c",
       "type": "number",
       "description": "日最低気温",
+      "description_en": "Daily minimum temperature",
       "unit": "°C"
      },
      {
       "name": "t_max_c",
       "type": "number",
       "description": "日最高気温",
+      "description_en": "Daily maximum temperature",
       "unit": "°C"
      },
      {
       "name": "t_mean_c",
       "type": "number",
       "description": "日平均気温",
+      "description_en": "Daily mean temperature",
       "unit": "°C"
      },
      {
       "name": "rh_min_pct",
       "type": "integer",
       "description": "日最低湿度",
+      "description_en": "Daily minimum humidity",
       "unit": "%"
      },
      {
       "name": "rh_max_pct",
       "type": "integer",
       "description": "日最高湿度",
+      "description_en": "Daily maximum humidity",
       "unit": "%"
      },
      {
       "name": "rh_mean_pct",
       "type": "integer",
       "description": "日平均湿度",
+      "description_en": "Daily mean humidity",
       "unit": "%"
      },
      {
       "name": "t_day_mean_c",
       "type": "number",
       "description": "6〜18時の平均気温",
+      "description_en": "Mean temperature 6:00–18:00",
       "unit": "°C"
      },
      {
       "name": "t_night_mean_c",
       "type": "number",
       "description": "18〜6時の平均気温",
+      "description_en": "Mean temperature 18:00–6:00",
       "unit": "°C"
      },
      {
       "name": "full_day_coverage",
       "type": "integer",
-      "description": "22時間以上記録がある日は1"
+      "description": "22時間以上記録がある日は1",
+      "description_en": "1 if the day has 22 hours or more of records"
      }
     ]
    },
@@ -468,7 +592,9 @@
    "format": "csv",
    "origin": "measured",
    "description": "2階ベランダの棚 の日別の気温・湿度（SwitchBot 温湿度計の記録を日ごとに集計） / daily temperature & humidity",
+   "description_en": "Daily temperature & humidity on the shelf on the 2nd-floor balcony (SwitchBot thermo-hygrometer logs aggregated per day)",
    "instrument": "SwitchBot 温湿度計",
+   "instrument_en": "SwitchBot thermo-hygrometer",
    "licenses": [
     {
      "name": "CC-BY-4.0"
@@ -479,60 +605,70 @@
      {
       "name": "date",
       "type": "date",
-      "description": "日付 (JST)"
+      "description": "日付 (JST)",
+      "description_en": "Date (JST)"
      },
      {
       "name": "t_min_c",
       "type": "number",
       "description": "日最低気温",
+      "description_en": "Daily minimum temperature",
       "unit": "°C"
      },
      {
       "name": "t_max_c",
       "type": "number",
       "description": "日最高気温",
+      "description_en": "Daily maximum temperature",
       "unit": "°C"
      },
      {
       "name": "t_mean_c",
       "type": "number",
       "description": "日平均気温",
+      "description_en": "Daily mean temperature",
       "unit": "°C"
      },
      {
       "name": "rh_min_pct",
       "type": "integer",
       "description": "日最低湿度",
+      "description_en": "Daily minimum humidity",
       "unit": "%"
      },
      {
       "name": "rh_max_pct",
       "type": "integer",
       "description": "日最高湿度",
+      "description_en": "Daily maximum humidity",
       "unit": "%"
      },
      {
       "name": "rh_mean_pct",
       "type": "integer",
       "description": "日平均湿度",
+      "description_en": "Daily mean humidity",
       "unit": "%"
      },
      {
       "name": "t_day_mean_c",
       "type": "number",
       "description": "6〜18時の平均気温",
+      "description_en": "Mean temperature 6:00–18:00",
       "unit": "°C"
      },
      {
       "name": "t_night_mean_c",
       "type": "number",
       "description": "18〜6時の平均気温",
+      "description_en": "Mean temperature 18:00–6:00",
       "unit": "°C"
      },
      {
       "name": "full_day_coverage",
       "type": "integer",
-      "description": "22時間以上記録がある日は1"
+      "description": "22時間以上記録がある日は1",
+      "description_en": "1 if the day has 22 hours or more of records"
      }
     ]
    },
@@ -544,7 +680,9 @@
    "format": "csv",
    "origin": "measured",
    "description": "のちに簡易温室にした庭の棚（ビニールを掛ける前） の日別の気温・湿度（SwitchBot 温湿度計の記録を日ごとに集計） / daily temperature & humidity",
+   "description_en": "Daily temperature & humidity on the garden shelf later turned into a simple greenhouse (before the plastic cover was put on) (SwitchBot thermo-hygrometer logs aggregated per day)",
    "instrument": "SwitchBot 温湿度計",
+   "instrument_en": "SwitchBot thermo-hygrometer",
    "licenses": [
     {
      "name": "CC-BY-4.0"
@@ -555,64 +693,117 @@
      {
       "name": "date",
       "type": "date",
-      "description": "日付 (JST)"
+      "description": "日付 (JST)",
+      "description_en": "Date (JST)"
      },
      {
       "name": "t_min_c",
       "type": "number",
       "description": "日最低気温",
+      "description_en": "Daily minimum temperature",
       "unit": "°C"
      },
      {
       "name": "t_max_c",
       "type": "number",
       "description": "日最高気温",
+      "description_en": "Daily maximum temperature",
       "unit": "°C"
      },
      {
       "name": "t_mean_c",
       "type": "number",
       "description": "日平均気温",
+      "description_en": "Daily mean temperature",
       "unit": "°C"
      },
      {
       "name": "rh_min_pct",
       "type": "integer",
       "description": "日最低湿度",
+      "description_en": "Daily minimum humidity",
       "unit": "%"
      },
      {
       "name": "rh_max_pct",
       "type": "integer",
       "description": "日最高湿度",
+      "description_en": "Daily maximum humidity",
       "unit": "%"
      },
      {
       "name": "rh_mean_pct",
       "type": "integer",
       "description": "日平均湿度",
+      "description_en": "Daily mean humidity",
       "unit": "%"
      },
      {
       "name": "t_day_mean_c",
       "type": "number",
       "description": "6〜18時の平均気温",
+      "description_en": "Mean temperature 6:00–18:00",
       "unit": "°C"
      },
      {
       "name": "t_night_mean_c",
       "type": "number",
       "description": "18〜6時の平均気温",
+      "description_en": "Mean temperature 18:00–6:00",
       "unit": "°C"
      },
      {
       "name": "full_day_coverage",
       "type": "integer",
-      "description": "22時間以上記録がある日は1"
+      "description": "22時間以上記録がある日は1",
+      "description_en": "1 if the day has 22 hours or more of records"
      }
     ]
    },
    "hash": "sha256:46a403d08474a9109b164a6b9b0c92ae00c5752df48dd1e1560f25687b326169"
+  },
+  {
+   "name": "glossary",
+   "path": "glossary.csv",
+   "format": "csv",
+   "origin": "ai_translated",
+   "licenses": [
+    {
+     "name": "CC-BY-SA-4.0"
+    }
+   ],
+   "description": "Japanese–English glossary of the specialist terms used in the translations / 英訳の専門用語の対訳表",
+   "description_en": "Japanese–English glossary of the specialist terms used in the translations",
+   "schema": {
+    "fields": [
+     {
+      "name": "ja",
+      "type": "string"
+     },
+     {
+      "name": "en",
+      "type": "string"
+     },
+     {
+      "name": "note",
+      "type": "string"
+     }
+    ]
+   },
+   "hash": "sha256:c5435abff7733ae483b6b8eb21233e7fa2fff4b87969d6cc18401dd3398b4c88"
   }
- ]
+ ],
+ "languages": [
+  "ja",
+  "en"
+ ],
+ "translation": {
+  "original_language": "ja",
+  "authoritative": "ja",
+  "fields": "Every Japanese text field k has an English translation in k_en (a list for lists). / 日本語の欄 k の英訳は k_en。",
+  "origin": "ai_translated",
+  "translator": "Claude (Anthropic), translated once and stored; reviewed terms are in the glossary",
+  "note": "English text is a machine translation of the grower's Japanese records and texts. The Japanese original is authoritative; when in doubt, read it. Numbers, dates and measured values are not translated and are identical. 英訳は AI による翻訳。原文（日本語）が正。数値・日付・実測値は訳していない。",
+  "glossary": "https://yasukian.github.io/hitohachi-zukan/glossary.json"
+ }
 }

@@ -3,32 +3,48 @@
  "name": "Drosera rupicola",
  "scientific_name": "Drosera rupicola",
  "category": "そのほか",
+ "category_en": "Other",
  "kind": "食虫植物",
+ "kind_en": "Carnivorous plants",
  "family": "モウセンゴケ科",
+ "family_en": "Droseraceae",
  "genus": "Drosera 属（モウセンゴケ属）",
+ "genus_en": "Genus Drosera (sundews)",
  "origin_region": "西オーストラリア州の内陸（花崗岩の岩場）",
+ "origin_region_en": "Inland Western Australia (granite outcrops)",
  "acquired": "2026-12-05",
  "location": "室内のラン棚（LEDの光）",
+ "location_en": "Indoor orchid rack (LED light)",
  "pot": "プラ鉢 2号（長鉢）",
+ "pot_en": "Plastic pot size 2 (tall)",
  "substrate": "山野草用土",
+ "substrate_en": "Wild-plant substrate",
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
   "text": "西オーストラリア州の内陸だけに自生する、塊茎をもつモウセンゴケの仲間。中心のロゼットから数本の茎を斜めに伸ばし、丸い葉の赤い腺毛から粘液を出して小さな虫を捕らえる。この株は2026年12月5日に迎え、12月11日に白い5弁の花が1輪開いた。花の下には赤いつぼみが巻いて残っている。",
+  "text_en": "A tuberous member of the sundew group that grows wild only inland in Western Australia. Several stems extend at an angle from the central rosette, and red glandular hairs on its round leaves secrete mucilage to catch small insects. This plant was acquired on December 5, 2026, and one white five-petalled flower opened on December 11. Red buds remain coiled below the flower.",
   "trivia": [
    "種小名ルピコラはラテン語で「岩に住むもの」の意。花崗岩の岩山のすそ、岩の上に土がたまった場所に生える。",
    "塊茎をもつモウセンゴケの仲間は、雨の多い季節に育ち、暑く乾く季節は地下の塊茎で休眠する。",
    "自生地での花期は7〜10月で、南半球の冬から春にあたる。"
+  ],
+  "trivia_en": [
+   "The specific epithet rupicola is Latin for 'rock-dweller'. It grows at the foot of granite outcrops, where soil collects on the rocks.",
+   "Tuberous sundews grow in the rainy season and lie dormant as underground tubers during the hot, dry season.",
+   "In its native habitat it flowers in July–October, winter to spring in the Southern Hemisphere."
   ]
  },
  "current_status": {
   "origin": "observed",
   "date": "2026-12-11",
-  "text": "白い5弁の花が1輪開花（12/06 は花芽 6cm）　花茎は1本、開いた花の下に赤い蕾が数個巻いて残る　茎の立つ株が多数、捕虫葉は黄緑で腺毛は赤、粘液の粒がつく　茎の数本は鉢の外へ垂れる　用土の表面に小さな双葉の雑草1つ"
+  "text": "白い5弁の花が1輪開花（12/06 は花芽 6cm）　花茎は1本、開いた花の下に赤い蕾が数個巻いて残る　茎の立つ株が多数、捕虫葉は黄緑で腺毛は赤、粘液の粒がつく　茎の数本は鉢の外へ垂れる　用土の表面に小さな双葉の雑草1つ",
+  "text_en": "1 white five-petalled flower open (flower bud 6 cm on 12/06). One flower stem; several red buds remain coiled below the open flower. Many upright stems; trapping leaves yellow-green with red glandular hairs bearing droplets of mucilage. Some stems hang outside the pot. 1 small weed seedling with two seed leaves on the substrate surface"
  },
  "flowering": {
   "origin": "observed",
   "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "about_en": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered.",
   "bloom_recorded": true,
   "current_state_last_45_days": {
    "state": "blooming",
@@ -38,17 +54,20 @@
    {
     "date": "2026-12-05",
     "detected": "bud_or_spike",
-    "note": "入手当日の状態　茎の立つ株が数本あり、先に丸い捕虫葉が輪生する　葉は黄緑色で腺毛は赤、粘液の粒がつく　茎の2〜3本は鉢の外へ倒れている　花茎1本、先端に赤褐色の蕾が巻いている（未開花）　用土は黄褐色の粒状"
+    "note": "入手当日の状態　茎の立つ株が数本あり、先に丸い捕虫葉が輪生する　葉は黄緑色で腺毛は赤、粘液の粒がつく　茎の2〜3本は鉢の外へ倒れている　花茎1本、先端に赤褐色の蕾が巻いている（未開花）　用土は黄褐色の粒状",
+    "note_en": "Condition on the day of acquisition. Several upright stems with round trapping leaves in whorls at the tips. Leaves yellow-green, glandular hairs red, with droplets of mucilage. 2–3 stems have fallen outside the pot. 1 flower stem, reddish-brown buds coiled at the tip (not open). Substrate yellow-brown granules"
    },
    {
     "date": "2026-12-06",
     "detected": "bud_or_spike",
-    "note": "花芽確認　6cm"
+    "note": "花芽確認　6cm",
+    "note_en": "Flower bud seen, 6 cm"
    },
    {
     "date": "2026-12-11",
     "detected": "blooming",
-    "note": "白い5弁の花が1輪開花（12/06 は花芽 6cm）　花茎は1本、開いた花の下に赤い蕾が数個巻いて残る　茎の立つ株が多数、捕虫葉は黄緑で腺毛は赤、粘液の粒がつく　茎の数本は鉢の外へ垂れる　用土の表面に小さな双葉の雑草1つ"
+    "note": "白い5弁の花が1輪開花（12/06 は花芽 6cm）　花茎は1本、開いた花の下に赤い蕾が数個巻いて残る　茎の立つ株が多数、捕虫葉は黄緑で腺毛は赤、粘液の粒がつく　茎の数本は鉢の外へ垂れる　用土の表面に小さな双葉の雑草1つ",
+    "note_en": "1 white five-petalled flower open (flower bud 6 cm on 12/06). One flower stem; several red buds remain coiled below the open flower. Many upright stems; trapping leaves yellow-green with red glandular hairs bearing droplets of mucilage. Some stems hang outside the pot. 1 small weed seedling with two seed leaves on the substrate surface"
    }
   ]
  },
@@ -56,26 +75,34 @@
   "origin": "observed",
   "license_of_notes": "CC-BY-SA-4.0",
   "note": "農薬・資材の名前が出てくる記録は、栽培者が使った事実の記録で、使い方を勧めるものではない。使うときは製品のラベルの適用と使用方法に従うこと。 Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "note_en": "Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
   "events": [
    {
     "date": "2026-12-05",
     "type": "迎え入れ",
+    "type_en": "Acquisition",
     "note": ""
    },
    {
     "date": "2026-12-05",
     "type": "観察",
-    "note": "入手当日の状態　茎の立つ株が数本あり、先に丸い捕虫葉が輪生する　葉は黄緑色で腺毛は赤、粘液の粒がつく　茎の2〜3本は鉢の外へ倒れている　花茎1本、先端に赤褐色の蕾が巻いている（未開花）　用土は黄褐色の粒状"
+    "type_en": "Observation",
+    "note": "入手当日の状態　茎の立つ株が数本あり、先に丸い捕虫葉が輪生する　葉は黄緑色で腺毛は赤、粘液の粒がつく　茎の2〜3本は鉢の外へ倒れている　花茎1本、先端に赤褐色の蕾が巻いている（未開花）　用土は黄褐色の粒状",
+    "note_en": "Condition on the day of acquisition. Several upright stems with round trapping leaves in whorls at the tips. Leaves yellow-green, glandular hairs red, with droplets of mucilage. 2–3 stems have fallen outside the pot. 1 flower stem, reddish-brown buds coiled at the tip (not open). Substrate yellow-brown granules"
    },
    {
     "date": "2026-12-06",
     "type": "観察",
-    "note": "花芽確認　6cm"
+    "type_en": "Observation",
+    "note": "花芽確認　6cm",
+    "note_en": "Flower bud seen, 6 cm"
    },
    {
     "date": "2026-12-11",
     "type": "観察",
-    "note": "白い5弁の花が1輪開花（12/06 は花芽 6cm）　花茎は1本、開いた花の下に赤い蕾が数個巻いて残る　茎の立つ株が多数、捕虫葉は黄緑で腺毛は赤、粘液の粒がつく　茎の数本は鉢の外へ垂れる　用土の表面に小さな双葉の雑草1つ"
+    "type_en": "Observation",
+    "note": "白い5弁の花が1輪開花（12/06 は花芽 6cm）　花茎は1本、開いた花の下に赤い蕾が数個巻いて残る　茎の立つ株が多数、捕虫葉は黄緑で腺毛は赤、粘液の粒がつく　茎の数本は鉢の外へ垂れる　用土の表面に小さな双葉の雑草1つ",
+    "note_en": "1 white five-petalled flower open (flower bud 6 cm on 12/06). One flower stem; several red buds remain coiled below the open flower. Many upright stems; trapping leaves yellow-green with red glandular hairs bearing droplets of mucilage. Some stems hang outside the pot. 1 small weed seedling with two seed leaves on the substrate surface"
    }
   ]
  },
@@ -110,6 +137,7 @@
    }
   ],
   "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
+  "note_en": "basis: individual = watering recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\") expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "count_30d": 5,
   "mean_interval_days_30d": 1.2,
   "last": "2026-12-11"
@@ -117,7 +145,8 @@
  "fertilizer": {
   "origin": "observed",
   "records": {
-   "rule": "なし"
+   "rule": "なし",
+   "rule_en": "None"
   }
  },
  "ppfd": {
@@ -128,7 +157,9 @@
  "purchase": {
   "origin": "observed",
   "source": "店76",
-  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
+  "source_en": "Shop 76",
+  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined.",
+  "note_en": "Purchase source as a code (店01…, 'Shop 01…'); the mapping to real shops is not published. own_propagation = own propagation, gift = gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
  },
  "photos": [
   {
@@ -287,11 +318,24 @@
   }
  ],
  "photos_note": "写真の背景のグレーシートは、ホワイトバランスを補正するための基準として意図的に写している。金属製の直尺（金尺）が写っている写真は、株の大きさの目安として置いたもの（写真の解像度によっては目盛りを読めないことがある）。写真は撮影情報（EXIF）を付けずに保存している。 The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
+ "photos_note_en": "The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
  "credit": {
   "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-12 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
   "author": "寧樹庵 (Yasukian)",
+  "author_en": "Yasukian (寧樹庵)",
   "license_numeric_data": "CC-BY-4.0",
   "license_text_and_photos": "CC-BY-SA-4.0",
-  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors."
+  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors.",
+  "disclaimer_en": "We take great care to keep the data accurate, but the records and computed values may contain errors."
+ },
+ "translation": {
+  "original_language": "ja",
+  "authoritative": "ja",
+  "fields": "Every Japanese text field k has an English translation in k_en (a list for lists). / 日本語の欄 k の英訳は k_en。",
+  "origin": "ai_translated",
+  "translator": "Claude (Anthropic), translated once and stored; reviewed terms are in the glossary",
+  "note": "English text is a machine translation of the grower's Japanese records and texts. The Japanese original is authoritative; when in doubt, read it. Numbers, dates and measured values are not translated and are identical. 英訳は AI による翻訳。原文（日本語）が正。数値・日付・実測値は訳していない。",
+  "glossary": "https://yasukian.github.io/hitohachi-zukan/glossary.json"
  }
 }

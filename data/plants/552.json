@@ -3,32 +3,48 @@
  "name": "Rhyncattleanthe (Pot.) Love-Love 'Rich' #6",
  "scientific_name": "Rhyncattleanthe (Pot.) Love-Love 'Rich' #6",
  "category": "洋ラン",
+ "category_en": "Tropical orchids",
  "kind": "カトレアの仲間",
+ "kind_en": "Cattleya alliance",
  "family": "ラン科",
+ "family_en": "Orchidaceae",
  "genus": "Rhyncattleanthe 属（人工属）",
+ "genus_en": "Genus Rhyncattleanthe (artificial hybrid genus)",
  "origin_region": "園芸交配種（親の属は中南米原産）",
+ "origin_region_en": "Horticultural hybrid (parent genera native to Central and South America)",
  "acquired": "2026-11-23",
  "location": "室内のラン棚（LEDの光）",
+ "location_en": "Indoor orchid rack (LED light)",
  "pot": "プラ鉢 2号",
+ "pot_en": "Plastic pot size 2",
  "substrate": "水苔",
+ "substrate_en": "Sphagnum moss",
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
   "text": "カトレアの仲間の交配種のひと鉢。2026年11月に迎え、19日が経つ。これまでに17件の世話と観察を記録した。",
+  "text_en": "A Cattleya-alliance hybrid in a pot. Acquired in November 2026; 19 days since. 17 care and observation records so far.",
   "trivia": [
    "カトレアの仲間は属どうしの交配ができる。長い属名は、親になった属の名前をつなげたものである。",
    "カトレアの名は、19世紀の英国の園芸家ウィリアム・カトレイにちなむ。",
    "ランの種はほこりのように小さく、養分をほとんど持たない。自然界では、菌から栄養をもらって初めて芽を出す。"
+  ],
+  "trivia_en": [
+   "Genera in the Cattleya alliance can be crossed with one another. The long genus names join the names of the parent genera.",
+   "The genus Cattleya is named after William Cattley, a 19th-century English horticulturist.",
+   "Orchid seeds are as small as dust and carry almost no nutrients. In nature they germinate only after receiving nourishment from fungi."
   ]
  },
  "current_status": {
   "origin": "observed",
   "date": "2026-11-23",
-  "text": "バルブ7個（実測）　最長葉12cm（実測）　草丈（鉢縁〜最上葉先）約14.5cm・葉張り最大約13cm（写真推定、誤差±15%程度）　長い葉1枚と短い葉　短い葉1枚の先に褐色の傷み　花芽・シースは確認できず　葉面に白い付着跡　札のある正面から見て左手がトップバルブ　鉢は上端径6cm・下端径5cm・高さ5.6cm（実測）"
+  "text": "バルブ7個（実測）　最長葉12cm（実測）　草丈（鉢縁〜最上葉先）約14.5cm・葉張り最大約13cm（写真推定、誤差±15%程度）　長い葉1枚と短い葉　短い葉1枚の先に褐色の傷み　花芽・シースは確認できず　葉面に白い付着跡　札のある正面から見て左手がトップバルブ　鉢は上端径6cm・下端径5cm・高さ5.6cm（実測）",
+  "text_en": "7 pseudobulbs (measured). Longest leaf 12 cm (measured). Plant height (pot rim to top leaf tip) about 14.5 cm, max leaf spread about 13 cm (estimated from photo, error about ±15%). 1 long leaf and short leaves. Brown damage at the tip of 1 short leaf. No flower bud or sheath seen. White residue marks on leaf surfaces. Seen from the front with the label, the top pseudobulb is on the left. Pot: top diameter 6 cm, bottom diameter 5 cm, height 5.6 cm (measured)"
  },
  "flowering": {
   "origin": "observed",
   "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "about_en": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered.",
   "bloom_recorded": false,
   "current_state_last_45_days": {
    "state": "none_seen",
@@ -38,7 +54,8 @@
    {
     "date": "2026-11-23",
     "detected": "none_seen",
-    "note": "バルブ7個（実測）　最長葉12cm（実測）　草丈（鉢縁〜最上葉先）約14.5cm・葉張り最大約13cm（写真推定、誤差±15%程度）　長い葉1枚と短い葉　短い葉1枚の先に褐色の傷み　花芽・シースは確認できず　葉面に白い付着跡　札のある正面か…"
+    "note": "バルブ7個（実測）　最長葉12cm（実測）　草丈（鉢縁〜最上葉先）約14.5cm・葉張り最大約13cm（写真推定、誤差±15%程度）　長い葉1枚と短い葉　短い葉1枚の先に褐色の傷み　花芽・シースは確認できず　葉面に白い付着跡　札のある正面か…",
+    "note_en": "7 pseudobulbs (measured). Longest leaf 12 cm (measured). Plant height (pot rim to top leaf tip) about 14.5 cm, max leaf spread about 13 cm (estimated from photo, error about ±15%). 1 long leaf and short leaves. Brown damage at the tip of 1 short leaf. No flower bud or sheath seen. White residue marks on leaf surfaces. Seen from the front with the label…"
    }
   ]
  },
@@ -46,16 +63,20 @@
   "origin": "observed",
   "license_of_notes": "CC-BY-SA-4.0",
   "note": "農薬・資材の名前が出てくる記録は、栽培者が使った事実の記録で、使い方を勧めるものではない。使うときは製品のラベルの適用と使用方法に従うこと。 Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "note_en": "Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
   "events": [
    {
     "date": "2026-11-23",
     "type": "迎え入れ",
+    "type_en": "Acquisition",
     "note": ""
    },
    {
     "date": "2026-11-23",
     "type": "観察",
-    "note": "バルブ7個（実測）　最長葉12cm（実測）　草丈（鉢縁〜最上葉先）約14.5cm・葉張り最大約13cm（写真推定、誤差±15%程度）　長い葉1枚と短い葉　短い葉1枚の先に褐色の傷み　花芽・シースは確認できず　葉面に白い付着跡　札のある正面から見て左手がトップバルブ　鉢は上端径6cm・下端径5cm・高さ5.6cm（実測）"
+    "type_en": "Observation",
+    "note": "バルブ7個（実測）　最長葉12cm（実測）　草丈（鉢縁〜最上葉先）約14.5cm・葉張り最大約13cm（写真推定、誤差±15%程度）　長い葉1枚と短い葉　短い葉1枚の先に褐色の傷み　花芽・シースは確認できず　葉面に白い付着跡　札のある正面から見て左手がトップバルブ　鉢は上端径6cm・下端径5cm・高さ5.6cm（実測）",
+    "note_en": "7 pseudobulbs (measured). Longest leaf 12 cm (measured). Plant height (pot rim to top leaf tip) about 14.5 cm, max leaf spread about 13 cm (estimated from photo, error about ±15%). 1 long leaf and short leaves. Brown damage at the tip of 1 short leaf. No flower bud or sheath seen. White residue marks on leaf surfaces. Seen from the front with the label, the top pseudobulb is on the left. Pot: top diameter 6 cm, bottom diameter 5 cm, height 5.6 cm (measured)"
    }
   ]
  },
@@ -85,6 +106,7 @@
    }
   ],
   "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
+  "note_en": "basis: individual = watering recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\") expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "count_30d": 4,
   "mean_interval_days_30d": 5.0,
   "last": "2026-12-08"
@@ -92,7 +114,8 @@
  "fertilizer": {
   "origin": "observed",
   "records": {
-   "rule": "3回に1回"
+   "rule": "3回に1回",
+   "rule_en": "Every 3rd watering"
   }
  },
  "pot_weight": {
@@ -102,37 +125,44 @@
    {
     "date": "2026-11-25",
     "grams": 66,
-    "note": "測定"
+    "note": "測定",
+    "note_en": "Measurement"
    },
    {
     "date": "2026-11-26",
     "grams": 57,
-    "note": "測定"
+    "note": "測定",
+    "note_en": "Measurement"
    },
    {
     "date": "2026-12-05",
     "grams": 67,
-    "note": "測定"
+    "note": "測定",
+    "note_en": "Measurement"
    },
    {
     "date": "2026-12-06",
     "grams": 57,
-    "note": "測定"
+    "note": "測定",
+    "note_en": "Measurement"
    },
    {
     "date": "2026-12-08",
     "grams": 41,
-    "note": "灌水前"
+    "note": "灌水前",
+    "note_en": "Before watering"
    },
    {
     "date": "2026-12-08",
     "grams": 92,
-    "note": "灌水後"
+    "note": "灌水後",
+    "note_en": "After watering"
    },
    {
     "date": "2026-12-08",
     "grams": 81,
-    "note": "測定"
+    "note": "測定",
+    "note_en": "Measurement"
    }
   ]
  },
@@ -144,6 +174,7 @@
  "light": {
   "origin": "derived",
   "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "method_en": "Daily light integral (DLI) estimated per location from measurements with the DANOPLUS light meter. Rank A/B/C indicates how firm the basis is",
   "unit": "mol/m2/day",
   "daily": [
    {
@@ -193,7 +224,9 @@
  "purchase": {
   "origin": "observed",
   "source": "店38",
-  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
+  "source_en": "Shop 38",
+  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined.",
+  "note_en": "Purchase source as a code (店01…, 'Shop 01…'); the mapping to real shops is not published. own_propagation = own propagation, gift = gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
  },
  "photos": [
   {
@@ -261,11 +294,24 @@
   }
  ],
  "photos_note": "写真の背景のグレーシートは、ホワイトバランスを補正するための基準として意図的に写している。金属製の直尺（金尺）が写っている写真は、株の大きさの目安として置いたもの（写真の解像度によっては目盛りを読めないことがある）。写真は撮影情報（EXIF）を付けずに保存している。 The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
+ "photos_note_en": "The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
  "credit": {
   "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-12 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
   "author": "寧樹庵 (Yasukian)",
+  "author_en": "Yasukian (寧樹庵)",
   "license_numeric_data": "CC-BY-4.0",
   "license_text_and_photos": "CC-BY-SA-4.0",
-  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors."
+  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors.",
+  "disclaimer_en": "We take great care to keep the data accurate, but the records and computed values may contain errors."
+ },
+ "translation": {
+  "original_language": "ja",
+  "authoritative": "ja",
+  "fields": "Every Japanese text field k has an English translation in k_en (a list for lists). / 日本語の欄 k の英訳は k_en。",
+  "origin": "ai_translated",
+  "translator": "Claude (Anthropic), translated once and stored; reviewed terms are in the glossary",
+  "note": "English text is a machine translation of the grower's Japanese records and texts. The Japanese original is authoritative; when in doubt, read it. Numbers, dates and measured values are not translated and are identical. 英訳は AI による翻訳。原文（日本語）が正。数値・日付・実測値は訳していない。",
+  "glossary": "https://yasukian.github.io/hitohachi-zukan/glossary.json"
  }
 }

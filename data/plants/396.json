@@ -3,32 +3,48 @@
  "name": "Cattleya nobilior, amaliae strain (semialba 'Tsai 1002' x 'Perfection' )",
  "scientific_name": "Cattleya nobilior, amaliae strain (semialba 'Tsai 1002' x 'Perfection' )",
  "category": "洋ラン",
+ "category_en": "Tropical orchids",
  "kind": "カトレア",
+ "kind_en": "Cattleya",
  "family": "ラン科",
+ "family_en": "Orchidaceae",
  "genus": "Cattleya 属",
+ "genus_en": "Genus Cattleya",
  "origin_region": "中南米",
+ "origin_region_en": "Central and South America",
  "acquired": "2026-05-04",
  "location": "室内のラン棚（LEDの光）",
+ "location_en": "Indoor orchid rack (LED light)",
  "pot": "素焼鉢 2号",
+ "pot_en": "Terracotta pot size 2",
  "substrate": "水苔",
+ "substrate_en": "Sphagnum moss",
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
   "text": "カトレアの原種のひと鉢。2026年5月に迎え、222日が経つ。ふるさとは中南米。これまでに125件の世話と観察を記録した。",
+  "text_en": "A Cattleya species in a pot. Acquired in May 2026; 222 days since. Native to Central and South America. 125 care and observation records so far.",
   "trivia": [
    "カトレアの名は、19世紀の英国の園芸家ウィリアム・カトレイにちなむ。",
    "水をためるふくらんだ茎を「バルブ」と呼ぶ。乾季のある土地で生きのびるための貯水タンクである。",
    "ランの種はほこりのように小さく、養分をほとんど持たない。自然界では、菌から栄養をもらって初めて芽を出す。"
+  ],
+  "trivia_en": [
+   "The genus Cattleya is named after William Cattley, a 19th-century English horticulturist.",
+   "The swollen, water-storing stem is called a pseudobulb ('bulb'). It is a water tank for surviving in places with a dry season.",
+   "Orchid seeds are as small as dust and carry almost no nutrients. In nature they germinate only after receiving nourishment from fungi."
   ]
  },
  "current_status": {
   "origin": "observed",
   "date": "2026-10-30",
-  "text": "葉全体にしわと内巻き　数枚で葉先が褐変・枯れ込み　葉色は黄緑〜赤紫で細かい紫斑点が多数　葉表面に白い粉状の付着が残る　左側に紫色の新芽1つ、その基部などから白い新根数本が出て水苔表面を這う（潜っていない）　古い根は褐変　水苔は黒ずみ表面に藻・苔"
+  "text": "葉全体にしわと内巻き　数枚で葉先が褐変・枯れ込み　葉色は黄緑〜赤紫で細かい紫斑点が多数　葉表面に白い粉状の付着が残る　左側に紫色の新芽1つ、その基部などから白い新根数本が出て水苔表面を這う（潜っていない）　古い根は褐変　水苔は黒ずみ表面に藻・苔",
+  "text_en": "Wrinkling and inward curling over all leaves. Several leaves with browned, dying tips. Leaf colour yellow-green to reddish purple with many fine purple spots. White powdery deposit remains on the leaf surfaces. One purple new shoot on the left, from whose base several white new roots come out and crawl over the sphagnum surface (not burrowing in). Old roots browned. Sphagnum darkened, with algae and moss on the surface"
  },
  "flowering": {
   "origin": "observed",
   "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "about_en": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered.",
   "bloom_recorded": false,
   "current_state_last_45_days": {
    "state": "no_recent_flower_note"
@@ -39,41 +55,55 @@
   "origin": "observed",
   "license_of_notes": "CC-BY-SA-4.0",
   "note": "農薬・資材の名前が出てくる記録は、栽培者が使った事実の記録で、使い方を勧めるものではない。使うときは製品のラベルの適用と使用方法に従うこと。 Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "note_en": "Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
   "events": [
    {
     "date": "2026-05-04",
     "type": "迎え入れ",
+    "type_en": "Acquisition",
     "note": ""
    },
    {
     "date": "2026-05-04",
     "type": "観察",
-    "note": "新芽1cm"
+    "type_en": "Observation",
+    "note": "新芽1cm",
+    "note_en": "New shoot, 1 cm"
    },
    {
     "date": "2026-05-05",
     "type": "植替え",
-    "note": "素焼鉢2.5号（底穴大）　ガーデンタワーS　水苔　堅植え　根剪定（中)"
+    "type_en": "Repotting",
+    "note": "素焼鉢2.5号（底穴大）　ガーデンタワーS　水苔　堅植え　根剪定（中)",
+    "note_en": "Terracotta pot size 2.5 (large drainage hole); Garden Tower S; sphagnum; packed firmly; root pruning (medium)"
    },
    {
     "date": "2026-06-23",
     "type": "剪定",
-    "note": "雑草の除去"
+    "type_en": "Pruning",
+    "note": "雑草の除去",
+    "note_en": "Weeds removed"
    },
    {
     "date": "2026-10-28",
     "type": "観察",
-    "note": "葉が内側に巻き赤紫色を帯びる　葉表面に白い粉状の付着　全体に張りなし"
+    "type_en": "Observation",
+    "note": "葉が内側に巻き赤紫色を帯びる　葉表面に白い粉状の付着　全体に張りなし",
+    "note_en": "Leaves curl inward and are tinged reddish purple; white powdery deposit on the leaf surface; no turgor overall"
    },
    {
     "date": "2026-10-30",
     "type": "観察",
-    "note": "葉全体にしわと内巻き　数枚で葉先が褐変・枯れ込み　葉色は黄緑〜赤紫で細かい紫斑点が多数　葉表面に白い粉状の付着が残る　左側に紫色の新芽1つ、その基部などから白い新根数本が出て水苔表面を這う（潜っていない）　古い根は褐変　水苔は黒ずみ表面に藻・苔"
+    "type_en": "Observation",
+    "note": "葉全体にしわと内巻き　数枚で葉先が褐変・枯れ込み　葉色は黄緑〜赤紫で細かい紫斑点が多数　葉表面に白い粉状の付着が残る　左側に紫色の新芽1つ、その基部などから白い新根数本が出て水苔表面を這う（潜っていない）　古い根は褐変　水苔は黒ずみ表面に藻・苔",
+    "note_en": "Wrinkling and inward curling over all leaves. Several leaves with browned, dying tips. Leaf colour yellow-green to reddish purple with many fine purple spots. White powdery deposit remains on the leaf surfaces. One purple new shoot on the left, from whose base several white new roots come out and crawl over the sphagnum surface (not burrowing in). Old roots browned. Sphagnum darkened, with algae and moss on the surface"
    },
    {
     "date": "2026-11-08",
     "type": "植替え",
-    "note": "素焼鉢2号　O2スノウ3個（鉢底ネット）　水苔　ゆる植え・浅植え　根剪定（強）、根洗あり　アルミ針金で鉢に固定　断水7日　無肥料30日"
+    "type_en": "Repotting",
+    "note": "素焼鉢2号　O2スノウ3個（鉢底ネット）　水苔　ゆる植え・浅植え　根剪定（強）、根洗あり　アルミ針金で鉢に固定　断水7日　無肥料30日",
+    "note_en": "Terracotta pot size 2; 3 pieces of O2 Snow (pot-bottom net); sphagnum; planted loosely and shallowly; root pruning (hard); roots washed; fixed to the pot with aluminium wire; no watering for 7 days; no fertilizer for 30 days"
    }
   ]
  },
@@ -248,6 +278,7 @@
    }
   ],
   "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
+  "note_en": "basis: individual = watering recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\") expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "count_30d": 13,
   "mean_interval_days_30d": 2.2,
   "last": "2026-12-12"
@@ -261,63 +292,72 @@
      "b": "2026-06-05",
      "n": 11,
      "r": 11,
-     "t": "ハイポネックス 3000倍"
+     "t": "ハイポネックス 3000倍",
+     "t_en": "Hyponex 1:3000"
     },
     {
      "a": "2026-06-10",
      "b": "2026-06-21",
      "n": 3,
      "r": 3,
-     "t": "ガビオタ 2000倍＋HB-101 5000倍"
+     "t": "ガビオタ 2000倍＋HB-101 5000倍",
+     "t_en": "Gaviota 1:2000 + HB-101 1:5000"
     },
     {
      "a": "2026-06-15",
      "b": "2026-08-03",
      "n": 17,
      "r": 17,
-     "t": "ガビオタ 4000倍＋HB-101 10000倍"
+     "t": "ガビオタ 4000倍＋HB-101 10000倍",
+     "t_en": "Gaviota 1:4000 + HB-101 1:10000"
     },
     {
      "a": "2026-06-28",
      "b": "2026-07-08",
      "n": 2,
      "r": 2,
-     "t": "ガビオタ 2000倍＋HB-101 10000倍"
+     "t": "ガビオタ 2000倍＋HB-101 10000倍",
+     "t_en": "Gaviota 1:2000 + HB-101 1:10000"
     },
     {
      "a": "2026-07-03",
      "b": "2026-07-03",
      "n": 1,
      "r": 1,
-     "t": "ガビオタ 4000倍＋HB-101 10000倍＋リキダス 1000倍"
+     "t": "ガビオタ 4000倍＋HB-101 10000倍＋リキダス 1000倍",
+     "t_en": "Gaviota 1:4000 + HB-101 1:10000 + Liquidus 1:1000"
     },
     {
      "a": "2026-07-23",
      "b": "2026-08-09",
      "n": 4,
      "r": 4,
-     "t": "ガビオタ 2000倍＋HB-101 5000倍"
+     "t": "ガビオタ 2000倍＋HB-101 5000倍",
+     "t_en": "Gaviota 1:2000 + HB-101 1:5000"
     },
     {
      "a": "2026-09-12",
      "b": "2026-10-04",
      "n": 9,
      "r": 9,
-     "t": "ガビオタ 4000倍＋HB-101 10000倍"
+     "t": "ガビオタ 4000倍＋HB-101 10000倍",
+     "t_en": "Gaviota 1:4000 + HB-101 1:10000"
     },
     {
      "a": "2026-10-07",
      "b": "2026-10-16",
      "n": 4,
      "r": 4,
-     "t": "ガビオタ 5000倍＋HB-101 10000倍"
+     "t": "ガビオタ 5000倍＋HB-101 10000倍",
+     "t_en": "Gaviota 1:5000 + HB-101 1:10000"
     },
     {
      "a": "2026-10-17",
      "b": "2026-10-26",
      "n": 8,
      "r": 8,
-     "t": "ガビオタ 5000倍＋硫酸マグネシウム 16666倍＋HB-101 10000倍"
+     "t": "ガビオタ 5000倍＋硫酸マグネシウム 16666倍＋HB-101 10000倍",
+     "t_en": "Gaviota 1:5000 + magnesium sulfate 1:16666 + HB-101 1:10000"
     },
     {
      "a": "2026-12-12",
@@ -325,6 +365,7 @@
      "n": 1,
      "r": 1,
      "t": "OATハウスA処方 0.4単位",
+     "t_en": "OAT House A formula, 0.4 units",
      "ec": [
       1040,
       1040
@@ -344,7 +385,8 @@
      "根腐れのような状況なので、施肥解除して様子を見る"
     ]
    ],
-   "rule": "3回に1回"
+   "rule": "3回に1回",
+   "rule_en": "Every 3rd watering"
   }
  },
  "ppfd": {
@@ -355,6 +397,7 @@
  "light": {
   "origin": "derived",
   "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "method_en": "Daily light integral (DLI) estimated per location from measurements with the DANOPLUS light meter. Rank A/B/C indicates how firm the basis is",
   "unit": "mol/m2/day",
   "daily": [
    {
@@ -484,7 +527,9 @@
  "purchase": {
   "origin": "observed",
   "source": "店64",
-  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
+  "source_en": "Shop 64",
+  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined.",
+  "note_en": "Purchase source as a code (店01…, 'Shop 01…'); the mapping to real shops is not published. own_propagation = own propagation, gift = gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
  },
  "photos": [
   {
@@ -867,11 +912,24 @@
   }
  ],
  "photos_note": "写真の背景のグレーシートは、ホワイトバランスを補正するための基準として意図的に写している。金属製の直尺（金尺）が写っている写真は、株の大きさの目安として置いたもの（写真の解像度によっては目盛りを読めないことがある）。写真は撮影情報（EXIF）を付けずに保存している。 The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
+ "photos_note_en": "The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
  "credit": {
   "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-12 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
   "author": "寧樹庵 (Yasukian)",
+  "author_en": "Yasukian (寧樹庵)",
   "license_numeric_data": "CC-BY-4.0",
   "license_text_and_photos": "CC-BY-SA-4.0",
-  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors."
+  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors.",
+  "disclaimer_en": "We take great care to keep the data accurate, but the records and computed values may contain errors."
+ },
+ "translation": {
+  "original_language": "ja",
+  "authoritative": "ja",
+  "fields": "Every Japanese text field k has an English translation in k_en (a list for lists). / 日本語の欄 k の英訳は k_en。",
+  "origin": "ai_translated",
+  "translator": "Claude (Anthropic), translated once and stored; reviewed terms are in the glossary",
+  "note": "English text is a machine translation of the grower's Japanese records and texts. The Japanese original is authoritative; when in doubt, read it. Numbers, dates and measured values are not translated and are identical. 英訳は AI による翻訳。原文（日本語）が正。数値・日付・実測値は訳していない。",
+  "glossary": "https://yasukian.github.io/hitohachi-zukan/glossary.json"
  }
 }

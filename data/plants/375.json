@@ -1,33 +1,50 @@
 {
  "id": 375,
  "name": "胡蝶蘭 無銘10 バーク",
+ "name_en": "Phalaenopsis, unnamed 10, in bark",
  "category": "洋ラン",
+ "category_en": "Tropical orchids",
  "kind": "胡蝶蘭",
+ "kind_en": "Phalaenopsis (moth orchids)",
  "family": "ラン科",
+ "family_en": "Orchidaceae",
  "genus": "Phalaenopsis 属",
+ "genus_en": "Genus Phalaenopsis",
  "origin_region": "東南アジアの熱帯（原種の自生地）",
+ "origin_region_en": "Tropical Southeast Asia (native habitat of the species)",
  "acquired": "2026-04-24",
  "location": "室内のラン棚（LEDの光）",
+ "location_en": "Indoor orchid rack (LED light)",
  "pot": "ポリポット 3.5号（長鉢）",
+ "pot_en": "Poly pot size 3.5 (tall)",
  "substrate": "バーク",
+ "substrate_en": "Bark",
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
   "text": "胡蝶蘭のひと鉢。2026年4月に迎え、232日が経つ。ふるさとは東南アジアの熱帯（原種の自生地）。花芽やつぼみがあり、開花を待っている。これまでに157件の世話と観察を記録した。",
+  "text_en": "A Phalaenopsis in a pot. Acquired in April 2026; 232 days since. Native to Tropical Southeast Asia (native habitat of the species). It has flower buds and is waiting to bloom. 157 care and observation records so far.",
   "trivia": [
    "学名ファレノプシスは、ギリシャ語で「蛾に似たもの」の意味。和名は蝶に、学名は蛾に見立てている。",
    "胡蝶蘭は夜に気孔を開いて二酸化炭素を取り込み、昼は閉じて水分を守る。乾いた樹上で暮らすための工夫である。",
    "ランの種はほこりのように小さく、養分をほとんど持たない。自然界では、菌から栄養をもらって初めて芽を出す。"
+  ],
+  "trivia_en": [
+   "The scientific name Phalaenopsis is Greek for 'moth-like'. The Japanese name likens it to a butterfly, the scientific name to a moth.",
+   "Phalaenopsis opens its stomata at night to take in carbon dioxide and closes them by day to save water — an adaptation for life on dry tree branches.",
+   "Orchid seeds are as small as dust and carry almost no nutrients. In nature they germinate only after receiving nourishment from fungi."
   ]
  },
  "current_status": {
   "origin": "observed",
   "date": "2026-12-06",
-  "text": "2本目の花芽確認　6cm"
+  "text": "2本目の花芽確認　6cm",
+  "text_en": "Second flower bud seen, 6 cm"
  },
  "flowering": {
   "origin": "observed",
   "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "about_en": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered.",
   "bloom_recorded": false,
   "current_state_last_45_days": {
    "state": "bud_or_spike",
@@ -37,32 +54,38 @@
    {
     "date": "2026-10-04",
     "detected": "bud_or_spike",
-    "note": "花芽確認　0.5cm"
+    "note": "花芽確認　0.5cm",
+    "note_en": "Flower bud seen, 0.5 cm"
    },
    {
     "date": "2026-10-10",
     "detected": "bud_or_spike",
-    "note": "花芽らしきもの確認　0.5cm"
+    "note": "花芽らしきもの確認　0.5cm",
+    "note_en": "Something like a flower bud seen, 0.5 cm"
    },
    {
     "date": "2026-10-14",
     "detected": "bud_or_spike",
-    "note": "花茎伸長中　4cm"
+    "note": "花茎伸長中　4cm",
+    "note_en": "Flower spike extending, 4 cm"
    },
    {
     "date": "2026-11-12",
     "detected": "bud_or_spike",
-    "note": "花芽確認　18cm"
+    "note": "花芽確認　18cm",
+    "note_en": "Flower spike seen, 18 cm"
    },
    {
     "date": "2026-11-17",
     "detected": "bud_or_spike",
-    "note": "花芽確認　21cm"
+    "note": "花芽確認　21cm",
+    "note_en": "Flower bud seen, 21 cm"
    },
    {
     "date": "2026-12-06",
     "detected": "bud_or_spike",
-    "note": "2本目の花芽確認　6cm"
+    "note": "2本目の花芽確認　6cm",
+    "note_en": "Second flower bud seen, 6 cm"
    }
   ]
  },
@@ -70,66 +93,90 @@
   "origin": "observed",
   "license_of_notes": "CC-BY-SA-4.0",
   "note": "農薬・資材の名前が出てくる記録は、栽培者が使った事実の記録で、使い方を勧めるものではない。使うときは製品のラベルの適用と使用方法に従うこと。 Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "note_en": "Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
   "events": [
    {
     "date": "2026-04-24",
     "type": "迎え入れ",
+    "type_en": "Acquisition",
     "note": ""
    },
    {
     "date": "2026-05-07",
     "type": "観察",
-    "note": "新芽は順調に育成中"
+    "type_en": "Observation",
+    "note": "新芽は順調に育成中",
+    "note_en": "The new shoot is growing well"
    },
    {
     "date": "2026-06-09",
     "type": "観察",
-    "note": "新葉0.5cm 新根2　葉数4　葉の状態は充実　根の張りが弱い　植替えた方がよいかも"
+    "type_en": "Observation",
+    "note": "新葉0.5cm 新根2　葉数4　葉の状態は充実　根の張りが弱い　植替えた方がよいかも",
+    "note_en": "New leaf 0.5 cm; 2 new roots; 4 leaves; leaves well filled out; weak root system; may be better to repot"
    },
    {
     "date": "2026-06-12",
     "type": "剪定",
-    "note": "枯れた根の除去"
+    "type_en": "Pruning",
+    "note": "枯れた根の除去",
+    "note_en": "Dead roots removed"
    },
    {
     "date": "2026-08-01",
     "type": "観察",
-    "note": "新葉確認　0.5cm 合計5葉"
+    "type_en": "Observation",
+    "note": "新葉確認　0.5cm 合計5葉",
+    "note_en": "New leaf seen, 0.5 cm; 5 leaves in total"
    },
    {
     "date": "2026-10-04",
     "type": "観察",
-    "note": "花芽確認　0.5cm"
+    "type_en": "Observation",
+    "note": "花芽確認　0.5cm",
+    "note_en": "Flower bud seen, 0.5 cm"
    },
    {
     "date": "2026-10-10",
     "type": "観察",
-    "note": "花芽らしきもの確認　0.5cm"
+    "type_en": "Observation",
+    "note": "花芽らしきもの確認　0.5cm",
+    "note_en": "Something like a flower bud seen, 0.5 cm"
    },
    {
     "date": "2026-10-14",
     "type": "観察",
-    "note": "花茎伸長中　4cm"
+    "type_en": "Observation",
+    "note": "花茎伸長中　4cm",
+    "note_en": "Flower spike extending, 4 cm"
    },
    {
     "date": "2026-11-12",
     "type": "観察",
-    "note": "花芽確認　18cm"
+    "type_en": "Observation",
+    "note": "花芽確認　18cm",
+    "note_en": "Flower spike seen, 18 cm"
    },
    {
     "date": "2026-11-17",
     "type": "観察",
-    "note": "花芽確認　21cm"
+    "type_en": "Observation",
+    "note": "花芽確認　21cm",
+    "note_en": "Flower bud seen, 21 cm"
    },
    {
     "date": "2026-12-04",
     "type": "観察",
-    "note": "症状の進行なし。ハダニなし。上の葉に紫褐色の筋と黄色の斑点（黄斑は 10/23 からのウイルス疑いの株と同じ型）。葉の表に蜜（べたつく水滴）が出ている。葉裏・付け根にカイガラムシなし（確認）。右側に暗緑色の水浸状の斑が数か所あり、広がらないか見る"
+    "type_en": "Observation",
+    "note": "症状の進行なし。ハダニなし。上の葉に紫褐色の筋と黄色の斑点（黄斑は 10/23 からのウイルス疑いの株と同じ型）。葉の表に蜜（べたつく水滴）が出ている。葉裏・付け根にカイガラムシなし（確認）。右側に暗緑色の水浸状の斑が数か所あり、広がらないか見る",
+    "note_en": "No progression of symptoms. No spider mites. Purple-brown streaks and yellow spots on the upper leaves (the yellow spots are the same type as on the plant suspected of a virus since 10/23). Nectar (sticky droplets) on the upper leaf surfaces. No scale insects on the undersides or bases of the leaves (checked). Several dark green water-soaked spots on the right side; watch whether they spread"
    },
    {
     "date": "2026-12-06",
     "type": "観察",
-    "note": "2本目の花芽確認　6cm"
+    "type_en": "Observation",
+    "note": "2本目の花芽確認　6cm",
+    "note_en": "Second flower bud seen, 6 cm"
    }
   ]
  },
@@ -269,6 +316,7 @@
    }
   ],
   "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
+  "note_en": "basis: individual = watering recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\") expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "count_30d": 8,
   "mean_interval_days_30d": 4.3,
   "last": "2026-12-12"
@@ -282,7 +330,8 @@
      "b": "2026-06-05",
      "n": 15,
      "r": 16,
-     "t": "ハイポネックス 3000倍"
+     "t": "ハイポネックス 3000倍",
+     "t_en": "Hyponex 1:3000"
     },
     {
      "a": "2026-06-10",
@@ -290,8 +339,13 @@
      "n": 21,
      "r": 21,
      "t": "ガビオタ 4000倍＋HB-101 10000倍",
+     "t_en": "Gaviota 1:4000 + HB-101 1:10000",
      "h": [
       "霧吹き",
+      ""
+     ],
+     "h_en": [
+      "Misting",
       ""
      ]
     },
@@ -300,42 +354,48 @@
      "b": "2026-06-21",
      "n": 1,
      "r": 1,
-     "t": "ガビオタ 2000倍＋HB-101 5000倍"
+     "t": "ガビオタ 2000倍＋HB-101 5000倍",
+     "t_en": "Gaviota 1:2000 + HB-101 1:5000"
     },
     {
      "a": "2026-06-28",
      "b": "2026-07-08",
      "n": 2,
      "r": 2,
-     "t": "ガビオタ 2000倍＋HB-101 10000倍"
+     "t": "ガビオタ 2000倍＋HB-101 10000倍",
+     "t_en": "Gaviota 1:2000 + HB-101 1:10000"
     },
     {
      "a": "2026-07-23",
      "b": "2026-08-09",
      "n": 4,
      "r": 4,
-     "t": "ガビオタ 2000倍＋HB-101 5000倍"
+     "t": "ガビオタ 2000倍＋HB-101 5000倍",
+     "t_en": "Gaviota 1:2000 + HB-101 1:5000"
     },
     {
      "a": "2026-09-12",
      "b": "2026-10-05",
      "n": 10,
      "r": 10,
-     "t": "ガビオタ 4000倍＋HB-101 10000倍"
+     "t": "ガビオタ 4000倍＋HB-101 10000倍",
+     "t_en": "Gaviota 1:4000 + HB-101 1:10000"
     },
     {
      "a": "2026-10-07",
      "b": "2026-10-16",
      "n": 6,
      "r": 6,
-     "t": "ガビオタ 5000倍＋HB-101 10000倍"
+     "t": "ガビオタ 5000倍＋HB-101 10000倍",
+     "t_en": "Gaviota 1:5000 + HB-101 1:10000"
     },
     {
      "a": "2026-10-19",
      "b": "2026-11-27",
      "n": 15,
      "r": 15,
-     "t": "ガビオタ 5000倍＋硫酸マグネシウム 16666倍＋HB-101 10000倍"
+     "t": "ガビオタ 5000倍＋硫酸マグネシウム 16666倍＋HB-101 10000倍",
+     "t_en": "Gaviota 1:5000 + magnesium sulfate 1:16666 + HB-101 1:10000"
     },
     {
      "a": "2026-12-09",
@@ -343,6 +403,7 @@
      "n": 1,
      "r": 1,
      "t": "OATハウスA処方 0.4単位",
+     "t_en": "OAT House A formula, 0.4 units",
      "ec": [
       1143,
       1143
@@ -357,7 +418,8 @@
      "モルコート2g　直撒き"
     ]
    ],
-   "rule": "3回に1回"
+   "rule": "3回に1回",
+   "rule_en": "Every 3rd watering"
   }
  },
  "pot_weight": {
@@ -367,102 +429,122 @@
    {
     "date": "2026-11-12",
     "grams": 786,
-    "note": "灌水後"
+    "note": "灌水後",
+    "note_en": "After watering"
    },
    {
     "date": "2026-11-13",
     "grams": 754,
-    "note": "測定"
+    "note": "測定",
+    "note_en": "Measurement"
    },
    {
     "date": "2026-11-14",
     "grams": 737,
-    "note": "測定"
+    "note": "測定",
+    "note_en": "Measurement"
    },
    {
     "date": "2026-11-15",
     "grams": 729,
-    "note": "測定"
+    "note": "測定",
+    "note_en": "Measurement"
    },
    {
     "date": "2026-11-17",
     "grams": 710,
-    "note": "灌水前"
+    "note": "灌水前",
+    "note_en": "Before watering"
    },
    {
     "date": "2026-11-17",
     "grams": 801,
-    "note": "灌水後"
+    "note": "灌水後",
+    "note_en": "After watering"
    },
    {
     "date": "2026-11-18",
     "grams": 767,
-    "note": "測定"
+    "note": "測定",
+    "note_en": "Measurement"
    },
    {
     "date": "2026-11-19",
     "grams": 752,
-    "note": "測定"
+    "note": "測定",
+    "note_en": "Measurement"
    },
    {
     "date": "2026-11-20",
     "grams": 748,
-    "note": "測定"
+    "note": "測定",
+    "note_en": "Measurement"
    },
    {
     "date": "2026-11-21",
     "grams": 708,
-    "note": "測定"
+    "note": "測定",
+    "note_en": "Measurement"
    },
    {
     "date": "2026-11-21",
     "grams": 787,
-    "note": "灌水後"
+    "note": "灌水後",
+    "note_en": "After watering"
    },
    {
     "date": "2026-11-22",
     "grams": 710,
-    "note": "測定"
+    "note": "測定",
+    "note_en": "Measurement"
    },
    {
     "date": "2026-11-26",
     "grams": 742,
-    "note": "測定"
+    "note": "測定",
+    "note_en": "Measurement"
    },
    {
     "date": "2026-11-27",
     "grams": 736,
-    "note": "灌水前"
+    "note": "灌水前",
+    "note_en": "Before watering"
    },
    {
     "date": "2026-11-27",
     "grams": 801,
-    "note": "灌水後"
+    "note": "灌水後",
+    "note_en": "After watering"
    },
    {
     "date": "2026-11-29",
     "grams": 758,
-    "note": "灌水前"
+    "note": "灌水前",
+    "note_en": "Before watering"
    },
    {
     "date": "2026-12-05",
     "grams": 761,
-    "note": "測定"
+    "note": "測定",
+    "note_en": "Measurement"
    },
    {
     "date": "2026-12-06",
     "grams": 751,
-    "note": "灌水前"
+    "note": "灌水前",
+    "note_en": "Before watering"
    },
    {
     "date": "2026-12-06",
     "grams": 806,
-    "note": "灌水後"
+    "note": "灌水後",
+    "note_en": "After watering"
    },
    {
     "date": "2026-12-08",
     "grams": 763,
-    "note": "測定"
+    "note": "測定",
+    "note_en": "Measurement"
    }
   ]
  },
@@ -474,6 +556,7 @@
  "light": {
   "origin": "derived",
   "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "method_en": "Daily light integral (DLI) estimated per location from measurements with the DANOPLUS light meter. Rank A/B/C indicates how firm the basis is",
   "unit": "mol/m2/day",
   "daily": [
    {
@@ -603,13 +686,27 @@
  "purchase": {
   "origin": "observed",
   "source": "店59",
-  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
+  "source_en": "Shop 59",
+  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined.",
+  "note_en": "Purchase source as a code (店01…, 'Shop 01…'); the mapping to real shops is not published. own_propagation = own propagation, gift = gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
  },
  "credit": {
   "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-12 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
   "author": "寧樹庵 (Yasukian)",
+  "author_en": "Yasukian (寧樹庵)",
   "license_numeric_data": "CC-BY-4.0",
   "license_text_and_photos": "CC-BY-SA-4.0",
-  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors."
+  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors.",
+  "disclaimer_en": "We take great care to keep the data accurate, but the records and computed values may contain errors."
+ },
+ "translation": {
+  "original_language": "ja",
+  "authoritative": "ja",
+  "fields": "Every Japanese text field k has an English translation in k_en (a list for lists). / 日本語の欄 k の英訳は k_en。",
+  "origin": "ai_translated",
+  "translator": "Claude (Anthropic), translated once and stored; reviewed terms are in the glossary",
+  "note": "English text is a machine translation of the grower's Japanese records and texts. The Japanese original is authoritative; when in doubt, read it. Numbers, dates and measured values are not translated and are identical. 英訳は AI による翻訳。原文（日本語）が正。数値・日付・実測値は訳していない。",
+  "glossary": "https://yasukian.github.io/hitohachi-zukan/glossary.json"
  }
 }

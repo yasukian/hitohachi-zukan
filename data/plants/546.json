@@ -3,32 +3,48 @@
  "name": "Phalaenopsis A-San Golden Ball",
  "scientific_name": "Phalaenopsis A-San Golden Ball",
  "category": "洋ラン",
+ "category_en": "Tropical orchids",
  "kind": "胡蝶蘭",
+ "kind_en": "Phalaenopsis (moth orchids)",
  "family": "ラン科",
+ "family_en": "Orchidaceae",
  "genus": "Phalaenopsis 属",
+ "genus_en": "Genus Phalaenopsis",
  "origin_region": "東南アジアの熱帯（原種の自生地）",
+ "origin_region_en": "Tropical Southeast Asia (native habitat of the species)",
  "acquired": "2026-11-23",
  "location": "室内のラン棚（LEDの光）",
+ "location_en": "Indoor orchid rack (LED light)",
  "pot": "ポリポット 2.5号（長鉢）",
+ "pot_en": "Poly pot size 2.5 (tall)",
  "substrate": "水苔",
+ "substrate_en": "Sphagnum moss",
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
   "text": "胡蝶蘭の交配種のひと鉢。2026年11月に迎え、19日が経つ。ふるさとは東南アジアの熱帯（原種の自生地）。花芽やつぼみがあり、開花を待っている。これまでに21件の世話と観察を記録した。",
+  "text_en": "A Phalaenopsis hybrid in a pot. Acquired in November 2026; 19 days since. Native to Tropical Southeast Asia (native habitat of the species). It has flower buds and is waiting to bloom. 21 care and observation records so far.",
   "trivia": [
    "学名ファレノプシスは、ギリシャ語で「蛾に似たもの」の意味。和名は蝶に、学名は蛾に見立てている。",
    "胡蝶蘭は夜に気孔を開いて二酸化炭素を取り込み、昼は閉じて水分を守る。乾いた樹上で暮らすための工夫である。",
    "ランの種はほこりのように小さく、養分をほとんど持たない。自然界では、菌から栄養をもらって初めて芽を出す。"
+  ],
+  "trivia_en": [
+   "The scientific name Phalaenopsis is Greek for 'moth-like'. The Japanese name likens it to a butterfly, the scientific name to a moth.",
+   "Phalaenopsis opens its stomata at night to take in carbon dioxide and closes them by day to save water — an adaptation for life on dry tree branches.",
+   "Orchid seeds are as small as dust and carry almost no nutrients. In nature they germinate only after receiving nourishment from fungi."
   ]
  },
  "current_status": {
   "origin": "observed",
   "date": "2026-12-07",
-  "text": "写真の所見　葉は明るい黄緑でつやあり、病斑なし。花茎が伸びて蕾がつき始めている。根は鉢上に出て健全"
+  "text": "写真の所見　葉は明るい黄緑でつやあり、病斑なし。花茎が伸びて蕾がつき始めている。根は鉢上に出て健全",
+  "text_en": "Photo findings: leaves bright yellow-green and glossy, no lesions. The flower spike is extending and buds are starting to form. Roots emerge above the pot; healthy"
  },
  "flowering": {
   "origin": "observed",
   "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "about_en": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered.",
   "bloom_recorded": false,
   "current_state_last_45_days": {
    "state": "bud_or_spike",
@@ -38,12 +54,14 @@
    {
     "date": "2026-11-23",
     "detected": "bud_or_spike",
-    "note": "葉3枚（実測）　葉は明るい緑で張りあり　細い花茎1本が斜めに伸びる（節あり、先端は緑色、蕾かは不明）　太い気根が鉢縁の上を巻くように多数　一部の根は褐色に枯れる　緑色の根先1本"
+    "note": "葉3枚（実測）　葉は明るい緑で張りあり　細い花茎1本が斜めに伸びる（節あり、先端は緑色、蕾かは不明）　太い気根が鉢縁の上を巻くように多数　一部の根は褐色に枯れる　緑色の根先1本",
+    "note_en": "3 leaves (measured). Leaves bright green and firm. One thin flower stem extends diagonally (with nodes, tip green, unclear whether a bud). Many thick aerial roots coil over the pot rim. Some roots dead brown. One green root tip"
    },
    {
     "date": "2026-12-07",
     "detected": "bud_or_spike",
-    "note": "写真の所見　葉は明るい黄緑でつやあり、病斑なし。花茎が伸びて蕾がつき始めている。根は鉢上に出て健全"
+    "note": "写真の所見　葉は明るい黄緑でつやあり、病斑なし。花茎が伸びて蕾がつき始めている。根は鉢上に出て健全",
+    "note_en": "Photo findings: leaves bright yellow-green and glossy, no lesions. The flower spike is extending and buds are starting to form. Roots emerge above the pot; healthy"
    }
   ]
  },
@@ -51,21 +69,27 @@
   "origin": "observed",
   "license_of_notes": "CC-BY-SA-4.0",
   "note": "農薬・資材の名前が出てくる記録は、栽培者が使った事実の記録で、使い方を勧めるものではない。使うときは製品のラベルの適用と使用方法に従うこと。 Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "note_en": "Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
   "events": [
    {
     "date": "2026-11-23",
     "type": "迎え入れ",
+    "type_en": "Acquisition",
     "note": ""
    },
    {
     "date": "2026-11-23",
     "type": "観察",
-    "note": "葉3枚（実測）　葉は明るい緑で張りあり　細い花茎1本が斜めに伸びる（節あり、先端は緑色、蕾かは不明）　太い気根が鉢縁の上を巻くように多数　一部の根は褐色に枯れる　緑色の根先1本"
+    "type_en": "Observation",
+    "note": "葉3枚（実測）　葉は明るい緑で張りあり　細い花茎1本が斜めに伸びる（節あり、先端は緑色、蕾かは不明）　太い気根が鉢縁の上を巻くように多数　一部の根は褐色に枯れる　緑色の根先1本",
+    "note_en": "3 leaves (measured). Leaves bright green and firm. One thin flower stem extends diagonally (with nodes, tip green, unclear whether a bud). Many thick aerial roots coil over the pot rim. Some roots dead brown. One green root tip"
    },
    {
     "date": "2026-12-07",
     "type": "観察",
-    "note": "写真の所見　葉は明るい黄緑でつやあり、病斑なし。花茎が伸びて蕾がつき始めている。根は鉢上に出て健全"
+    "type_en": "Observation",
+    "note": "写真の所見　葉は明るい黄緑でつやあり、病斑なし。花茎が伸びて蕾がつき始めている。根は鉢上に出て健全",
+    "note_en": "Photo findings: leaves bright yellow-green and glossy, no lesions. The flower spike is extending and buds are starting to form. Roots emerge above the pot; healthy"
    }
   ]
  },
@@ -125,6 +149,7 @@
    }
   ],
   "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
+  "note_en": "basis: individual = watering recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\") expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "count_30d": 9,
   "mean_interval_days_30d": 2.4,
   "last": "2026-12-12"
@@ -138,7 +163,8 @@
      "b": "2026-11-27",
      "n": 2,
      "r": 2,
-     "t": "ガビオタ 5000倍＋硫酸マグネシウム 16666倍＋HB-101 10000倍"
+     "t": "ガビオタ 5000倍＋硫酸マグネシウム 16666倍＋HB-101 10000倍",
+     "t_en": "Gaviota 1:5000 + magnesium sulfate 1:16666 + HB-101 1:10000"
     },
     {
      "a": "2026-12-04",
@@ -146,6 +172,7 @@
      "n": 1,
      "r": 1,
      "t": "OATハウスA処方 0.4倍濃度",
+     "t_en": "OAT House A formula, 0.4× strength",
      "ec": [
       1392,
       1392
@@ -158,6 +185,7 @@
      "n": 1,
      "r": 1,
      "t": "OATハウスA処方 0.4単位",
+     "t_en": "OAT House A formula, 0.4 units",
      "ec": [
       1040,
       1040
@@ -165,7 +193,8 @@
      "un": 0
     }
    ],
-   "rule": "3回に1回"
+   "rule": "3回に1回",
+   "rule_en": "Every 3rd watering"
   }
  },
  "ppfd": {
@@ -176,6 +205,7 @@
  "light": {
   "origin": "derived",
   "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "method_en": "Daily light integral (DLI) estimated per location from measurements with the DANOPLUS light meter. Rank A/B/C indicates how firm the basis is",
   "unit": "mol/m2/day",
   "daily": [
    {
@@ -225,7 +255,9 @@
  "purchase": {
   "origin": "observed",
   "source": "店74",
-  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
+  "source_en": "Shop 74",
+  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined.",
+  "note_en": "Purchase source as a code (店01…, 'Shop 01…'); the mapping to real shops is not published. own_propagation = own propagation, gift = gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
  },
  "photos": [
   {
@@ -300,11 +332,24 @@
   }
  ],
  "photos_note": "写真の背景のグレーシートは、ホワイトバランスを補正するための基準として意図的に写している。金属製の直尺（金尺）が写っている写真は、株の大きさの目安として置いたもの（写真の解像度によっては目盛りを読めないことがある）。写真は撮影情報（EXIF）を付けずに保存している。 The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
+ "photos_note_en": "The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
  "credit": {
   "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-12 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
   "author": "寧樹庵 (Yasukian)",
+  "author_en": "Yasukian (寧樹庵)",
   "license_numeric_data": "CC-BY-4.0",
   "license_text_and_photos": "CC-BY-SA-4.0",
-  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors."
+  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors.",
+  "disclaimer_en": "We take great care to keep the data accurate, but the records and computed values may contain errors."
+ },
+ "translation": {
+  "original_language": "ja",
+  "authoritative": "ja",
+  "fields": "Every Japanese text field k has an English translation in k_en (a list for lists). / 日本語の欄 k の英訳は k_en。",
+  "origin": "ai_translated",
+  "translator": "Claude (Anthropic), translated once and stored; reviewed terms are in the glossary",
+  "note": "English text is a machine translation of the grower's Japanese records and texts. The Japanese original is authoritative; when in doubt, read it. Numbers, dates and measured values are not translated and are identical. 英訳は AI による翻訳。原文（日本語）が正。数値・日付・実測値は訳していない。",
+  "glossary": "https://yasukian.github.io/hitohachi-zukan/glossary.json"
  }
 }

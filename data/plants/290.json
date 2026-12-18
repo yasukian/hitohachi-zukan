@@ -3,31 +3,46 @@
  "name": "Cattleya intermedia SF228-8 'Ishihama 5'",
  "scientific_name": "Cattleya intermedia SF228-8 'Ishihama 5'",
  "category": "洋ラン",
+ "category_en": "Tropical orchids",
  "kind": "カトレア",
+ "kind_en": "Cattleya",
  "family": "ラン科",
+ "family_en": "Orchidaceae",
  "genus": "Cattleya 属",
+ "genus_en": "Genus Cattleya",
  "origin_region": "中南米",
+ "origin_region_en": "Central and South America",
  "acquired": "2026-02-10",
  "location": "室内のラン棚（LEDの光）",
+ "location_en": "Indoor orchid rack (LED light)",
  "substrate": "苔玉",
+ "substrate_en": "Moss ball (kokedama)",
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
   "text": "カトレアの原種のひと鉢。2026年2月に迎え、305日が経つ。ふるさとは中南米。これまでに184件の世話と観察を記録した。",
+  "text_en": "A Cattleya species in a pot. Acquired in February 2026; 305 days since. Native to Central and South America. 184 care and observation records so far.",
   "trivia": [
    "カトレアの名は、19世紀の英国の園芸家ウィリアム・カトレイにちなむ。",
    "水をためるふくらんだ茎を「バルブ」と呼ぶ。乾季のある土地で生きのびるための貯水タンクである。",
    "ランの種はほこりのように小さく、養分をほとんど持たない。自然界では、菌から栄養をもらって初めて芽を出す。"
+  ],
+  "trivia_en": [
+   "The genus Cattleya is named after William Cattley, a 19th-century English horticulturist.",
+   "The swollen, water-storing stem is called a pseudobulb ('bulb'). It is a water tank for surviving in places with a dry season.",
+   "Orchid seeds are as small as dust and carry almost no nutrients. In nature they germinate only after receiving nourishment from fungi."
   ]
  },
  "current_status": {
   "origin": "observed",
   "date": "2026-11-02",
-  "text": "リードバルブの2枚の葉の間に数mmの乾いた淡褐色の突起のみで、7月のシースは育たず作落ちとみられる　別のバルブ2本に切り口のある乾いたシースの残り　葉は黄緑色"
+  "text": "リードバルブの2枚の葉の間に数mmの乾いた淡褐色の突起のみで、7月のシースは育たず作落ちとみられる　別のバルブ2本に切り口のある乾いたシースの残り　葉は黄緑色",
+  "text_en": "Between the 2 leaves of the lead pseudobulb there is only a dry, pale brown projection a few mm long; the July sheath did not develop and this looks like a poor flowering year. Dry remnants of sheaths with cut ends on 2 other pseudobulbs. Leaves yellow-green"
  },
  "flowering": {
   "origin": "observed",
   "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "about_en": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered.",
   "bloom_recorded": true,
   "current_state_last_45_days": {
    "state": "ended",
@@ -37,37 +52,44 @@
    {
     "date": "2026-02-19",
     "detected": "bud_or_spike",
-    "note": "シースからつぼみが2つ出る　蜜が多い"
+    "note": "シースからつぼみが2つ出る　蜜が多い",
+    "note_en": "Two buds emerging from the sheath; lots of nectar"
    },
    {
     "date": "2026-03-02",
     "detected": "blooming",
-    "note": "開花間近"
+    "note": "開花間近",
+    "note_en": "About to flower"
    },
    {
     "date": "2026-03-04",
     "detected": "blooming",
-    "note": "１輪開花　薄いピンク色　花から蜜が出ている"
+    "note": "１輪開花　薄いピンク色　花から蜜が出ている",
+    "note_en": "1 flower open, pale pink; nectar coming from the flower"
    },
    {
     "date": "2026-03-21",
     "detected": "blooming",
-    "note": "開花中"
+    "note": "開花中",
+    "note_en": "In bloom"
    },
    {
     "date": "2026-07-08",
     "detected": "bud_or_spike",
-    "note": "苔玉はしっかり湿っている。新芽にシース形成確認。1cm"
+    "note": "苔玉はしっかり湿っている。新芽にシース形成確認。1cm",
+    "note_en": "The moss ball is thoroughly moist. Sheath formation seen on the new shoot, 1 cm"
    },
    {
     "date": "2026-07-12",
     "detected": "bud_or_spike",
-    "note": "新芽の中にシース確認　0.5ｃｍ"
+    "note": "新芽の中にシース確認　0.5ｃｍ",
+    "note_en": "Sheath seen inside the new shoot, 0.5 cm"
    },
    {
     "date": "2026-11-02",
     "detected": "ended",
-    "note": "リードバルブの2枚の葉の間に数mmの乾いた淡褐色の突起のみで、7月のシースは育たず作落ちとみられる　別のバルブ2本に切り口のある乾いたシースの残り　葉は黄緑色"
+    "note": "リードバルブの2枚の葉の間に数mmの乾いた淡褐色の突起のみで、7月のシースは育たず作落ちとみられる　別のバルブ2本に切り口のある乾いたシースの残り　葉は黄緑色",
+    "note_en": "Between the 2 leaves of the lead pseudobulb there is only a dry, pale brown projection a few mm long; the July sheath did not develop and this looks like a poor flowering year. Dry remnants of sheaths with cut ends on 2 other pseudobulbs. Leaves yellow-green"
    }
   ]
  },
@@ -75,91 +97,125 @@
   "origin": "observed",
   "license_of_notes": "CC-BY-SA-4.0",
   "note": "農薬・資材の名前が出てくる記録は、栽培者が使った事実の記録で、使い方を勧めるものではない。使うときは製品のラベルの適用と使用方法に従うこと。 Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "note_en": "Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
   "events": [
    {
     "date": "2026-02-10",
     "type": "迎え入れ",
+    "type_en": "Acquisition",
     "note": ""
    },
    {
     "date": "2026-02-11",
     "type": "剪定",
-    "note": "枯れている根を除去"
+    "type_en": "Pruning",
+    "note": "枯れている根を除去",
+    "note_en": "Dying roots removed"
    },
    {
     "date": "2026-02-19",
     "type": "観察",
-    "note": "シースからつぼみが2つ出る　蜜が多い"
+    "type_en": "Observation",
+    "note": "シースからつぼみが2つ出る　蜜が多い",
+    "note_en": "Two buds emerging from the sheath; lots of nectar"
    },
    {
     "date": "2026-02-23",
     "type": "観察",
-    "note": "1輪は落ちる、1輪は大きく膨らむ、蜜が出ている"
+    "type_en": "Observation",
+    "note": "1輪は落ちる、1輪は大きく膨らむ、蜜が出ている",
+    "note_en": "One flower drops, one swells greatly; nectar is coming out"
    },
    {
     "date": "2026-03-02",
     "type": "観察",
-    "note": "開花間近"
+    "type_en": "Observation",
+    "note": "開花間近",
+    "note_en": "About to flower"
    },
    {
     "date": "2026-03-04",
     "type": "観察",
-    "note": "１輪開花　薄いピンク色　花から蜜が出ている"
+    "type_en": "Observation",
+    "note": "１輪開花　薄いピンク色　花から蜜が出ている",
+    "note_en": "1 flower open, pale pink; nectar coming from the flower"
    },
    {
     "date": "2026-03-21",
     "type": "観察",
-    "note": "開花中"
+    "type_en": "Observation",
+    "note": "開花中",
+    "note_en": "In bloom"
    },
    {
     "date": "2026-03-29",
     "type": "剪定",
-    "note": "機能不全の根を除去"
+    "type_en": "Pruning",
+    "note": "機能不全の根を除去",
+    "note_en": "Non-functioning roots removed"
    },
    {
     "date": "2026-04-23",
     "type": "観察",
-    "note": "トップバルブ基部に新芽確認　0.3ｃｍ　根は多数で旺盛"
+    "type_en": "Observation",
+    "note": "トップバルブ基部に新芽確認　0.3ｃｍ　根は多数で旺盛",
+    "note_en": "New shoot seen at the base of the top pseudobulb, 0.3 cm; many vigorous roots"
    },
    {
     "date": "2026-05-27",
     "type": "観察",
-    "note": "新芽確認 実測6.5cm　生長点のある根多数確認"
+    "type_en": "Observation",
+    "note": "新芽確認 実測6.5cm　生長点のある根多数確認",
+    "note_en": "New shoot seen, measured 6.5 cm; many roots with growing tips seen"
    },
    {
     "date": "2026-06-12",
     "type": "剪定",
-    "note": "雑草の除去"
+    "type_en": "Pruning",
+    "note": "雑草の除去",
+    "note_en": "Weeds removed"
    },
    {
     "date": "2026-06-29",
     "type": "観察",
-    "note": "新芽伸張　18cm"
+    "type_en": "Observation",
+    "note": "新芽伸張　18cm",
+    "note_en": "New shoot extending, 18 cm"
    },
    {
     "date": "2026-07-08",
     "type": "剪定",
-    "note": "雑草の除去"
+    "type_en": "Pruning",
+    "note": "雑草の除去",
+    "note_en": "Weeds removed"
    },
    {
     "date": "2026-07-08",
     "type": "観察",
-    "note": "苔玉はしっかり湿っている。新芽にシース形成確認。1cm"
+    "type_en": "Observation",
+    "note": "苔玉はしっかり湿っている。新芽にシース形成確認。1cm",
+    "note_en": "The moss ball is thoroughly moist. Sheath formation seen on the new shoot, 1 cm"
    },
    {
     "date": "2026-07-12",
     "type": "観察",
-    "note": "新芽の中にシース確認　0.5ｃｍ"
+    "type_en": "Observation",
+    "note": "新芽の中にシース確認　0.5ｃｍ",
+    "note_en": "Sheath seen inside the new shoot, 0.5 cm"
    },
    {
     "date": "2026-09-26",
     "type": "観察",
-    "note": "新芽確認　15cm と　10cm"
+    "type_en": "Observation",
+    "note": "新芽確認　15cm と　10cm",
+    "note_en": "New shoots seen, 15 cm and 10 cm"
    },
    {
     "date": "2026-11-02",
     "type": "観察",
-    "note": "リードバルブの2枚の葉の間に数mmの乾いた淡褐色の突起のみで、7月のシースは育たず作落ちとみられる　別のバルブ2本に切り口のある乾いたシースの残り　葉は黄緑色"
+    "type_en": "Observation",
+    "note": "リードバルブの2枚の葉の間に数mmの乾いた淡褐色の突起のみで、7月のシースは育たず作落ちとみられる　別のバルブ2本に切り口のある乾いたシースの残り　葉は黄緑色",
+    "note_en": "Between the 2 leaves of the lead pseudobulb there is only a dry, pale brown projection a few mm long; the July sheath did not develop and this looks like a poor flowering year. Dry remnants of sheaths with cut ends on 2 other pseudobulbs. Leaves yellow-green"
    }
   ]
  },
@@ -344,6 +400,7 @@
    }
   ],
   "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
+  "note_en": "basis: individual = watering recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\") expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "count_30d": 8,
   "mean_interval_days_30d": 3.9,
   "last": "2026-12-12"
@@ -358,8 +415,12 @@
      "n": 1,
      "r": 1,
      "t": "ハイポネックス 10000倍",
+     "t_en": "Hyponex 1:10000",
      "h": [
       "どぼづけ"
+     ],
+     "h_en": [
+      "Immersion (pot dunked)"
      ]
     },
     {
@@ -368,8 +429,12 @@
      "n": 1,
      "r": 1,
      "t": "ハイポネックス 1000倍",
+     "t_en": "Hyponex 1:1000",
      "h": [
       "どぼづけ"
+     ],
+     "h_en": [
+      "Immersion (pot dunked)"
      ]
     },
     {
@@ -378,8 +443,12 @@
      "n": 4,
      "r": 4,
      "t": "ハイポネックス 1000倍",
+     "t_en": "Hyponex 1:1000",
      "h": [
       "どぼづけ"
+     ],
+     "h_en": [
+      "Immersion (pot dunked)"
      ]
     },
     {
@@ -388,8 +457,13 @@
      "n": 12,
      "r": 12,
      "t": "ハイポネックス 3000倍",
+     "t_en": "Hyponex 1:3000",
      "h": [
       "どぼづけ",
+      ""
+     ],
+     "h_en": [
+      "Immersion (pot dunked)",
       ""
      ]
     },
@@ -399,8 +473,13 @@
      "n": 48,
      "r": 48,
      "t": "ガビオタ 4000倍＋HB-101 10000倍",
+     "t_en": "Gaviota 1:4000 + HB-101 1:10000",
      "h": [
       "霧吹き",
+      ""
+     ],
+     "h_en": [
+      "Misting",
       ""
      ]
     },
@@ -410,8 +489,12 @@
      "n": 2,
      "r": 2,
      "t": "ガビオタneo 4000倍",
+     "t_en": "Gaviota neo 1:4000",
      "h": [
       "霧吹き"
+     ],
+     "h_en": [
+      "Misting"
      ]
     },
     {
@@ -420,8 +503,12 @@
      "n": 1,
      "r": 1,
      "t": "ガビオタ 4000倍＋HB-101 10000倍＋リキダス 1000倍",
+     "t_en": "Gaviota 1:4000 + HB-101 1:10000 + Liquidus 1:1000",
      "h": [
       "霧吹き"
+     ],
+     "h_en": [
+      "Misting"
      ]
     },
     {
@@ -430,8 +517,12 @@
      "n": 1,
      "r": 1,
      "t": "ハイポネックス 1000倍＋HB-101 10000倍",
+     "t_en": "Hyponex 1:1000 + HB-101 1:10000",
      "h": [
       "どぼづけ"
+     ],
+     "h_en": [
+      "Immersion (pot dunked)"
      ]
     },
     {
@@ -439,7 +530,8 @@
      "b": "2026-08-09",
      "n": 1,
      "r": 1,
-     "t": "ガビオタ 2000倍＋HB-101 5000倍"
+     "t": "ガビオタ 2000倍＋HB-101 5000倍",
+     "t_en": "Gaviota 1:2000 + HB-101 1:5000"
     },
     {
      "a": "2026-09-30",
@@ -447,8 +539,12 @@
      "n": 1,
      "r": 1,
      "t": "ハイポネックス 4000倍",
+     "t_en": "Hyponex 1:4000",
      "h": [
       "どぼづけ"
+     ],
+     "h_en": [
+      "Immersion (pot dunked)"
      ]
     },
     {
@@ -457,8 +553,12 @@
      "n": 6,
      "r": 7,
      "t": "ガビオタ 5000倍＋HB-101 10000倍",
+     "t_en": "Gaviota 1:5000 + HB-101 1:10000",
      "h": [
       "霧吹き"
+     ],
+     "h_en": [
+      "Misting"
      ]
     },
     {
@@ -467,8 +567,12 @@
      "n": 20,
      "r": 20,
      "t": "ガビオタ 5000倍＋硫酸マグネシウム 16666倍＋HB-101 10000倍",
+     "t_en": "Gaviota 1:5000 + magnesium sulfate 1:16666 + HB-101 1:10000",
      "h": [
       "霧吹き"
+     ],
+     "h_en": [
+      "Misting"
      ]
     },
     {
@@ -477,8 +581,12 @@
      "n": 1,
      "r": 1,
      "t": "OATハウスA処方 0.4倍濃度",
+     "t_en": "OAT House A formula, 0.4× strength",
      "h": [
       "霧吹き"
+     ],
+     "h_en": [
+      "Misting"
      ],
      "ec": [
       1392,
@@ -492,8 +600,12 @@
      "n": 1,
      "r": 1,
      "t": "OATハウスA処方 0.4単位",
+     "t_en": "OAT House A formula, 0.4 units",
      "h": [
       "どぼづけ"
+     ],
+     "h_en": [
+      "Immersion (pot dunked)"
      ],
      "ec": [
       1040,
@@ -502,7 +614,8 @@
      "un": 0
     }
    ],
-   "rule": "3回に1回"
+   "rule": "3回に1回",
+   "rule_en": "Every 3rd watering"
   }
  },
  "ppfd": {
@@ -513,6 +626,7 @@
  "light": {
   "origin": "derived",
   "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "method_en": "Daily light integral (DLI) estimated per location from measurements with the DANOPLUS light meter. Rank A/B/C indicates how firm the basis is",
   "unit": "mol/m2/day",
   "daily": [
    {
@@ -642,7 +756,9 @@
  "purchase": {
   "origin": "observed",
   "source": "店39",
-  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
+  "source_en": "Shop 39",
+  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined.",
+  "note_en": "Purchase source as a code (店01…, 'Shop 01…'); the mapping to real shops is not published. own_propagation = own propagation, gift = gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
  },
  "photos": [
   {
@@ -689,11 +805,24 @@
   }
  ],
  "photos_note": "写真の背景のグレーシートは、ホワイトバランスを補正するための基準として意図的に写している。金属製の直尺（金尺）が写っている写真は、株の大きさの目安として置いたもの（写真の解像度によっては目盛りを読めないことがある）。写真は撮影情報（EXIF）を付けずに保存している。 The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
+ "photos_note_en": "The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
  "credit": {
   "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-12 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
   "author": "寧樹庵 (Yasukian)",
+  "author_en": "Yasukian (寧樹庵)",
   "license_numeric_data": "CC-BY-4.0",
   "license_text_and_photos": "CC-BY-SA-4.0",
-  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors."
+  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors.",
+  "disclaimer_en": "We take great care to keep the data accurate, but the records and computed values may contain errors."
+ },
+ "translation": {
+  "original_language": "ja",
+  "authoritative": "ja",
+  "fields": "Every Japanese text field k has an English translation in k_en (a list for lists). / 日本語の欄 k の英訳は k_en。",
+  "origin": "ai_translated",
+  "translator": "Claude (Anthropic), translated once and stored; reviewed terms are in the glossary",
+  "note": "English text is a machine translation of the grower's Japanese records and texts. The Japanese original is authoritative; when in doubt, read it. Numbers, dates and measured values are not translated and are identical. 英訳は AI による翻訳。原文（日本語）が正。数値・日付・実測値は訳していない。",
+  "glossary": "https://yasukian.github.io/hitohachi-zukan/glossary.json"
  }
 }

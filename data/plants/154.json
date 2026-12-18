@@ -1,34 +1,51 @@
 {
  "id": 154,
  "name": "寒蘭 瑞穂",
+ "name_en": "Cymbidium kanran 'Mizuho'",
  "scientific_name": "Cymbidium kanran",
  "category": "和ラン",
+ "category_en": "Japanese orchids",
  "kind": "和ラン",
+ "kind_en": "Japanese orchids",
  "family": "ラン科",
+ "family_en": "Orchidaceae",
  "genus": "シュンラン属（Cymbidium 属）",
+ "genus_en": "Genus Cymbidium",
  "origin_region": "日本（本州南部〜沖縄）、台湾、中国南部",
+ "origin_region_en": "Japan (southern Honshu to Okinawa), Taiwan, southern China",
  "acquired": "2025-10-17",
  "location": "屋内",
+ "location_en": "Indoors",
  "pot": "3号の鉢（長鉢）",
+ "pot_en": "Pot size 3 (tall)",
  "substrate": "地生ラン用土",
+ "substrate_en": "Terrestrial-orchid substrate",
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
   "text": "晩秋から初冬、細く長い葉のあいだから花茎を立て、ほっそりとした花を咲かせる日本の野生ラン。古くから東洋ランとして愛され、葉の姿と花の香りをあわせて鑑賞する。この株は赤褐色の花びらに、赤い斑点の入った唇弁をもつ。2026年11月6日に2輪が開き、11月下旬まで咲きつづけた。",
+  "text_en": "A wild Japanese orchid that, from late autumn to early winter, raises flower stems from among long, narrow leaves and bears slender flowers. Long loved as an 'oriental orchid', it is appreciated for the form of its leaves together with the scent of its flowers. This plant has reddish-brown petals and a lip with red spots. Two flowers opened on November 6, 2026, and kept blooming until late November.",
   "trivia": [
    "寒い季節に咲くことから寒蘭の名がついた。学名の kanran も和名そのままで、命名者は牧野富太郎である。",
    "野生の株は採集で大きく数を減らし、環境省のレッドリストで絶滅危惧種に挙げられている。",
    "東洋ランでは花だけでなく、葉の線の美しさや鉢との取り合わせも鑑賞の対象になる。"
+  ],
+  "trivia_en": [
+   "It is called kanran ('cold orchid') because it flowers in the cold season. The scientific epithet kanran is the Japanese name itself; it was named by Makino Tomitarō.",
+   "Wild plants have greatly declined through collecting, and it is listed as an endangered species on the Ministry of the Environment's Red List.",
+   "With Oriental orchids, not only the flowers but the beauty of the leaf lines and the match with the pot are appreciated."
   ]
  },
  "current_status": {
   "origin": "observed",
   "date": "2026-11-25",
-  "text": "花茎に花2輪が開花（花弁は赤褐色、唇弁は黄緑）　葉は濃緑　古い葉1～2枚が茶色く枯れる　温室では葉先が上の棚板に当たる"
+  "text": "花茎に花2輪が開花（花弁は赤褐色、唇弁は黄緑）　葉は濃緑　古い葉1～2枚が茶色く枯れる　温室では葉先が上の棚板に当たる",
+  "text_en": "2 flowers open on the flower spike (petals reddish brown, lip yellow-green). Leaves deep green. 1–2 old leaves dead brown. In the greenhouse the leaf tips touch the shelf board above"
  },
  "flowering": {
   "origin": "observed",
   "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "about_en": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered.",
   "bloom_recorded": true,
   "current_state_last_45_days": {
    "state": "blooming",
@@ -38,22 +55,26 @@
    {
     "date": "2026-11-06",
     "detected": "blooming",
-    "note": "2輪開花中（花茎1本）　花弁は赤褐色、唇弁は白地に赤い斑点　葉は緑色、一部の葉先が枯れて茶色　長い葉1枚が大きく垂れ下がる"
+    "note": "2輪開花中（花茎1本）　花弁は赤褐色、唇弁は白地に赤い斑点　葉は緑色、一部の葉先が枯れて茶色　長い葉1枚が大きく垂れ下がる",
+    "note_en": "2 flowers open (1 flower spike). Petals reddish brown, lip white with red spots. Leaves green, some leaf tips dead and brown. One long leaf droops far down"
    },
    {
     "date": "2026-11-17",
     "detected": "blooming",
-    "note": "2輪中2輪開花中"
+    "note": "2輪中2輪開花中",
+    "note_en": "2 of 2 flowers open"
    },
    {
     "date": "2026-11-23",
     "detected": "blooming",
-    "note": "2輪開花継続（花茎1本、11/06の記録から開花が続く）　花弁は赤褐色〜緑褐色　唇弁は白〜淡黄地に赤い斑点　葉先の枯れた葉あり　長い葉1枚が大きく垂れ下がる（11/06と同じ）　褐色に枯れた葉が数枚"
+    "note": "2輪開花継続（花茎1本、11/06の記録から開花が続く）　花弁は赤褐色〜緑褐色　唇弁は白〜淡黄地に赤い斑点　葉先の枯れた葉あり　長い葉1枚が大きく垂れ下がる（11/06と同じ）　褐色に枯れた葉が数枚",
+    "note_en": "2 flowers still open (1 flower spike; flowering continues since the 11/06 record). Petals reddish brown to greenish brown. Lip white to pale yellow with red spots. Some leaves with dead tips. One long leaf droops far down (same as 11/06). Several leaves dead brown"
    },
    {
     "date": "2026-11-25",
     "detected": "blooming",
-    "note": "花茎に花2輪が開花（花弁は赤褐色、唇弁は黄緑）　葉は濃緑　古い葉1～2枚が茶色く枯れる　温室では葉先が上の棚板に当たる"
+    "note": "花茎に花2輪が開花（花弁は赤褐色、唇弁は黄緑）　葉は濃緑　古い葉1～2枚が茶色く枯れる　温室では葉先が上の棚板に当たる",
+    "note_en": "2 flowers open on the flower spike (petals reddish brown, lip yellow-green). Leaves deep green. 1–2 old leaves dead brown. In the greenhouse the leaf tips touch the shelf board above"
    }
   ]
  },
@@ -61,51 +82,69 @@
   "origin": "observed",
   "license_of_notes": "CC-BY-SA-4.0",
   "note": "農薬・資材の名前が出てくる記録は、栽培者が使った事実の記録で、使い方を勧めるものではない。使うときは製品のラベルの適用と使用方法に従うこと。 Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "note_en": "Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
   "events": [
    {
     "date": "2025-10-17",
     "type": "迎え入れ",
+    "type_en": "Acquisition",
     "note": ""
    },
    {
     "date": "2025-10-19",
     "type": "植替え",
-    "note": "地生ラン用土　低層は木炭とひゅうが土大　中層はひゅうが土中　寒蘭用プラ鉢５号　根選定なし　根洗なし　ネット掛"
+    "type_en": "Repotting",
+    "note": "地生ラン用土　低層は木炭とひゅうが土大　中層はひゅうが土中　寒蘭用プラ鉢５号　根選定なし　根洗なし　ネット掛",
+    "note_en": "Terrestrial-orchid substrate; bottom layer charcoal and large Hyuga pumice; middle layer medium Hyuga pumice; plastic kanran pot size 5; no root pruning; roots not washed; netting put over it"
    },
    {
     "date": "2026-02-23",
     "type": "剪定",
-    "note": "日焼けで枯れた葉を切除"
+    "type_en": "Pruning",
+    "note": "日焼けで枯れた葉を切除",
+    "note_en": "Leaves killed by sunburn cut off"
    },
    {
     "date": "2026-03-21",
     "type": "観察",
-    "note": "痛んだ葉が目立つ"
+    "type_en": "Observation",
+    "note": "痛んだ葉が目立つ",
+    "note_en": "Damaged leaves are conspicuous"
    },
    {
     "date": "2026-07-05",
     "type": "剪定",
-    "note": "枯れた葉の部分を切除"
+    "type_en": "Pruning",
+    "note": "枯れた葉の部分を切除",
+    "note_en": "Dead parts of leaves cut off"
    },
    {
     "date": "2026-11-06",
     "type": "観察",
-    "note": "2輪開花中（花茎1本）　花弁は赤褐色、唇弁は白地に赤い斑点　葉は緑色、一部の葉先が枯れて茶色　長い葉1枚が大きく垂れ下がる"
+    "type_en": "Observation",
+    "note": "2輪開花中（花茎1本）　花弁は赤褐色、唇弁は白地に赤い斑点　葉は緑色、一部の葉先が枯れて茶色　長い葉1枚が大きく垂れ下がる",
+    "note_en": "2 flowers open (1 flower spike). Petals reddish brown, lip white with red spots. Leaves green, some leaf tips dead and brown. One long leaf droops far down"
    },
    {
     "date": "2026-11-17",
     "type": "観察",
-    "note": "2輪中2輪開花中"
+    "type_en": "Observation",
+    "note": "2輪中2輪開花中",
+    "note_en": "2 of 2 flowers open"
    },
    {
     "date": "2026-11-23",
     "type": "観察",
-    "note": "2輪開花継続（花茎1本、11/06の記録から開花が続く）　花弁は赤褐色〜緑褐色　唇弁は白〜淡黄地に赤い斑点　葉先の枯れた葉あり　長い葉1枚が大きく垂れ下がる（11/06と同じ）　褐色に枯れた葉が数枚"
+    "type_en": "Observation",
+    "note": "2輪開花継続（花茎1本、11/06の記録から開花が続く）　花弁は赤褐色〜緑褐色　唇弁は白〜淡黄地に赤い斑点　葉先の枯れた葉あり　長い葉1枚が大きく垂れ下がる（11/06と同じ）　褐色に枯れた葉が数枚",
+    "note_en": "2 flowers still open (1 flower spike; flowering continues since the 11/06 record). Petals reddish brown to greenish brown. Lip white to pale yellow with red spots. Some leaves with dead tips. One long leaf droops far down (same as 11/06). Several leaves dead brown"
    },
    {
     "date": "2026-11-25",
     "type": "観察",
-    "note": "花茎に花2輪が開花（花弁は赤褐色、唇弁は黄緑）　葉は濃緑　古い葉1～2枚が茶色く枯れる　温室では葉先が上の棚板に当たる"
+    "type_en": "Observation",
+    "note": "花茎に花2輪が開花（花弁は赤褐色、唇弁は黄緑）　葉は濃緑　古い葉1～2枚が茶色く枯れる　温室では葉先が上の棚板に当たる",
+    "note_en": "2 flowers open on the flower spike (petals reddish brown, lip yellow-green). Leaves deep green. 1–2 old leaves dead brown. In the greenhouse the leaf tips touch the shelf board above"
    }
   ]
  },
@@ -285,6 +324,7 @@
    }
   ],
   "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
+  "note_en": "basis: individual = watering recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\") expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "count_30d": 13,
   "mean_interval_days_30d": 2.3,
   "last": "2026-12-11"
@@ -309,6 +349,7 @@
  "light": {
   "origin": "derived",
   "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "method_en": "Daily light integral (DLI) estimated per location from measurements with the DANOPLUS light meter. Rank A/B/C indicates how firm the basis is",
   "unit": "mol/m2/day",
   "daily": [
    {
@@ -328,7 +369,9 @@
  "purchase": {
   "origin": "observed",
   "source": "店29",
-  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
+  "source_en": "Shop 29",
+  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined.",
+  "note_en": "Purchase source as a code (店01…, 'Shop 01…'); the mapping to real shops is not published. own_propagation = own propagation, gift = gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
  },
  "photos": [
   {
@@ -473,11 +516,24 @@
   }
  ],
  "photos_note": "写真の背景のグレーシートは、ホワイトバランスを補正するための基準として意図的に写している。金属製の直尺（金尺）が写っている写真は、株の大きさの目安として置いたもの（写真の解像度によっては目盛りを読めないことがある）。写真は撮影情報（EXIF）を付けずに保存している。 The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
+ "photos_note_en": "The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
  "credit": {
   "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-12 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
   "author": "寧樹庵 (Yasukian)",
+  "author_en": "Yasukian (寧樹庵)",
   "license_numeric_data": "CC-BY-4.0",
   "license_text_and_photos": "CC-BY-SA-4.0",
-  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors."
+  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors.",
+  "disclaimer_en": "We take great care to keep the data accurate, but the records and computed values may contain errors."
+ },
+ "translation": {
+  "original_language": "ja",
+  "authoritative": "ja",
+  "fields": "Every Japanese text field k has an English translation in k_en (a list for lists). / 日本語の欄 k の英訳は k_en。",
+  "origin": "ai_translated",
+  "translator": "Claude (Anthropic), translated once and stored; reviewed terms are in the glossary",
+  "note": "English text is a machine translation of the grower's Japanese records and texts. The Japanese original is authoritative; when in doubt, read it. Numbers, dates and measured values are not translated and are identical. 英訳は AI による翻訳。原文（日本語）が正。数値・日付・実測値は訳していない。",
+  "glossary": "https://yasukian.github.io/hitohachi-zukan/glossary.json"
  }
 }

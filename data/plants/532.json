@@ -3,31 +3,46 @@
  "name": "Zygopetalum Hybrid",
  "scientific_name": "Zygopetalum Hybrid",
  "category": "洋ラン",
+ "category_en": "Tropical orchids",
  "kind": "ジゴペタラム",
+ "kind_en": "Zygopetalum",
  "family": "ラン科",
+ "family_en": "Orchidaceae",
  "genus": "Zygopetalum 属",
+ "genus_en": "Genus Zygopetalum",
  "origin_region": "園芸交配種（原種の多くはブラジル）",
+ "origin_region_en": "Horticultural hybrid (most parent species from Brazil)",
  "acquired": "2026-11-20",
  "location": "室内のラン棚（LEDの光）",
+ "location_en": "Indoor orchid rack (LED light)",
  "pot": "ポリポット 3.5号",
+ "pot_en": "Poly pot size 3.5",
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
   "text": "南米のランを親にもつ交配種で、紫の花びらと、白地に紫の網目が入った唇弁の取り合わせが目を引く。ジゴペタラムの仲間は甘い香りでも知られる。この株は2026年11月20日に、つぼみ5つをつけた状態で迎えた。11月27日に最初の1輪が開き、12月2日には5輪すべてが咲きそろった。12日もその5輪が咲きつづけている。",
+  "text_en": "A hybrid with South American orchids as parents; the combination of purple petals and a white lip netted with purple is eye-catching. Zygopetalum and its relatives are also known for their sweet scent. This plant was acquired on November 20, 2026, with 5 buds. The first flower opened on November 27, and all 5 were open by December 2. Those 5 flowers were still blooming on the 12th.",
   "trivia": [
    "属名はギリシャ語の「くびき（zygon）」と「花びら（petalon）」から。唇弁の付け根にある、くびきのような盛り上がりにちなむ。",
    "原種はおよそ15種で、その多くがブラジルの湿った森に生える。",
    "花もちがよく、ひとつの花が3〜4週間もつといわれる。この株も、最初の花が開いてから半月以上咲きつづけている。"
+  ],
+  "trivia_en": [
+   "The genus name comes from the Greek for 'yoke' (zygon) and 'petal' (petalon), after the yoke-like swelling at the base of the lip.",
+   "There are about 15 species, most growing in the humid forests of Brazil.",
+   "The flowers are long-lasting; a single flower is said to last 3–4 weeks. This plant too has kept blooming for more than half a month since its first flower opened."
   ]
  },
  "current_status": {
   "origin": "observed",
   "date": "2026-12-12",
-  "text": "花茎1本に5輪の開花が続く（紫、唇弁は白地に紫の網目）、花弁に張りあり　複数の葉に黒褐色の小斑点、葉先の枯れ込み（12/02 と同様）　株元に褐色の鞘に包まれた尖ったもの1本（新芽か乾いた鞘か不明）"
+  "text": "花茎1本に5輪の開花が続く（紫、唇弁は白地に紫の網目）、花弁に張りあり　複数の葉に黒褐色の小斑点、葉先の枯れ込み（12/02 と同様）　株元に褐色の鞘に包まれた尖ったもの1本（新芽か乾いた鞘か不明）",
+  "text_en": "5 flowers continue to bloom on one flower spike (purple, lip white with purple netting); petals firm. Small dark brown spots and dying leaf tips on several leaves (as on 12/02). At the base, one pointed thing wrapped in a brown sheath (unclear whether a new shoot or a dry sheath)"
  },
  "flowering": {
   "origin": "observed",
   "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "about_en": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered.",
   "bloom_recorded": true,
   "current_state_last_45_days": {
    "state": "blooming",
@@ -37,32 +52,38 @@
    {
     "date": "2026-11-20",
     "detected": "bud_or_spike",
-    "note": "白いプラ鉢　花茎1本につぼみ5個（濃紫）　複数の葉に黒褐色の小斑点が散在、2枚の葉先が黒褐色に枯れ込む　新しいバルブは緑で張りあり"
+    "note": "白いプラ鉢　花茎1本につぼみ5個（濃紫）　複数の葉に黒褐色の小斑点が散在、2枚の葉先が黒褐色に枯れ込む　新しいバルブは緑で張りあり",
+    "note_en": "White plastic pot. 5 buds (deep purple) on 1 flower spike. Small dark brown spots scattered on several leaves; 2 leaf tips dying back dark brown. New pseudobulb green and firm"
    },
    {
     "date": "2026-11-21",
     "detected": "bud_or_spike",
-    "note": "開花近し"
+    "note": "開花近し",
+    "note_en": "Flowering soon"
    },
    {
     "date": "2026-11-27",
     "detected": "blooming",
-    "note": "5輪中1輪開花"
+    "note": "5輪中1輪開花",
+    "note_en": "1 of 5 flowers opened"
    },
    {
     "date": "2026-12-02",
     "detected": "blooming",
-    "note": "5輪中5輪開花"
+    "note": "5輪中5輪開花",
+    "note_en": "5 of 5 flowers opened"
    },
    {
     "date": "2026-12-02",
     "detected": "blooming",
-    "note": "花茎1本に5輪開花（紫）　複数の葉に黒褐色の小斑点、1枚の葉先が黒褐色に枯れ込む（11/20 と同様）"
+    "note": "花茎1本に5輪開花（紫）　複数の葉に黒褐色の小斑点、1枚の葉先が黒褐色に枯れ込む（11/20 と同様）",
+    "note_en": "5 flowers open on 1 flower spike (purple). Small dark brown spots on several leaves; 1 leaf tip dying back dark brown (as on 11/20)"
    },
    {
     "date": "2026-12-12",
     "detected": "blooming",
-    "note": "花茎1本に5輪の開花が続く（紫、唇弁は白地に紫の網目）、花弁に張りあり　複数の葉に黒褐色の小斑点、葉先の枯れ込み（12/02 と同様）　株元に褐色の鞘に包まれた尖ったもの1本（新芽か乾いた鞘か不明）"
+    "note": "花茎1本に5輪の開花が続く（紫、唇弁は白地に紫の網目）、花弁に張りあり　複数の葉に黒褐色の小斑点、葉先の枯れ込み（12/02 と同様）　株元に褐色の鞘に包まれた尖ったもの1本（新芽か乾いた鞘か不明）",
+    "note_en": "5 flowers continue to bloom on one flower spike (purple, lip white with purple netting); petals firm. Small dark brown spots and dying leaf tips on several leaves (as on 12/02). At the base, one pointed thing wrapped in a brown sheath (unclear whether a new shoot or a dry sheath)"
    }
   ]
  },
@@ -70,41 +91,55 @@
   "origin": "observed",
   "license_of_notes": "CC-BY-SA-4.0",
   "note": "農薬・資材の名前が出てくる記録は、栽培者が使った事実の記録で、使い方を勧めるものではない。使うときは製品のラベルの適用と使用方法に従うこと。 Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "note_en": "Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
   "events": [
    {
     "date": "2026-11-20",
     "type": "迎え入れ",
+    "type_en": "Acquisition",
     "note": ""
    },
    {
     "date": "2026-11-20",
     "type": "観察",
-    "note": "白いプラ鉢　花茎1本につぼみ5個（濃紫）　複数の葉に黒褐色の小斑点が散在、2枚の葉先が黒褐色に枯れ込む　新しいバルブは緑で張りあり"
+    "type_en": "Observation",
+    "note": "白いプラ鉢　花茎1本につぼみ5個（濃紫）　複数の葉に黒褐色の小斑点が散在、2枚の葉先が黒褐色に枯れ込む　新しいバルブは緑で張りあり",
+    "note_en": "White plastic pot. 5 buds (deep purple) on 1 flower spike. Small dark brown spots scattered on several leaves; 2 leaf tips dying back dark brown. New pseudobulb green and firm"
    },
    {
     "date": "2026-11-21",
     "type": "観察",
-    "note": "開花近し"
+    "type_en": "Observation",
+    "note": "開花近し",
+    "note_en": "Flowering soon"
    },
    {
     "date": "2026-11-27",
     "type": "観察",
-    "note": "5輪中1輪開花"
+    "type_en": "Observation",
+    "note": "5輪中1輪開花",
+    "note_en": "1 of 5 flowers opened"
    },
    {
     "date": "2026-12-02",
     "type": "観察",
-    "note": "5輪中5輪開花"
+    "type_en": "Observation",
+    "note": "5輪中5輪開花",
+    "note_en": "5 of 5 flowers opened"
    },
    {
     "date": "2026-12-02",
     "type": "観察",
-    "note": "花茎1本に5輪開花（紫）　複数の葉に黒褐色の小斑点、1枚の葉先が黒褐色に枯れ込む（11/20 と同様）"
+    "type_en": "Observation",
+    "note": "花茎1本に5輪開花（紫）　複数の葉に黒褐色の小斑点、1枚の葉先が黒褐色に枯れ込む（11/20 と同様）",
+    "note_en": "5 flowers open on 1 flower spike (purple). Small dark brown spots on several leaves; 1 leaf tip dying back dark brown (as on 11/20)"
    },
    {
     "date": "2026-12-12",
     "type": "観察",
-    "note": "花茎1本に5輪の開花が続く（紫、唇弁は白地に紫の網目）、花弁に張りあり　複数の葉に黒褐色の小斑点、葉先の枯れ込み（12/02 と同様）　株元に褐色の鞘に包まれた尖ったもの1本（新芽か乾いた鞘か不明）"
+    "type_en": "Observation",
+    "note": "花茎1本に5輪の開花が続く（紫、唇弁は白地に紫の網目）、花弁に張りあり　複数の葉に黒褐色の小斑点、葉先の枯れ込み（12/02 と同様）　株元に褐色の鞘に包まれた尖ったもの1本（新芽か乾いた鞘か不明）",
+    "note_en": "5 flowers continue to bloom on one flower spike (purple, lip white with purple netting); petals firm. Small dark brown spots and dying leaf tips on several leaves (as on 12/02). At the base, one pointed thing wrapped in a brown sheath (unclear whether a new shoot or a dry sheath)"
    }
   ]
  },
@@ -189,6 +224,7 @@
    }
   ],
   "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
+  "note_en": "basis: individual = watering recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\") expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "count_30d": 14,
   "mean_interval_days_30d": 1.6,
   "last": "2026-12-12"
@@ -203,8 +239,13 @@
      "n": 4,
      "r": 4,
      "t": "ガビオタ 5000倍＋硫酸マグネシウム 16666倍＋HB-101 10000倍",
+     "t_en": "Gaviota 1:5000 + magnesium sulfate 1:16666 + HB-101 1:10000",
      "h": [
       "霧吹き",
+      ""
+     ],
+     "h_en": [
+      "Misting",
       ""
      ]
     },
@@ -214,6 +255,7 @@
      "n": 2,
      "r": 2,
      "t": "OATハウスA処方 0.4倍濃度",
+     "t_en": "OAT House A formula, 0.4× strength",
      "ec": [
       1178,
       1392
@@ -226,6 +268,7 @@
      "n": 1,
      "r": 1,
      "t": "OATハウスA処方 1/5濃度",
+     "t_en": "OAT House A formula, 1/5 strength",
      "ec": [
       639,
       639
@@ -238,6 +281,7 @@
      "n": 1,
      "r": 1,
      "t": "OATハウスA処方 0.4単位",
+     "t_en": "OAT House A formula, 0.4 units",
      "ec": [
       1087,
       1087
@@ -245,7 +289,8 @@
      "un": 0
     }
    ],
-   "rule": "2回に1回"
+   "rule": "2回に1回",
+   "rule_en": "Every 2nd watering"
   }
  },
  "ppfd": {
@@ -256,6 +301,7 @@
  "light": {
   "origin": "derived",
   "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "method_en": "Daily light integral (DLI) estimated per location from measurements with the DANOPLUS light meter. Rank A/B/C indicates how firm the basis is",
   "unit": "mol/m2/day",
   "daily": [
    {
@@ -325,7 +371,9 @@
  "purchase": {
   "origin": "observed",
   "source": "店37",
-  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
+  "source_en": "Shop 37",
+  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined.",
+  "note_en": "Purchase source as a code (店01…, 'Shop 01…'); the mapping to real shops is not published. own_propagation = own propagation, gift = gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
  },
  "photos": [
   {
@@ -428,11 +476,24 @@
   }
  ],
  "photos_note": "写真の背景のグレーシートは、ホワイトバランスを補正するための基準として意図的に写している。金属製の直尺（金尺）が写っている写真は、株の大きさの目安として置いたもの（写真の解像度によっては目盛りを読めないことがある）。写真は撮影情報（EXIF）を付けずに保存している。 The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
+ "photos_note_en": "The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
  "credit": {
   "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-12 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
   "author": "寧樹庵 (Yasukian)",
+  "author_en": "Yasukian (寧樹庵)",
   "license_numeric_data": "CC-BY-4.0",
   "license_text_and_photos": "CC-BY-SA-4.0",
-  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors."
+  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors.",
+  "disclaimer_en": "We take great care to keep the data accurate, but the records and computed values may contain errors."
+ },
+ "translation": {
+  "original_language": "ja",
+  "authoritative": "ja",
+  "fields": "Every Japanese text field k has an English translation in k_en (a list for lists). / 日本語の欄 k の英訳は k_en。",
+  "origin": "ai_translated",
+  "translator": "Claude (Anthropic), translated once and stored; reviewed terms are in the glossary",
+  "note": "English text is a machine translation of the grower's Japanese records and texts. The Japanese original is authoritative; when in doubt, read it. Numbers, dates and measured values are not translated and are identical. 英訳は AI による翻訳。原文（日本語）が正。数値・日付・実測値は訳していない。",
+  "glossary": "https://yasukian.github.io/hitohachi-zukan/glossary.json"
  }
 }

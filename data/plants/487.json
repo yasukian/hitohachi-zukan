@@ -3,32 +3,48 @@
  "name": "Phalaenopsis pulcherrima (alba)",
  "scientific_name": "Phalaenopsis pulcherrima f. alba",
  "category": "洋ラン",
+ "category_en": "Tropical orchids",
  "kind": "胡蝶蘭",
+ "kind_en": "Phalaenopsis (moth orchids)",
  "family": "ラン科",
+ "family_en": "Orchidaceae",
  "genus": "Phalaenopsis 属（旧 Doritis 属）",
+ "genus_en": "Genus Phalaenopsis (formerly Doritis)",
  "origin_region": "インドシナ半島からマレー半島、スマトラ、ボルネオ",
+ "origin_region_en": "Indochina to the Malay Peninsula, Sumatra and Borneo",
  "acquired": "2026-09-21",
  "location": "室内のラン棚（LEDの光）",
+ "location_en": "Indoor orchid rack (LED light)",
  "pot": "ポリポット 2.5号",
+ "pot_en": "Poly pot size 2.5",
  "substrate": "バーク",
+ "substrate_en": "Bark",
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
   "text": "まっすぐ立ち上がる長い花茎の先に、小さな白い花を次々に咲かせる原種。ふつうの胡蝶蘭が木の上で暮らすのに対し、この種は砂地や岩の上に根を下ろす。本来は桃紫色の花で、この株は色素の抜けた白花の系統にあたる。11月中旬には9輪のうち7輪が開き、12月に入っても花茎の先で白い花が咲きつづけている。",
+  "text_en": "A species that produces small white flowers one after another at the end of a long, straight, upright flower stem. While ordinary Phalaenopsis live on trees, this species roots on sandy ground or rocks. Its flowers are naturally pinkish purple; this plant belongs to a white-flowered line lacking the pigment. In mid-November 7 of 9 flowers were open, and white flowers are still blooming at the tip of the flower stem into December.",
   "trivia": [
    "種小名プルケリマは、ラテン語で「もっとも美しい」という意味。",
    "長くドリティス属という別の属に分類されていた。胡蝶蘭との交配種が「ドリテノプシス」と呼ばれたのはその名残である。",
    "花は下から順に咲き進み、花茎は咲きながら伸びつづける。1本の花茎を数か月楽しめる。"
+  ],
+  "trivia_en": [
+   "The epithet pulcherrima means \"most beautiful\" in Latin.",
+   "It was long classified in a separate genus, Doritis. That is why its hybrids with Phalaenopsis were called 'Doritaenopsis'.",
+   "The flowers open in order from the bottom, and the flower stem keeps extending while it blooms. One flower stem can be enjoyed for several months."
   ]
  },
  "current_status": {
   "origin": "observed",
   "date": "2026-12-06",
-  "text": "写真の所見　鉢の表面にカタバミのような雑草が生えている（未除去なら次回除く）。葉は明るい緑で張りがあり、細かい褐色の点が散る（この種の色素の点とみられる）。花茎の先で白花が1輪咲いている"
+  "text": "写真の所見　鉢の表面にカタバミのような雑草が生えている（未除去なら次回除く）。葉は明るい緑で張りがあり、細かい褐色の点が散る（この種の色素の点とみられる）。花茎の先で白花が1輪咲いている",
+  "text_en": "Photo findings: a weed like wood sorrel is growing on the pot surface (remove next time if still there). Leaves bright green and firm, scattered with fine brown dots (apparently pigment dots of this species). One white flower open at the tip of the flower stem"
  },
  "flowering": {
   "origin": "observed",
   "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "about_en": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered.",
   "bloom_recorded": true,
   "current_state_last_45_days": {
    "state": "blooming",
@@ -38,32 +54,38 @@
    {
     "date": "2026-09-26",
     "detected": "blooming",
-    "note": "開花中"
+    "note": "開花中",
+    "note_en": "In bloom"
    },
    {
     "date": "2026-11-04",
     "detected": "blooming",
-    "note": "4輪開花中　花茎の先端に緑色のつぼみ1つ　花は白地で、唇弁と花の中心が淡い紫　花茎は支柱に固定　葉は緑色"
+    "note": "4輪開花中　花茎の先端に緑色のつぼみ1つ　花は白地で、唇弁と花の中心が淡い紫　花茎は支柱に固定　葉は緑色",
+    "note_en": "4 flowers open. 1 green bud at the tip of the flower spike. Flowers white, lip and centre of the flower pale purple. Flower spike fixed to a stake. Leaves green"
    },
    {
     "date": "2026-11-11",
     "detected": "blooming",
-    "note": "7輪中5輪開花中（11/4の4輪から増加）　花は白地で唇弁が淡い紫　つぼみ2つ（1つは唇弁の紫が見え開花間近、1つは緑色）　花茎は支柱に固定　花序にクモの糸のような細い糸が付着"
+    "note": "7輪中5輪開花中（11/4の4輪から増加）　花は白地で唇弁が淡い紫　つぼみ2つ（1つは唇弁の紫が見え開花間近、1つは緑色）　花茎は支柱に固定　花序にクモの糸のような細い糸が付着",
+    "note_en": "5 of 7 flowers open (up from 4 on 11/4). Flowers white, lip pale purple. 2 buds (one showing the purple of the lip and about to open, one green). Flower spike fixed to a stake. Fine threads like spider silk on the inflorescence"
    },
    {
     "date": "2026-11-17",
     "detected": "blooming",
-    "note": "9輪中7輪開花中"
+    "note": "9輪中7輪開花中",
+    "note_en": "7 of 9 flowers open"
    },
    {
     "date": "2026-12-06",
     "detected": "blooming",
-    "note": "3輪中2輪開花中"
+    "note": "3輪中2輪開花中",
+    "note_en": "2 of 3 flowers open"
    },
    {
     "date": "2026-12-06",
     "detected": "blooming",
-    "note": "写真の所見　鉢の表面にカタバミのような雑草が生えている（未除去なら次回除く）。葉は明るい緑で張りがあり、細かい褐色の点が散る（この種の色素の点とみられる）。花茎の先で白花が1輪咲いている"
+    "note": "写真の所見　鉢の表面にカタバミのような雑草が生えている（未除去なら次回除く）。葉は明るい緑で張りがあり、細かい褐色の点が散る（この種の色素の点とみられる）。花茎の先で白花が1輪咲いている",
+    "note_en": "Photo findings: a weed like wood sorrel is growing on the pot surface (remove next time if still there). Leaves bright green and firm, scattered with fine brown dots (apparently pigment dots of this species). One white flower open at the tip of the flower stem"
    }
   ]
  },
@@ -71,41 +93,55 @@
   "origin": "observed",
   "license_of_notes": "CC-BY-SA-4.0",
   "note": "農薬・資材の名前が出てくる記録は、栽培者が使った事実の記録で、使い方を勧めるものではない。使うときは製品のラベルの適用と使用方法に従うこと。 Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "note_en": "Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
   "events": [
    {
     "date": "2026-09-21",
     "type": "迎え入れ",
+    "type_en": "Acquisition",
     "note": ""
    },
    {
     "date": "2026-09-26",
     "type": "観察",
-    "note": "開花中"
+    "type_en": "Observation",
+    "note": "開花中",
+    "note_en": "In bloom"
    },
    {
     "date": "2026-11-04",
     "type": "観察",
-    "note": "4輪開花中　花茎の先端に緑色のつぼみ1つ　花は白地で、唇弁と花の中心が淡い紫　花茎は支柱に固定　葉は緑色"
+    "type_en": "Observation",
+    "note": "4輪開花中　花茎の先端に緑色のつぼみ1つ　花は白地で、唇弁と花の中心が淡い紫　花茎は支柱に固定　葉は緑色",
+    "note_en": "4 flowers open. 1 green bud at the tip of the flower spike. Flowers white, lip and centre of the flower pale purple. Flower spike fixed to a stake. Leaves green"
    },
    {
     "date": "2026-11-11",
     "type": "観察",
-    "note": "7輪中5輪開花中（11/4の4輪から増加）　花は白地で唇弁が淡い紫　つぼみ2つ（1つは唇弁の紫が見え開花間近、1つは緑色）　花茎は支柱に固定　花序にクモの糸のような細い糸が付着"
+    "type_en": "Observation",
+    "note": "7輪中5輪開花中（11/4の4輪から増加）　花は白地で唇弁が淡い紫　つぼみ2つ（1つは唇弁の紫が見え開花間近、1つは緑色）　花茎は支柱に固定　花序にクモの糸のような細い糸が付着",
+    "note_en": "5 of 7 flowers open (up from 4 on 11/4). Flowers white, lip pale purple. 2 buds (one showing the purple of the lip and about to open, one green). Flower spike fixed to a stake. Fine threads like spider silk on the inflorescence"
    },
    {
     "date": "2026-11-17",
     "type": "観察",
-    "note": "9輪中7輪開花中"
+    "type_en": "Observation",
+    "note": "9輪中7輪開花中",
+    "note_en": "7 of 9 flowers open"
    },
    {
     "date": "2026-12-06",
     "type": "観察",
-    "note": "3輪中2輪開花中"
+    "type_en": "Observation",
+    "note": "3輪中2輪開花中",
+    "note_en": "2 of 3 flowers open"
    },
    {
     "date": "2026-12-06",
     "type": "観察",
-    "note": "写真の所見　鉢の表面にカタバミのような雑草が生えている（未除去なら次回除く）。葉は明るい緑で張りがあり、細かい褐色の点が散る（この種の色素の点とみられる）。花茎の先で白花が1輪咲いている"
+    "type_en": "Observation",
+    "note": "写真の所見　鉢の表面にカタバミのような雑草が生えている（未除去なら次回除く）。葉は明るい緑で張りがあり、細かい褐色の点が散る（この種の色素の点とみられる）。花茎の先で白花が1輪咲いている",
+    "note_en": "Photo findings: a weed like wood sorrel is growing on the pot surface (remove next time if still there). Leaves bright green and firm, scattered with fine brown dots (apparently pigment dots of this species). One white flower open at the tip of the flower stem"
    }
   ]
  },
@@ -270,6 +306,7 @@
    }
   ],
   "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
+  "note_en": "basis: individual = watering recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\") expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "count_30d": 12,
   "mean_interval_days_30d": 2.7,
   "last": "2026-12-12"
@@ -283,21 +320,24 @@
      "b": "2026-10-05",
      "n": 9,
      "r": 9,
-     "t": "ガビオタ 4000倍＋HB-101 10000倍"
+     "t": "ガビオタ 4000倍＋HB-101 10000倍",
+     "t_en": "Gaviota 1:4000 + HB-101 1:10000"
     },
     {
      "a": "2026-10-07",
      "b": "2026-10-16",
      "n": 5,
      "r": 5,
-     "t": "ガビオタ 5000倍＋HB-101 10000倍"
+     "t": "ガビオタ 5000倍＋HB-101 10000倍",
+     "t_en": "Gaviota 1:5000 + HB-101 1:10000"
     },
     {
      "a": "2026-10-19",
      "b": "2026-11-27",
      "n": 14,
      "r": 14,
-     "t": "ガビオタ 5000倍＋硫酸マグネシウム 16666倍＋HB-101 10000倍"
+     "t": "ガビオタ 5000倍＋硫酸マグネシウム 16666倍＋HB-101 10000倍",
+     "t_en": "Gaviota 1:5000 + magnesium sulfate 1:16666 + HB-101 1:10000"
     },
     {
      "a": "2026-12-04",
@@ -305,6 +345,7 @@
      "n": 1,
      "r": 1,
      "t": "OATハウスA処方 0.4倍濃度",
+     "t_en": "OAT House A formula, 0.4× strength",
      "ec": [
       1392,
       1392
@@ -317,6 +358,7 @@
      "n": 1,
      "r": 1,
      "t": "OATハウスA処方 0.4単位",
+     "t_en": "OAT House A formula, 0.4 units",
      "ec": [
       1040,
       1040
@@ -324,7 +366,8 @@
      "un": 0
     }
    ],
-   "rule": "3回に1回"
+   "rule": "3回に1回",
+   "rule_en": "Every 3rd watering"
   }
  },
  "ppfd": {
@@ -335,6 +378,7 @@
  "light": {
   "origin": "derived",
   "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "method_en": "Daily light integral (DLI) estimated per location from measurements with the DANOPLUS light meter. Rank A/B/C indicates how firm the basis is",
   "unit": "mol/m2/day",
   "daily": [
    {
@@ -464,7 +508,9 @@
  "purchase": {
   "origin": "observed",
   "source": "店43",
-  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
+  "source_en": "Shop 43",
+  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined.",
+  "note_en": "Purchase source as a code (店01…, 'Shop 01…'); the mapping to real shops is not published. own_propagation = own propagation, gift = gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
  },
  "photos": [
   {
@@ -686,11 +732,24 @@
   }
  ],
  "photos_note": "写真の背景のグレーシートは、ホワイトバランスを補正するための基準として意図的に写している。金属製の直尺（金尺）が写っている写真は、株の大きさの目安として置いたもの（写真の解像度によっては目盛りを読めないことがある）。写真は撮影情報（EXIF）を付けずに保存している。 The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
+ "photos_note_en": "The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
  "credit": {
   "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-12 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
   "author": "寧樹庵 (Yasukian)",
+  "author_en": "Yasukian (寧樹庵)",
   "license_numeric_data": "CC-BY-4.0",
   "license_text_and_photos": "CC-BY-SA-4.0",
-  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors."
+  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors.",
+  "disclaimer_en": "We take great care to keep the data accurate, but the records and computed values may contain errors."
+ },
+ "translation": {
+  "original_language": "ja",
+  "authoritative": "ja",
+  "fields": "Every Japanese text field k has an English translation in k_en (a list for lists). / 日本語の欄 k の英訳は k_en。",
+  "origin": "ai_translated",
+  "translator": "Claude (Anthropic), translated once and stored; reviewed terms are in the glossary",
+  "note": "English text is a machine translation of the grower's Japanese records and texts. The Japanese original is authoritative; when in doubt, read it. Numbers, dates and measured values are not translated and are identical. 英訳は AI による翻訳。原文（日本語）が正。数値・日付・実測値は訳していない。",
+  "glossary": "https://yasukian.github.io/hitohachi-zukan/glossary.json"
  }
 }

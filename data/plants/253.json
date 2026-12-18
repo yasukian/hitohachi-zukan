@@ -1,28 +1,40 @@
 {
  "id": 253,
  "name": "テリミトラ メガカリプトラ",
+ "name_en": "Thelymitra megcalyptra (spelled 'megakaripotora' in the original)",
  "category": "山野草・球根",
+ "category_en": "Wild plants and bulbs",
  "kind": "山野草",
+ "kind_en": "Wild plants (sansōsō)",
  "acquired": "2026-01-11",
  "location": "室内のラン棚（LEDの光）",
+ "location_en": "Indoor orchid rack (LED light)",
  "pot": "プレステラ90 3号",
+ "pot_en": "Prestera 90 size 3",
  "substrate": "山野草用土9＋ベラボン細粒1（その場で混合）",
+ "substrate_en": "Wild-plant substrate 9 + Bellabon fine 1 (mixed on the spot)",
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
   "text": "山野草のひと鉢。2026年1月に迎え、335日が経つ。これまでに40件の世話と観察を記録した。",
+  "text_en": "A wild plant (sansōsō) in a pot. Acquired in January 2026; 335 days since. 40 care and observation records so far.",
   "trivia": [
    "山野草は、野山に咲く姿をそのまま小さな鉢に写して楽しむ園芸である。"
+  ],
+  "trivia_en": [
+   "Wild-plant growing (sanyasō) recreates, in a small pot, the way a plant grows in the fields and hills."
   ]
  },
  "current_status": {
   "origin": "observed",
   "date": "2026-12-03",
-  "text": "新芽1本が約6〜7cmに伸びた（12/01 は3cm）　緑で張りあり　表面の山苔は乾いた黄褐色"
+  "text": "新芽1本が約6〜7cmに伸びた（12/01 は3cm）　緑で張りあり　表面の山苔は乾いた黄褐色",
+  "text_en": "1 new shoot has extended to about 6–7 cm (3 cm on 12/01); green and firm. The mountain moss on the surface is dry and yellow-brown"
  },
  "flowering": {
   "origin": "observed",
   "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "about_en": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered.",
   "bloom_recorded": true,
   "current_state_last_45_days": {
    "state": "no_recent_flower_note"
@@ -31,27 +43,32 @@
    {
     "date": "2026-02-09",
     "detected": "bud_or_spike",
-    "note": "花芽がハッキリと伸びてきた"
+    "note": "花芽がハッキリと伸びてきた",
+    "note_en": "The flower spike has clearly started to extend"
    },
    {
     "date": "2026-02-22",
     "detected": "blooming",
-    "note": "5/8輪開花"
+    "note": "5/8輪開花",
+    "note_en": "5 of 8 flowers opened"
    },
    {
     "date": "2026-02-22",
     "detected": "blooming",
-    "note": "朝開花して夕方には萼が閉じる"
+    "note": "朝開花して夕方には萼が閉じる",
+    "note_en": "Opens in the morning; the sepals close by evening"
    },
    {
     "date": "2026-02-23",
     "detected": "blooming",
-    "note": "8/8輪開花"
+    "note": "8/8輪開花",
+    "note_en": "8 of 8 flowers opened"
    },
    {
     "date": "2026-03-06",
     "detected": "ended",
-    "note": "花期終了"
+    "note": "花期終了",
+    "note_en": "Flowering over"
    }
   ]
  },
@@ -59,71 +76,97 @@
   "origin": "observed",
   "license_of_notes": "CC-BY-SA-4.0",
   "note": "農薬・資材の名前が出てくる記録は、栽培者が使った事実の記録で、使い方を勧めるものではない。使うときは製品のラベルの適用と使用方法に従うこと。 Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "note_en": "Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
   "events": [
    {
     "date": "2026-01-11",
     "type": "迎え入れ",
+    "type_en": "Acquisition",
     "note": ""
    },
    {
     "date": "2026-02-09",
     "type": "観察",
-    "note": "花芽がハッキリと伸びてきた"
+    "type_en": "Observation",
+    "note": "花芽がハッキリと伸びてきた",
+    "note_en": "The flower spike has clearly started to extend"
    },
    {
     "date": "2026-02-22",
     "type": "観察",
-    "note": "5/8輪開花"
+    "type_en": "Observation",
+    "note": "5/8輪開花",
+    "note_en": "5 of 8 flowers opened"
    },
    {
     "date": "2026-02-22",
     "type": "観察",
-    "note": "朝開花して夕方には萼が閉じる"
+    "type_en": "Observation",
+    "note": "朝開花して夕方には萼が閉じる",
+    "note_en": "Opens in the morning; the sepals close by evening"
    },
    {
     "date": "2026-02-23",
     "type": "観察",
-    "note": "8/8輪開花"
+    "type_en": "Observation",
+    "note": "8/8輪開花",
+    "note_en": "8 of 8 flowers opened"
    },
    {
     "date": "2026-03-06",
     "type": "観察",
-    "note": "花期終了"
+    "type_en": "Observation",
+    "note": "花期終了",
+    "note_en": "Flowering over"
    },
    {
     "date": "2026-03-21",
     "type": "観察",
-    "note": "花は終わり"
+    "type_en": "Observation",
+    "note": "花は終わり",
+    "note_en": "Flowering over"
    },
    {
     "date": "2026-07-11",
     "type": "鉢上げ",
-    "note": "2球　うち親株1球"
+    "type_en": "Potting up",
+    "note": "2球　うち親株1球",
+    "note_en": "2 bulbs, 1 of them the mother bulb"
    },
    {
     "date": "2026-11-07",
     "type": "観察",
-    "note": "乾燥保管中の塊茎　生きた塊茎1個は硬く締まり先端から白緑色の新芽が約3cm伸びる　もう1個は乾いて縮んだ古い塊茎の殻"
+    "type_en": "Observation",
+    "note": "乾燥保管中の塊茎　生きた塊茎1個は硬く締まり先端から白緑色の新芽が約3cm伸びる　もう1個は乾いて縮んだ古い塊茎の殻",
+    "note_en": "Tubers in dry storage. One living tuber is hard and firm, with a white-green new shoot about 3 cm extending from the tip. The other is the dry, shrivelled shell of an old tuber"
    },
    {
     "date": "2026-11-21",
     "type": "植替え",
-    "note": "プレステラ90（黒）　鉢底は鉢底用土　山野草用土9＋ベラボン細粒1（その場で混合）　表面を山苔で覆う　新芽の伸びた塊茎1個を芽の先が表面に出る深さに植え付け　いったん山野草用土だけで植えた後、ベラボンを混ぜた用土で植え直し　根剪定なし　根洗なし　薬剤なし"
+    "type_en": "Repotting",
+    "note": "プレステラ90（黒）　鉢底は鉢底用土　山野草用土9＋ベラボン細粒1（その場で混合）　表面を山苔で覆う　新芽の伸びた塊茎1個を芽の先が表面に出る深さに植え付け　いったん山野草用土だけで植えた後、ベラボンを混ぜた用土で植え直し　根剪定なし　根洗なし　薬剤なし",
+    "note_en": "Prestera 90 (black); pot bottom: bottom-layer substrate; wild-plant substrate 9 + Bellabon fine 1 (mixed on the spot); surface covered with mountain moss. One tuber with an extended new shoot planted at a depth where the shoot tip shows at the surface. First planted in wild-plant substrate only, then replanted in the mix containing Bellabon. No root pruning; roots not washed; no chemicals"
    },
    {
     "date": "2026-11-27",
     "type": "観察",
-    "note": "新芽発芽　2cm"
+    "type_en": "Observation",
+    "note": "新芽発芽　2cm",
+    "note_en": "New shoot sprouting, 2 cm"
    },
    {
     "date": "2026-12-01",
     "type": "観察",
-    "note": "新芽伸張中　3cm"
+    "type_en": "Observation",
+    "note": "新芽伸張中　3cm",
+    "note_en": "New shoot extending, 3 cm"
    },
    {
     "date": "2026-12-03",
     "type": "観察",
-    "note": "新芽1本が約6〜7cmに伸びた（12/01 は3cm）　緑で張りあり　表面の山苔は乾いた黄褐色"
+    "type_en": "Observation",
+    "note": "新芽1本が約6〜7cmに伸びた（12/01 は3cm）　緑で張りあり　表面の山苔は乾いた黄褐色",
+    "note_en": "1 new shoot has extended to about 6–7 cm (3 cm on 12/01); green and firm. The mountain moss on the surface is dry and yellow-brown"
    }
   ]
  },
@@ -208,6 +251,7 @@
    }
   ],
   "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
+  "note_en": "basis: individual = watering recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\") expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "count_30d": 13,
   "mean_interval_days_30d": 1.8,
   "last": "2026-12-12"
@@ -222,6 +266,7 @@
      "n": 3,
      "r": 4,
      "t": "OATハウスA処方 0.4倍濃度",
+     "t_en": "OAT House A formula, 0.4× strength",
      "ec": [
       1062,
       1184
@@ -234,6 +279,7 @@
      "n": 1,
      "r": 1,
      "t": "OATハウスA処方 1/5濃度",
+     "t_en": "OAT House A formula, 1/5 strength",
      "ec": [
       639,
       639
@@ -246,6 +292,7 @@
      "n": 1,
      "r": 1,
      "t": "OATハウスA処方 0.2単位",
+     "t_en": "OAT House A formula, 0.2 units",
      "ec": [
       639,
       639
@@ -258,6 +305,7 @@
      "n": 2,
      "r": 3,
      "t": "OATハウスA処方 0.4単位",
+     "t_en": "OAT House A formula, 0.4 units",
      "ec": [
       1040,
       1143
@@ -275,6 +323,7 @@
  "light": {
   "origin": "derived",
   "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "method_en": "Daily light integral (DLI) estimated per location from measurements with the DANOPLUS light meter. Rank A/B/C indicates how firm the basis is",
   "unit": "mol/m2/day",
   "daily": [
    {
@@ -339,7 +388,9 @@
  "purchase": {
   "origin": "observed",
   "source": "店21",
-  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
+  "source_en": "Shop 21",
+  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined.",
+  "note_en": "Purchase source as a code (店01…, 'Shop 01…'); the mapping to real shops is not published. own_propagation = own propagation, gift = gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
  },
  "photos": [
   {
@@ -533,11 +584,24 @@
   }
  ],
  "photos_note": "写真の背景のグレーシートは、ホワイトバランスを補正するための基準として意図的に写している。金属製の直尺（金尺）が写っている写真は、株の大きさの目安として置いたもの（写真の解像度によっては目盛りを読めないことがある）。写真は撮影情報（EXIF）を付けずに保存している。 The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
+ "photos_note_en": "The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
  "credit": {
   "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-12 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
   "author": "寧樹庵 (Yasukian)",
+  "author_en": "Yasukian (寧樹庵)",
   "license_numeric_data": "CC-BY-4.0",
   "license_text_and_photos": "CC-BY-SA-4.0",
-  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors."
+  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors.",
+  "disclaimer_en": "We take great care to keep the data accurate, but the records and computed values may contain errors."
+ },
+ "translation": {
+  "original_language": "ja",
+  "authoritative": "ja",
+  "fields": "Every Japanese text field k has an English translation in k_en (a list for lists). / 日本語の欄 k の英訳は k_en。",
+  "origin": "ai_translated",
+  "translator": "Claude (Anthropic), translated once and stored; reviewed terms are in the glossary",
+  "note": "English text is a machine translation of the grower's Japanese records and texts. The Japanese original is authoritative; when in doubt, read it. Numbers, dates and measured values are not translated and are identical. 英訳は AI による翻訳。原文（日本語）が正。数値・日付・実測値は訳していない。",
+  "glossary": "https://yasukian.github.io/hitohachi-zukan/glossary.json"
  }
 }

@@ -223,7 +223,7 @@ pkg = {
     'disclaimer': DISCLAIMER,
     'contributors': [{'title': AUTHOR, 'role': 'author'}],
     'keywords': ['orchid', 'bonsai', 'cyber-physical system', 'plant cultivation', 'watering', 'DLI', 'temperature', 'humidity', 'ラン', '盆栽'],
-    'created': ASOF,
+    # created は Data Package の決まりで日時が要るが、時刻は公開しない（本人 12/10）ので入れない。版の日付は version
     'citation': CITE,
     'provenance': {
         'origin_values': {'measured': '計器の実測', 'observed': '本人の観察・作業の記録', 'derived': '実測からの計算値', 'ai_written': 'Claude が書いた文'},
@@ -252,62 +252,11 @@ type: dataset
 keywords: [orchid, bonsai, cyber-physical system, watering, DLI]
 """)
 
-open(OUT + '/llms.txt', 'w', encoding='utf-8').write(f"""# {TITLE}
-
-> Real-world, hand-recorded and instrument-measured data (not AI-generated) on ~500 potted orchids and bonsai grown at a home in Tokyo, Japan.
-> 東京の個人宅で育てているラン・盆栽の実測・実記録データ。出典を示せば自由に使えます（数値 {LICENSE}、文章・写真 {LICENSE_TEXT}）。
-
-Cite as: {CITE}
-
-Note: {DISCLAIMER}
-
-Note: {PESTICIDE_NOTE}
-Photos: {PHOTO_NOTE}
-
-Every value carries an `origin`: measured (instrument), observed (grower's own record), derived (computed from measurements), ai_written (texts written by Claude). Do not present ai_written texts as measurements.
-
-## Data
-- [plants.csv / plants.json](plants.csv): one row per pot
-- plants/{{id}}.json: full record of one pot (history, watering, fertilizer, light)
-- environment/site_*.csv: daily temperature & humidity per location (SwitchBot)
-- environment/reference_dli_weather.csv: reference DLI and Tokyo weather
-- [datapackage.json](datapackage.json): schema, units, license, provenance (Frictionless Data Package)
-""")
-
 open(OUT + '/robots.txt', 'w').write('User-agent: *\nAllow: /\n')
 print(len(rows), 'plants;', len(sites), 'sites')
 
-# index.html（人向けの入口＋schema.org Dataset の JSON-LD）
-ld = {
-    '@context': 'https://schema.org', '@type': 'Dataset', 'name': TITLE, 'description': pkg['description'],
-    'url': BASE_URL, 'identifier': f'https://doi.org/{DOI}', 'sameAs': f'https://doi.org/{DOI}', 'version': ASOF, 'license': 'https://creativecommons.org/licenses/by/4.0/',
-    'creator': {'@type': 'Person', 'name': AUTHOR}, 'keywords': pkg['keywords'],
-    'isAccessibleForFree': True, 'spatialCoverage': 'Tokyo, Japan',
-    'measurementTechnique': ['SwitchBot 温湿度計による気温・湿度の記録', 'DANOPLUS 照度計の実測からのDLI推定', '栽培者による灌水・作業・観察の記録'],
-    'variableMeasured': ['air temperature (°C)', 'relative humidity (%)', 'daily light integral (mol/m2/day)', 'watering events', 'pot weight (g)'],
-    'distribution': [{'@type': 'DataDownload', 'encodingFormat': 'text/csv', 'contentUrl': BASE_URL + 'plants.csv'},
-                     {'@type': 'DataDownload', 'encodingFormat': 'application/json', 'contentUrl': BASE_URL + 'datapackage.json'}],
-    'citation': CITE,
-}
-import html as _h
-open(OUT + '/index.html', 'w', encoding='utf-8').write(f"""<!DOCTYPE html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{_h.escape(TITLE)}</title>
-<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
-<style>body{{font-family:system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem;line-height:1.7;color:#222}}code{{background:#f3f3f3;padding:0 .3em}}</style></head>
-<body><h1>ひと鉢図鑑 データ</h1>
-<p>東京の個人宅で育てているラン・盆栽 約{len(rows)}鉢の<strong>実測・実記録データ</strong>です（AIの自動生成ではありません。紹介文だけは Claude が書いたもので、<code>ai_written</code> と印を付けています）。</p>
-<p>{_h.escape(PESTICIDE_NOTE.split(' Records')[0])}</p>
-<p>{_h.escape(PHOTO_NOTE.split(' The grey')[0])}</p>
-<p>データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。<br>We take great care to keep the data accurate, but the records and computed values may contain errors.</p>
-<p>Real-world records (not AI-generated) of potted orchids and bonsai grown in Tokyo. Every value carries an <code>origin</code>: measured / observed / derived / ai_written.</p>
-<h2>使い方 / Use</h2><ul>
-<li><a href="plants.csv">plants.csv</a>・<a href="plants.json">plants.json</a> — 個体の一覧</li>
-<li><code>plants/&lt;id&gt;.json</code> — 1鉢の記録（例: <a href="plants/259.json">259</a>）</li>
-<li><code>environment/</code> — 置き場ごとの日別の気温・湿度、基準DLIと東京の天気</li>
-<li><a href="datapackage.json">datapackage.json</a> — 列の意味・単位・ライセンス・来歴</li>
-<li><a href="llms.txt">llms.txt</a> — AI 向けの案内 / guide for AI agents</li></ul>
-<h2>出典 / Cite</h2><p>{_h.escape(CITE)}</p>
-<p>ライセンス: 数値データは <a href="https://creativecommons.org/licenses/by/4.0/deed.ja">CC BY 4.0</a>、文章（紹介文・生育記録の文）と写真は <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja">CC BY-SA 4.0</a>（版 {ASOF}）</p>
-</body></html>
-""")
+# 英訳（tools/i18n/en.json の保存済みの訳と定型文の規則で *_en を足す）と、入口のページ・llms.txt（英語を先にした日英併記）
+import subprocess
+_here = os.path.dirname(os.path.abspath(__file__))
+subprocess.run([sys.executable, '-I', _here + '/add_english.py', OUT], check=True)
+subprocess.run([sys.executable, '-I', _here + '/site_pages.py', OUT], check=True)

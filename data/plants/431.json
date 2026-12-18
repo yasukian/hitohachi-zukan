@@ -3,32 +3,48 @@
  "name": "Phalaenopsis schilleriana 'Pink butterfly' MC",
  "scientific_name": "Phalaenopsis schilleriana 'Pink butterfly' MC",
  "category": "洋ラン",
+ "category_en": "Tropical orchids",
  "kind": "胡蝶蘭",
+ "kind_en": "Phalaenopsis (moth orchids)",
  "family": "ラン科",
+ "family_en": "Orchidaceae",
  "genus": "Phalaenopsis 属",
+ "genus_en": "Genus Phalaenopsis",
  "origin_region": "フィリピン（ルソン島とその周辺の島々）",
+ "origin_region_en": "Philippines (Luzon and nearby islands)",
  "acquired": "2026-06-04",
  "location": "室内のラン棚（LEDの光）",
+ "location_en": "Indoor orchid rack (LED light)",
  "pot": "ポリポット 2.5号（長鉢）",
+ "pot_en": "Poly pot size 2.5 (tall)",
  "substrate": "水苔",
+ "substrate_en": "Sphagnum moss",
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
   "text": "フィリピンの固有種で、桃色の大きな花を、枝分かれした花茎にたくさん咲かせる原種の胡蝶蘭。銀灰色のまだら模様が入った葉も美しく、花のない時期にも見ごたえがある。この株は2026年6月に迎え、10月に花茎が伸びはじめ、途中で枝分かれした。12月12日に最初の1輪が桃色に開き、ほかに10個ほどのつぼみが控えている。",
+  "text_en": "A Phalaenopsis species endemic to the Philippines that bears many large pink flowers on branched flower stems. Its leaves with silver-grey mottling are also beautiful and worth seeing even when it is not in flower. This plant was acquired in June 2026; its flower stem began to extend in October and branched partway. On December 12 the first flower opened pink, with about 10 more buds waiting.",
   "trivia": [
    "種小名は、1858年に初めてこの花を咲かせたドイツの領事でラン愛好家のシラーにちなむ。",
    "英国に初めて持ち込まれたときは、小さな株1つに20ギニーという高値がついた。",
    "よく育った株は、長さ1mほどの花茎に200輪を超える花を咲かせることがある。葉の裏は紫色を帯びる。"
+  ],
+  "trivia_en": [
+   "The specific epithet honours Schiller, a German consul and orchid enthusiast who first flowered this plant in 1858.",
+   "When first brought to Britain, a single small plant fetched as much as 20 guineas.",
+   "A well-grown plant can bear more than 200 flowers on a flower stem about 1 m long. The undersides of the leaves are tinged purple."
   ]
  },
  "current_status": {
   "origin": "observed",
   "date": "2026-12-12",
-  "text": "1輪開花（桃色）、蕾は10個ほどで黄変・落下は見えない　花茎は支柱に誘引、途中で枝分かれ　葉は銀灰色の斑で張りあり、新たな黄変や腐れは見えない（12/06 に下葉1枚を切除）　気根は白く多数"
+  "text": "1輪開花（桃色）、蕾は10個ほどで黄変・落下は見えない　花茎は支柱に誘引、途中で枝分かれ　葉は銀灰色の斑で張りあり、新たな黄変や腐れは見えない（12/06 に下葉1枚を切除）　気根は白く多数",
+  "text_en": "1 flower open (pink); about 10 buds, no yellowing or dropping seen. Flower spike tied to a stake, branching partway. Leaves with silver-grey mottling and firm; no new yellowing or rot seen (one lower leaf cut off on 12/06). Many white aerial roots"
  },
  "flowering": {
   "origin": "observed",
   "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "about_en": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered.",
   "bloom_recorded": true,
   "current_state_last_45_days": {
    "state": "blooming",
@@ -38,62 +54,74 @@
    {
     "date": "2026-06-09",
     "detected": "blooming",
-    "note": "開花直前　新根不明　新葉なし　葉数5　葉は通常　植え替えが必要"
+    "note": "開花直前　新根不明　新葉なし　葉数5　葉は通常　植え替えが必要",
+    "note_en": "Just before opening. New roots unclear, no new leaves, 5 leaves, leaves normal. Repotting needed"
    },
    {
     "date": "2026-07-01",
     "detected": "blooming",
-    "note": "開花直前　３輪"
+    "note": "開花直前　３輪",
+    "note_en": "Just before opening, 3 flowers"
    },
    {
     "date": "2026-07-12",
     "detected": "blooming",
-    "note": "開花中"
+    "note": "開花中",
+    "note_en": "In bloom"
    },
    {
     "date": "2026-07-15",
     "detected": "blooming",
-    "note": "最後の1輪が開花中"
+    "note": "最後の1輪が開花中",
+    "note_en": "The last flower is open"
    },
    {
     "date": "2026-07-22",
     "detected": "ended",
-    "note": "花期終了につき、花茎を除去"
+    "note": "花期終了につき、花茎を除去",
+    "note_en": "Flowering season over, so the flower spike was removed"
    },
    {
     "date": "2026-09-26",
     "detected": "bud_or_spike",
-    "note": "花芽らしきものを確認"
+    "note": "花芽らしきものを確認",
+    "note_en": "Something like a flower bud seen"
    },
    {
     "date": "2026-10-14",
     "detected": "bud_or_spike",
-    "note": "花茎伸長中　18cm"
+    "note": "花茎伸長中　18cm",
+    "note_en": "Flower spike extending, 18 cm"
    },
    {
     "date": "2026-10-21",
     "detected": "bud_or_spike",
-    "note": "２本目の花茎を確認"
+    "note": "２本目の花茎を確認",
+    "note_en": "Second flower spike seen"
    },
    {
     "date": "2026-11-12",
     "detected": "bud_or_spike",
-    "note": "花芽確認　40cm"
+    "note": "花芽確認　40cm",
+    "note_en": "Flower bud seen, 40 cm"
    },
    {
     "date": "2026-11-17",
     "detected": "bud_or_spike",
-    "note": "花芽確認　40cm"
+    "note": "花芽確認　40cm",
+    "note_en": "Flower bud seen, 40 cm"
    },
    {
     "date": "2026-12-06",
     "detected": "unclear",
-    "note": "写真の所見（症状の出ていない胡蝶蘭の散布・剪定のとき）　下葉1枚が黄変して赤紫の筋が入り、基部が褐色に腐って乾いていた（写真 2245〜2246）。この葉を切除（2250 は切った葉）。残りの葉は銀灰色の斑の地に変わりなく、張りあり。根は気…"
+    "note": "写真の所見（症状の出ていない胡蝶蘭の散布・剪定のとき）　下葉1枚が黄変して赤紫の筋が入り、基部が褐色に腐って乾いていた（写真 2245〜2246）。この葉を切除（2250 は切った葉）。残りの葉は銀灰色の斑の地に変わりなく、張りあり。根は気…",
+    "note_en": "Photo findings (during spraying and pruning of Phalaenopsis without symptoms): 1 lower leaf had yellowed with reddish-purple streaks and its base had rotted brown and dried (photos 2245–2246). This leaf was cut off (2250 is the cut leaf). The remaining leaves are unchanged on a silver-grey mottled ground and firm. Roots aer…"
    },
    {
     "date": "2026-12-12",
     "detected": "blooming",
-    "note": "1輪開花（桃色）、蕾は10個ほどで黄変・落下は見えない　花茎は支柱に誘引、途中で枝分かれ　葉は銀灰色の斑で張りあり、新たな黄変や腐れは見えない（12/06 に下葉1枚を切除）　気根は白く多数"
+    "note": "1輪開花（桃色）、蕾は10個ほどで黄変・落下は見えない　花茎は支柱に誘引、途中で枝分かれ　葉は銀灰色の斑で張りあり、新たな黄変や腐れは見えない（12/06 に下葉1枚を切除）　気根は白く多数",
+    "note_en": "1 flower open (pink); about 10 buds, no yellowing or dropping seen. Flower spike tied to a stake, branching partway. Leaves with silver-grey mottling and firm; no new yellowing or rot seen (one lower leaf cut off on 12/06). Many white aerial roots"
    }
   ]
  },
@@ -101,96 +129,132 @@
   "origin": "observed",
   "license_of_notes": "CC-BY-SA-4.0",
   "note": "農薬・資材の名前が出てくる記録は、栽培者が使った事実の記録で、使い方を勧めるものではない。使うときは製品のラベルの適用と使用方法に従うこと。 Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "note_en": "Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
   "events": [
    {
     "date": "2026-06-04",
     "type": "迎え入れ",
+    "type_en": "Acquisition",
     "note": ""
    },
    {
     "date": "2026-06-09",
     "type": "観察",
-    "note": "開花直前　新根不明　新葉なし　葉数5　葉は通常　植え替えが必要"
+    "type_en": "Observation",
+    "note": "開花直前　新根不明　新葉なし　葉数5　葉は通常　植え替えが必要",
+    "note_en": "Just before opening. New roots unclear, no new leaves, 5 leaves, leaves normal. Repotting needed"
    },
    {
     "date": "2026-07-01",
     "type": "観察",
-    "note": "開花直前　３輪"
+    "type_en": "Observation",
+    "note": "開花直前　３輪",
+    "note_en": "Just before opening, 3 flowers"
    },
    {
     "date": "2026-07-02",
     "type": "展示",
-    "note": "展示先での展示のため移動・展示（7/7まで）"
+    "type_en": "Display",
+    "note": "展示先での展示のため移動・展示（7/7まで）",
+    "note_en": "Moved to and displayed at the display site (until 7/7)"
    },
    {
     "date": "2026-07-12",
     "type": "観察",
-    "note": "開花中"
+    "type_en": "Observation",
+    "note": "開花中",
+    "note_en": "In bloom"
    },
    {
     "date": "2026-07-15",
     "type": "観察",
-    "note": "最後の1輪が開花中"
+    "type_en": "Observation",
+    "note": "最後の1輪が開花中",
+    "note_en": "The last flower is open"
    },
    {
     "date": "2026-07-17",
     "type": "観察",
-    "note": "新葉確認　0.5cm　全部で７葉"
+    "type_en": "Observation",
+    "note": "新葉確認　0.5cm　全部で７葉",
+    "note_en": "New leaf seen, 0.5 cm; 7 leaves in all"
    },
    {
     "date": "2026-07-22",
     "type": "観察",
-    "note": "花期終了につき、花茎を除去"
+    "type_en": "Observation",
+    "note": "花期終了につき、花茎を除去",
+    "note_en": "Flowering season over, so the flower spike was removed"
    },
    {
     "date": "2026-08-01",
     "type": "観察",
-    "note": "新葉確認 5cm 合計6葉"
+    "type_en": "Observation",
+    "note": "新葉確認 5cm 合計6葉",
+    "note_en": "New leaf seen, 5 cm; 6 leaves in total"
    },
    {
     "date": "2026-09-26",
     "type": "観察",
-    "note": "花芽らしきものを確認"
+    "type_en": "Observation",
+    "note": "花芽らしきものを確認",
+    "note_en": "Something like a flower bud seen"
    },
    {
     "date": "2026-10-04",
     "type": "剪定",
-    "note": "古い花茎を切除　切り取った花茎は水苔に挿し木"
+    "type_en": "Pruning",
+    "note": "古い花茎を切除　切り取った花茎は水苔に挿し木",
+    "note_en": "Old flower spike cut; the cut spike was stuck in sphagnum as a cutting"
    },
    {
     "date": "2026-10-14",
     "type": "観察",
-    "note": "花茎伸長中　18cm"
+    "type_en": "Observation",
+    "note": "花茎伸長中　18cm",
+    "note_en": "Flower spike extending, 18 cm"
    },
    {
     "date": "2026-10-21",
     "type": "観察",
-    "note": "２本目の花茎を確認"
+    "type_en": "Observation",
+    "note": "２本目の花茎を確認",
+    "note_en": "Second flower spike seen"
    },
    {
     "date": "2026-11-12",
     "type": "観察",
-    "note": "花芽確認　40cm"
+    "type_en": "Observation",
+    "note": "花芽確認　40cm",
+    "note_en": "Flower bud seen, 40 cm"
    },
    {
     "date": "2026-11-17",
     "type": "観察",
-    "note": "花芽確認　40cm"
+    "type_en": "Observation",
+    "note": "花芽確認　40cm",
+    "note_en": "Flower bud seen, 40 cm"
    },
    {
     "date": "2026-12-06",
     "type": "観察",
-    "note": "写真の所見（症状の出ていない胡蝶蘭の散布・剪定のとき）　下葉1枚が黄変して赤紫の筋が入り、基部が褐色に腐って乾いていた（写真 2245〜2246）。この葉を切除（2250 は切った葉）。残りの葉は銀灰色の斑の地に変わりなく、張りあり。根は気根が多数で白く健全。花茎は伸長中で蕾が10個ほど、蕾の黄変・落下は見えない"
+    "type_en": "Observation",
+    "note": "写真の所見（症状の出ていない胡蝶蘭の散布・剪定のとき）　下葉1枚が黄変して赤紫の筋が入り、基部が褐色に腐って乾いていた（写真 2245〜2246）。この葉を切除（2250 は切った葉）。残りの葉は銀灰色の斑の地に変わりなく、張りあり。根は気根が多数で白く健全。花茎は伸長中で蕾が10個ほど、蕾の黄変・落下は見えない",
+    "note_en": "Photo findings (during spraying and pruning of Phalaenopsis without symptoms): 1 lower leaf had yellowed with reddish-purple streaks and its base had rotted brown and dried (photos 2245–2246). This leaf was cut off (2250 is the cut leaf). The remaining leaves are unchanged on a silver-grey mottled ground and firm. Many aerial roots, white and healthy. The flower spike is extending with about 10 buds; no yellowing or dropping of buds seen"
    },
    {
     "date": "2026-12-06",
     "type": "剪定",
-    "note": "腐れ病と思われる葉を切除"
+    "type_en": "Pruning",
+    "note": "腐れ病と思われる葉を切除",
+    "note_en": "Leaves thought to have rot disease cut off"
    },
    {
     "date": "2026-12-12",
     "type": "観察",
-    "note": "1輪開花（桃色）、蕾は10個ほどで黄変・落下は見えない　花茎は支柱に誘引、途中で枝分かれ　葉は銀灰色の斑で張りあり、新たな黄変や腐れは見えない（12/06 に下葉1枚を切除）　気根は白く多数"
+    "type_en": "Observation",
+    "note": "1輪開花（桃色）、蕾は10個ほどで黄変・落下は見えない　花茎は支柱に誘引、途中で枝分かれ　葉は銀灰色の斑で張りあり、新たな黄変や腐れは見えない（12/06 に下葉1枚を切除）　気根は白く多数",
+    "note_en": "1 flower open (pink); about 10 buds, no yellowing or dropping seen. Flower spike tied to a stake, branching partway. Leaves with silver-grey mottling and firm; no new yellowing or rot seen (one lower leaf cut off on 12/06). Many white aerial roots"
    }
   ]
  },
@@ -315,6 +379,7 @@
    }
   ],
   "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
+  "note_en": "basis: individual = watering recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\") expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "count_30d": 7,
   "mean_interval_days_30d": 4.7,
   "last": "2026-12-12"
@@ -328,49 +393,56 @@
      "b": "2026-06-17",
      "n": 4,
      "r": 6,
-     "t": "ガビオタ 4000倍＋HB-101 10000倍"
+     "t": "ガビオタ 4000倍＋HB-101 10000倍",
+     "t_en": "Gaviota 1:4000 + HB-101 1:10000"
     },
     {
      "a": "2026-06-21",
      "b": "2026-06-21",
      "n": 1,
      "r": 1,
-     "t": "ガビオタ 2000倍＋HB-101 5000倍"
+     "t": "ガビオタ 2000倍＋HB-101 5000倍",
+     "t_en": "Gaviota 1:2000 + HB-101 1:5000"
     },
     {
      "a": "2026-06-28",
      "b": "2026-06-28",
      "n": 1,
      "r": 1,
-     "t": "ガビオタ 2000倍＋HB-101 10000倍"
+     "t": "ガビオタ 2000倍＋HB-101 10000倍",
+     "t_en": "Gaviota 1:2000 + HB-101 1:10000"
     },
     {
      "a": "2026-07-29",
      "b": "2026-08-05",
      "n": 2,
      "r": 2,
-     "t": "ガビオタ 2000倍＋HB-101 5000倍"
+     "t": "ガビオタ 2000倍＋HB-101 5000倍",
+     "t_en": "Gaviota 1:2000 + HB-101 1:5000"
     },
     {
      "a": "2026-09-12",
      "b": "2026-10-05",
      "n": 10,
      "r": 10,
-     "t": "ガビオタ 4000倍＋HB-101 10000倍"
+     "t": "ガビオタ 4000倍＋HB-101 10000倍",
+     "t_en": "Gaviota 1:4000 + HB-101 1:10000"
     },
     {
      "a": "2026-10-07",
      "b": "2026-10-16",
      "n": 6,
      "r": 6,
-     "t": "ガビオタ 5000倍＋HB-101 10000倍"
+     "t": "ガビオタ 5000倍＋HB-101 10000倍",
+     "t_en": "Gaviota 1:5000 + HB-101 1:10000"
     },
     {
      "a": "2026-10-19",
      "b": "2026-11-27",
      "n": 13,
      "r": 13,
-     "t": "ガビオタ 5000倍＋硫酸マグネシウム 16666倍＋HB-101 10000倍"
+     "t": "ガビオタ 5000倍＋硫酸マグネシウム 16666倍＋HB-101 10000倍",
+     "t_en": "Gaviota 1:5000 + magnesium sulfate 1:16666 + HB-101 1:10000"
     },
     {
      "a": "2026-12-09",
@@ -378,6 +450,7 @@
      "n": 1,
      "r": 1,
      "t": "OATハウスA処方 0.4単位",
+     "t_en": "OAT House A formula, 0.4 units",
      "ec": [
       1143,
       1143
@@ -397,7 +470,8 @@
      "モルコート"
     ]
    ],
-   "rule": "3回に1回"
+   "rule": "3回に1回",
+   "rule_en": "Every 3rd watering"
   }
  },
  "ppfd": {
@@ -408,6 +482,7 @@
  "light": {
   "origin": "derived",
   "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "method_en": "Daily light integral (DLI) estimated per location from measurements with the DANOPLUS light meter. Rank A/B/C indicates how firm the basis is",
   "unit": "mol/m2/day",
   "daily": [
    {
@@ -537,7 +612,9 @@
  "purchase": {
   "origin": "observed",
   "source": "店39",
-  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
+  "source_en": "Shop 39",
+  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined.",
+  "note_en": "Purchase source as a code (店01…, 'Shop 01…'); the mapping to real shops is not published. own_propagation = own propagation, gift = gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
  },
  "photos": [
   {
@@ -654,11 +731,24 @@
   }
  ],
  "photos_note": "写真の背景のグレーシートは、ホワイトバランスを補正するための基準として意図的に写している。金属製の直尺（金尺）が写っている写真は、株の大きさの目安として置いたもの（写真の解像度によっては目盛りを読めないことがある）。写真は撮影情報（EXIF）を付けずに保存している。 The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
+ "photos_note_en": "The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
  "credit": {
   "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-12 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
   "author": "寧樹庵 (Yasukian)",
+  "author_en": "Yasukian (寧樹庵)",
   "license_numeric_data": "CC-BY-4.0",
   "license_text_and_photos": "CC-BY-SA-4.0",
-  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors."
+  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors.",
+  "disclaimer_en": "We take great care to keep the data accurate, but the records and computed values may contain errors."
+ },
+ "translation": {
+  "original_language": "ja",
+  "authoritative": "ja",
+  "fields": "Every Japanese text field k has an English translation in k_en (a list for lists). / 日本語の欄 k の英訳は k_en。",
+  "origin": "ai_translated",
+  "translator": "Claude (Anthropic), translated once and stored; reviewed terms are in the glossary",
+  "note": "English text is a machine translation of the grower's Japanese records and texts. The Japanese original is authoritative; when in doubt, read it. Numbers, dates and measured values are not translated and are identical. 英訳は AI による翻訳。原文（日本語）が正。数値・日付・実測値は訳していない。",
+  "glossary": "https://yasukian.github.io/hitohachi-zukan/glossary.json"
  }
 }

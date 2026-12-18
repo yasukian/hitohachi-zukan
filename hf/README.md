@@ -28,6 +28,7 @@ Real-world, grower-recorded and instrument-measured data (not AI-generated) on ~
 - `plants.csv` / `plants/<id>.json`: per-pot records (care history, watering, fertilizer, flowering, light, photos)
 - `environment/`: daily temperature/humidity per location (SwitchBot), reference DLI, Tokyo weather
 - `datapackage.json`: schema, units, provenance (Frictionless Data Package)
+- Languages: the records are in Japanese (authoritative). Every Japanese text field `k` has an English translation `k_en` (`origin: ai_translated`, made by Claude and stored with the data). `glossary.csv`: Japanese–English glossary of specialist terms.
 
 Source of truth: https://github.com/yasukian/hitohachi-zukan · Web: https://yasukian.github.io/hitohachi-zukan/ · MCP server: `io.github.yasukian/hitohachi-zukan`
 

@@ -3,26 +3,37 @@
 // データは GitHub Pages の静的ファイル（DATA_BASE_URL）を読むだけ。書き込み・認証なし。
 // 対応: MCP 2025-06-18 / 2025-11-25（initialize あり）と 2026-07-28（状態なし・server/discover）。
 
-const SERVER_INFO = { name: 'hitohachi-zukan', title: 'Hitohachi Zukan (ひと鉢図鑑)', version: '0.3.1' };
+const SERVER_INFO = { name: 'hitohachi-zukan', title: 'Hitohachi Zukan (ひと鉢図鑑)', version: '0.4.0' };
 const PROTOCOLS = ['2026-07-28', '2025-11-25', '2025-06-18', '2025-03-26'];
 const INSTRUCTIONS =
   'Real-world records (not AI-generated) of ~500 potted orchids and bonsai grown at a home in Tokyo. ' +
   'Every value has an "origin": measured (instrument), observed (grower\'s record), derived (computed), ai_written (text by Claude). ' +
   'When you use the data, show the "credit.source" citation (numeric data CC BY 4.0, texts and photos CC BY-SA 4.0). ' +
   'The data are kept with great care but may contain errors; say so when accuracy matters (see "credit.disclaimer"). ' +
-  '東京の個人宅のラン・盆栽の実測・実記録データ。使うときは出典を示してください。正確さには細心の注意を払っていますが、誤りが含まれている可能性があります。';
+  'Languages: the grower\'s records are in Japanese and the Japanese text is authoritative. English translations (origin "ai_translated", made by Claude and stored with the data) are available: ' +
+  'pass lang "en" to get English in the usual fields with the Japanese original kept in "<field>_ja", lang "ja" for Japanese only, or omit lang to get both ("<field>" Japanese and "<field>_en" English). ' +
+  'When you quote a translated text where accuracy matters, mention that it is a translation. Specialist terms: ' + 'https://yasukian.github.io/hitohachi-zukan/glossary.json . ' +
+  '東京の個人宅のラン・盆栽の実測・実記録データ。使うときは出典を示してください。正確さには細心の注意を払っていますが、誤りが含まれている可能性があります。' +
+  '原文は日本語で、原文が正。lang に "en" を渡すと英訳（AI による翻訳）、"ja" で日本語だけ、省くと両方を返す。';
+
+// 各ツール共通の言語の指定 / language option shared by the data tools
+const LANG = {
+  type: 'string', enum: ['en', 'ja'],
+  description: 'Language of text fields. "en": English translation in the usual fields, Japanese original in "<field>_ja" (translations are AI-made; the Japanese is authoritative). "ja": Japanese only. Omit: both ("<field>" Japanese, "<field>_en" English). 文の言語。省くと日英両方。',
+};
 
 const TOOLS = [
   {
     name: 'search_plants',
     title: 'Search plants / 個体を探す',
-    description: 'Search the ~500 pots by name, scientific name, category (洋ラン, 和ラン, 雑木・花もの, 松柏, 山野草・球根, そのほか), family or genus. Returns id, name and basic facts. 名前・学名・種類・科・属で個体を探す。',
+    description: 'Search the ~500 pots by name, scientific name, category, kind, family or genus, in English or Japanese. Categories: Tropical orchids (洋ラン), Japanese orchids (和ラン), Deciduous and flowering trees (雑木・花もの), Conifers (松柏), Wild plants and bulbs (山野草・球根), Others (そのほか). Returns id, name and basic facts. 名前・学名・種類・科・属で個体を探す（日本語・英語のどちらでも）。',
     inputSchema: {
       type: 'object',
       properties: {
-        query: { type: 'string', description: 'Words to match (Japanese or Latin), e.g. "Cattleya", "胡蝶蘭", "黒松"' },
-        category: { type: 'string', description: 'Optional category filter' },
+        query: { type: 'string', description: 'Words to match (English, Japanese or Latin), e.g. "Cattleya", "Japanese black pine", "胡蝶蘭", "黒松"' },
+        category: { type: 'string', description: 'Optional category filter, in English or Japanese (e.g. "Conifers" or "松柏")' },
         limit: { type: 'integer', minimum: 1, maximum: 100, default: 20 },
+        lang: LANG,
       },
     },
     annotations: { readOnlyHint: true, openWorldHint: false },
@@ -30,15 +41,15 @@ const TOOLS = [
   {
     name: 'get_plant',
     title: 'Get one plant / 1鉢の記録',
-    description: 'Full record of one pot: taxonomy, pot and substrate, current status, flowering, care history, fertilizer. 1鉢の基本情報・生育記録・開花・施肥。',
-    inputSchema: { type: 'object', properties: { id: { type: 'integer', description: 'Plant id (個体番号)' } }, required: ['id'] },
+    description: 'Full record of one pot: taxonomy, pot and substrate, current status, flowering, care history (the grower\'s notes), fertilizer, light (DLI). 1鉢の基本情報・生育記録・開花・施肥・光。',
+    inputSchema: { type: 'object', properties: { id: { type: 'integer', description: 'Plant id (個体番号)' }, lang: LANG }, required: ['id'] },
     annotations: { readOnlyHint: true, openWorldHint: false },
   },
   {
     name: 'get_watering',
     title: 'Watering log / 灌水の記録',
     description: 'Daily watering / misting / fertigation events of one pot for the recent window, with 30-day count and mean interval. 1鉢の灌水・散布の日別記録と平均間隔。',
-    inputSchema: { type: 'object', properties: { id: { type: 'integer' } }, required: ['id'] },
+    inputSchema: { type: 'object', properties: { id: { type: 'integer' }, lang: LANG }, required: ['id'] },
     annotations: { readOnlyHint: true, openWorldHint: false },
   },
   {
@@ -51,6 +62,7 @@ const TOOLS = [
         site: { type: 'string', description: 'Location id (a–f). Omit to list locations.' },
         from: { type: 'string', description: 'Start date YYYY-MM-DD (optional)' },
         to: { type: 'string', description: 'End date YYYY-MM-DD (optional)' },
+        lang: LANG,
       },
     },
     annotations: { readOnlyHint: true, openWorldHint: false },
@@ -59,7 +71,7 @@ const TOOLS = [
     name: 'get_photos',
     title: 'Photos / 写真',
     description: 'URLs and capture dates of the photos of one pot (dates only; times are not published). 1鉢の写真の URL と撮影日（時刻は公開しない）。',
-    inputSchema: { type: 'object', properties: { id: { type: 'integer' } }, required: ['id'] },
+    inputSchema: { type: 'object', properties: { id: { type: 'integer' }, lang: LANG }, required: ['id'] },
     annotations: { readOnlyHint: true, openWorldHint: false },
   },
   {
@@ -96,10 +108,41 @@ async function getText(env, path) {
   if (!r.ok) throw new Error(`data not found: ${path}`);
   return r.text();
 }
+// 引用符つきの欄（英訳の「Sunny, occasionally cloudy」など）も読める CSV の読み方
+function csvParse(text) {
+  const rows = []; let row = [], f = '', q = false;
+  const t = text.replace(/^\uFEFF/, '');
+  for (let i = 0; i < t.length; i++) {
+    const c = t[i];
+    if (q) {
+      if (c === '"') { if (t[i + 1] === '"') { f += '"'; i++; } else q = false; } else f += c;
+    } else if (c === '"') q = true;
+    else if (c === ',') { row.push(f); f = ''; }
+    else if (c === '\n' || c === '\r') { if (c === '\r' && t[i + 1] === '\n') i++; row.push(f); rows.push(row); row = []; f = ''; }
+    else f += c;
+  }
+  if (f !== '' || row.length) { row.push(f); rows.push(row); }
+  return rows.filter((r) => r.length > 1 || r[0] !== '');
+}
 function csvRows(text) {
-  const [head, ...lines] = text.replace(/^\uFEFF/, '').trim().split(/\r?\n/);
-  const cols = head.split(',');
-  return lines.map((l) => Object.fromEntries(l.split(',').map((v, i) => [cols[i], v === '' ? null : isNaN(v) ? v : Number(v)])));
+  const [cols, ...lines] = csvParse(text);
+  return lines.map((l) => Object.fromEntries(l.map((v, i) => [cols[i], v === '' ? null : isNaN(v) ? v : Number(v)])));
+}
+
+// 言語の切り替え。データは「k（日本語）＋ k_en（英訳）」の形で持っている。
+// lang=en: k を英訳に、原文は k_ja へ。lang=ja: *_en と translation を外す。指定なし: そのまま（両方）。
+function localize(x, lang) {
+  if (lang !== 'en' && lang !== 'ja') return x;
+  if (Array.isArray(x)) return x.map((y) => localize(y, lang));
+  if (!x || typeof x !== 'object') return x;
+  const out = {};
+  for (const [k, v] of Object.entries(x)) {
+    if (k.endsWith('_en')) continue;
+    if (lang === 'ja' && k === 'translation') continue;
+    if (lang === 'en' && (k + '_en') in x) { out[k] = x[k + '_en']; out[k + '_ja'] = v; continue; }
+    out[k] = localize(v, lang);
+  }
+  return out;
 }
 const ok = (obj) => ({ content: [{ type: 'text', text: JSON.stringify(obj, null, 1) }], structuredContent: obj });
 const fail = (msg) => ({ content: [{ type: 'text', text: msg }], isError: true });
@@ -123,38 +166,44 @@ async function notifyGitHub(env, entry) {
 }
 
 async function callTool(env, name, a = {}, clientName = null) {
+  const L = a.lang === 'en' || a.lang === 'ja' ? a.lang : null;
+  const res = (obj) => ok(localize(obj, L));
   if (name === 'search_plants') {
     const all = await getJSON(env, 'plants.json');
     const q = (a.query || '').toLowerCase();
+    const cat = (a.category || '').toLowerCase();
+    const F = ['name', 'scientific_name', 'kind', 'family', 'genus', 'category'];
     let hits = all.plants.filter((p) =>
-      (!q || [p.name, p.scientific_name, p.kind, p.family, p.genus, p.category].join(' ').toLowerCase().includes(q)) &&
-      (!a.category || p.category === a.category));
+      (!q || F.flatMap((k) => [p[k], p[k + '_en']]).join(' ').toLowerCase().includes(q)) &&
+      (!cat || [p.category, p.category_en].some((c) => c && c.toLowerCase().startsWith(cat))));
     const total = hits.length;
     hits = hits.slice(0, Math.min(a.limit || 20, 100));
-    return ok({ total, plants: hits, credit: all.credit });
+    return res({ total, plants: hits, credit: all.credit, translation: all.translation });
   }
   const id = Number(a.id);
   if (['get_plant', 'get_watering', 'get_photos'].includes(name)) {
     if (!Number.isInteger(id)) return fail('id (integer) is required');
     let p;
     try { p = await getJSON(env, `plants/${id}.json`); } catch { return fail(`No plant with id ${id}`); }
-    if (name === 'get_plant') { const { watering, ...rest } = p; return ok(rest); }
-    if (name === 'get_watering') return ok({ id, name: p.name, watering: p.watering, credit: p.credit });
-    return ok({ id, name: p.name, photos: (p.photos || []).map((x) => ({ ...x, url: env.DATA_BASE_URL + x.path })), photos_note: p.photos_note, credit: p.credit });
+    if (name === 'get_plant') { const { watering, ...rest } = p; return res(rest); }
+    if (name === 'get_watering') return res({ id, name: p.name, name_en: p.name_en, watering: p.watering, credit: p.credit, translation: p.translation });
+    return res({ id, name: p.name, name_en: p.name_en, photos: (p.photos || []).map((x) => ({ ...x, url: env.DATA_BASE_URL + x.path })),
+      photos_note: p.photos_note, photos_note_en: p.photos_note_en, credit: p.credit, translation: p.translation });
   }
   if (name === 'get_environment') {
     const pkg = await getJSON(env, 'datapackage.json');
     const sites = pkg.resources.filter((r) => r.name.startsWith('environment-'))
-      .map((r) => ({ id: r.name.slice(12), description: r.description, instrument: r.instrument, origin: r.origin }));
-    const credit = { source: pkg.citation, license: 'CC-BY-4.0', disclaimer: pkg.disclaimer };
+      .map((r) => ({ id: r.name.slice(12), description: r.description, description_en: r.description_en, instrument: r.instrument, instrument_en: r.instrument_en, origin: r.origin }));
+    const credit = { source: pkg.citation, source_en: pkg.citation_en, license: 'CC-BY-4.0', disclaimer: pkg.disclaimer, disclaimer_en: pkg.disclaimer_en };
+    const translation = pkg.translation;
     const ref = csvRows(await getText(env, 'environment/reference_dli_weather.csv'));
     const inRange = (r) => (!a.from || r.date >= a.from) && (!a.to || r.date <= a.to);
-    if (!a.site) return ok({ sites, credit });
+    if (!a.site) return res({ sites, credit, translation });
     const s = sites.find((x) => x.id === a.site);
     if (!s) return fail(`Unknown site. Use one of: ${sites.map((x) => x.id).join(', ')}`);
     const rows = csvRows(await getText(env, `environment/site_${a.site}.csv`)).filter(inRange);
-    return ok({ site: s, units: { temperature: '°C', humidity: '%', dli: 'mol/m2/day' }, daily: rows,
-      reference_dli_and_weather: { origin: 'derived', daily: ref.filter(inRange) }, credit });
+    return res({ site: s, units: { temperature: '°C', humidity: '%', dli: 'mol/m2/day' }, daily: rows,
+      reference_dli_and_weather: { origin: 'derived', daily: ref.filter(inRange) }, credit, translation });
   }
   if (name === 'send_feedback') {
     if (!env.FEEDBACK) return fail('Feedback is not available right now.');
@@ -188,6 +237,7 @@ async function listResources(env) {
     { uri: env.DATA_BASE_URL + 'datapackage.json', name: 'datapackage', title: 'Data package (schema, license, provenance)', mimeType: 'application/json' },
     { uri: env.DATA_BASE_URL + 'plants.csv', name: 'plants', title: 'All plants (CSV)', mimeType: 'text/csv' },
     { uri: env.DATA_BASE_URL + 'llms.txt', name: 'llms', title: 'Guide for AI agents', mimeType: 'text/plain' },
+    { uri: env.DATA_BASE_URL + 'glossary.csv', name: 'glossary', title: 'Japanese–English glossary of specialist terms', mimeType: 'text/csv' },
   ];
 }
 

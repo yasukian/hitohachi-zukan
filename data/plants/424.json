@@ -1,28 +1,40 @@
 {
  "id": 424,
  "name": "サギソウ",
+ "name_en": "Egret orchid (Pecteilis radiata, sagisō)",
  "category": "山野草・球根",
+ "category_en": "Wild plants and bulbs",
  "kind": "和ラン",
+ "kind_en": "Japanese orchids",
  "acquired": "2026-05-30",
  "location": "庭の盆栽棚",
+ "location_en": "Bonsai bench in the garden",
  "pot": "2.5号の鉢",
+ "pot_en": "Pot size 2.5",
  "substrate": "山野草用土",
+ "substrate_en": "Wild-plant substrate",
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
   "text": "和ランのひと鉢。2026年5月に迎え、196日が経つ。これまでに20件の世話と観察を記録した。",
+  "text_en": "A Japanese orchid in a pot. Acquired in May 2026; 196 days since. 20 care and observation records so far.",
   "trivia": [
    "山野草は、野山に咲く姿をそのまま小さな鉢に写して楽しむ園芸である。"
+  ],
+  "trivia_en": [
+   "Wild-plant growing (sanyasō) recreates, in a small pot, the way a plant grows in the fields and hills."
   ]
  },
  "current_status": {
   "origin": "observed",
   "date": "2026-06-29",
-  "text": "7輪中1輪開花"
+  "text": "7輪中1輪開花",
+  "text_en": "1 of 7 flowers opened"
  },
  "flowering": {
   "origin": "observed",
   "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "about_en": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered.",
   "bloom_recorded": true,
   "current_state_last_45_days": {
    "state": "no_recent_flower_note"
@@ -31,7 +43,8 @@
    {
     "date": "2026-06-29",
     "detected": "blooming",
-    "note": "7輪中1輪開花"
+    "note": "7輪中1輪開花",
+    "note_en": "1 of 7 flowers opened"
    }
   ]
  },
@@ -39,26 +52,34 @@
   "origin": "observed",
   "license_of_notes": "CC-BY-SA-4.0",
   "note": "農薬・資材の名前が出てくる記録は、栽培者が使った事実の記録で、使い方を勧めるものではない。使うときは製品のラベルの適用と使用方法に従うこと。 Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "note_en": "Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
   "events": [
    {
     "date": "2026-05-30",
     "type": "迎え入れ",
+    "type_en": "Acquisition",
     "note": ""
    },
    {
     "date": "2026-05-31",
     "type": "植替え",
-    "note": "山野草用土　鉢底は鉢底用土　山野草鉢2.5号　ガーデンタワーS　根剪定なし　根洗あり"
+    "type_en": "Repotting",
+    "note": "山野草用土　鉢底は鉢底用土　山野草鉢2.5号　ガーデンタワーS　根剪定なし　根洗あり",
+    "note_en": "Wild-plant substrate; pot bottom: bottom-layer substrate; wild-plant pot size 2.5; Garden Tower S; no root pruning; roots washed"
    },
    {
     "date": "2026-06-29",
     "type": "観察",
-    "note": "7輪中1輪開花"
+    "type_en": "Observation",
+    "note": "7輪中1輪開花",
+    "note_en": "1 of 7 flowers opened"
    },
    {
     "date": "2026-07-02",
     "type": "展示",
-    "note": "展示先での展示のため移動・展示（7/7まで）"
+    "type_en": "Display",
+    "note": "展示先での展示のため移動・展示（7/7まで）",
+    "note_en": "Moved to and displayed at the display site (until 7/7)"
    }
   ]
  },
@@ -248,6 +269,7 @@
    }
   ],
   "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
+  "note_en": "basis: individual = watering recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\") expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "count_30d": 17,
   "mean_interval_days_30d": 1.6,
   "last": "2026-12-09"
@@ -262,6 +284,7 @@
      "n": 1,
      "r": 1,
      "t": "OATハウスA処方 0.4倍濃度",
+     "t_en": "OAT House A formula, 0.4× strength",
      "ec": [
       1184,
       1184
@@ -281,6 +304,7 @@
  "light": {
   "origin": "derived",
   "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "method_en": "Daily light integral (DLI) estimated per location from measurements with the DANOPLUS light meter. Rank A/B/C indicates how firm the basis is",
   "unit": "mol/m2/day",
   "daily": [
    {
@@ -370,13 +394,27 @@
  "purchase": {
   "origin": "observed",
   "source": "店14",
-  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
+  "source_en": "Shop 14",
+  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined.",
+  "note_en": "Purchase source as a code (店01…, 'Shop 01…'); the mapping to real shops is not published. own_propagation = own propagation, gift = gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
  },
  "credit": {
   "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-12 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
   "author": "寧樹庵 (Yasukian)",
+  "author_en": "Yasukian (寧樹庵)",
   "license_numeric_data": "CC-BY-4.0",
   "license_text_and_photos": "CC-BY-SA-4.0",
-  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors."
+  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors.",
+  "disclaimer_en": "We take great care to keep the data accurate, but the records and computed values may contain errors."
+ },
+ "translation": {
+  "original_language": "ja",
+  "authoritative": "ja",
+  "fields": "Every Japanese text field k has an English translation in k_en (a list for lists). / 日本語の欄 k の英訳は k_en。",
+  "origin": "ai_translated",
+  "translator": "Claude (Anthropic), translated once and stored; reviewed terms are in the glossary",
+  "note": "English text is a machine translation of the grower's Japanese records and texts. The Japanese original is authoritative; when in doubt, read it. Numbers, dates and measured values are not translated and are identical. 英訳は AI による翻訳。原文（日本語）が正。数値・日付・実測値は訳していない。",
+  "glossary": "https://yasukian.github.io/hitohachi-zukan/glossary.json"
  }
 }

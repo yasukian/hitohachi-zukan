@@ -1,32 +1,48 @@
 {
  "id": 227,
  "name": "ラッパ水仙",
+ "name_en": "Trumpet daffodil",
  "category": "山野草・球根",
+ "category_en": "Wild plants and bulbs",
  "kind": "雑木",
+ "kind_en": "Deciduous trees (zōki)",
  "family": "ヒガンバナ科",
+ "family_en": "Amaryllidaceae",
  "genus": "スイセン属",
+ "genus_en": "Genus Narcissus",
  "origin_region": "地中海沿岸",
+ "origin_region_en": "Mediterranean coast",
  "acquired": "2025-12-06",
  "location": "2階ベランダの棚",
+ "location_en": "Shelf on the 2nd-floor balcony",
  "pot": "駄温鉢 7号",
+ "pot_en": "Earthenware (datō) pot size 7",
  "substrate": "花と野菜の培養土5＋焼赤玉ベスト蘭極小粒3（クレイベスト焼成赤玉土をふるって極小粒にしたもの）＋桐生砂極小粒1＋骨粉0.5（その場で調製、比率は写真からの目測、骨粉は約5%）",
+ "substrate_en": "Flower and vegetable potting mix 5 + fired akadama 'Best Ran' extra-fine 3 (Clay Best fired akadama sieved to extra-fine) + Kiryu sand extra-fine 1 + bone meal 0.5 (prepared on the spot; ratios estimated by eye from the photo; bone meal about 5%)",
  "description": {
   "origin": "ai_written",
   "license": "CC-BY-SA-4.0",
   "text": "雑木のひと鉢。2025年12月に迎え、371日が経つ。ふるさとは地中海沿岸。これまでに24件の世話と観察を記録した。",
+  "text_en": "A deciduous tree (zōki) in a pot. Acquired in December 2025; 371 days since. Native to Mediterranean coast. 24 care and observation records so far.",
   "trivia": [
    "学名ナルキッソスは、水面に映る自分に恋をしたギリシャ神話の美少年の名である。",
    "山野草は、野山に咲く姿をそのまま小さな鉢に写して楽しむ園芸である。"
+  ],
+  "trivia_en": [
+   "The genus name Narcissus is that of the beautiful youth of Greek myth who fell in love with his own reflection.",
+   "Wild-plant growing (sanyasō) recreates, in a small pot, the way a plant grows in the fields and hills."
   ]
  },
  "current_status": {
   "origin": "observed",
   "date": "2026-11-07",
-  "text": "昨シーズン（2025〜2026年）は開花しなかった　3/21の確認は葉のみで花の記録なし"
+  "text": "昨シーズン（2025〜2026年）は開花しなかった　3/21の確認は葉のみで花の記録なし",
+  "text_en": "Did not flower last season (2025–2026). The 3/21 check recorded only leaves, no flowers"
  },
  "flowering": {
   "origin": "observed",
   "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "about_en": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered.",
   "bloom_recorded": false,
   "current_state_last_45_days": {
    "state": "none_seen",
@@ -36,7 +52,8 @@
    {
     "date": "2026-11-07",
     "detected": "none_seen",
-    "note": "昨シーズン（2025〜2026年）は開花しなかった　3/21の確認は葉のみで花の記録なし"
+    "note": "昨シーズン（2025〜2026年）は開花しなかった　3/21の確認は葉のみで花の記録なし",
+    "note_en": "Did not flower last season (2025–2026). The 3/21 check recorded only leaves, no flowers"
    }
   ]
  },
@@ -44,41 +61,55 @@
   "origin": "observed",
   "license_of_notes": "CC-BY-SA-4.0",
   "note": "農薬・資材の名前が出てくる記録は、栽培者が使った事実の記録で、使い方を勧めるものではない。使うときは製品のラベルの適用と使用方法に従うこと。 Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "note_en": "Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
   "events": [
    {
     "date": "2025-12-06",
     "type": "迎え入れ",
+    "type_en": "Acquisition",
     "note": ""
    },
    {
     "date": "2025-12-07",
     "type": "植替え",
-    "note": "雑木用土　鉢底は鉢底用土　駄温鉢深3.5号　根剪定あり（弱）　根洗あり"
+    "type_en": "Repotting",
+    "note": "雑木用土　鉢底は鉢底用土　駄温鉢深3.5号　根剪定あり（弱）　根洗あり",
+    "note_en": "Deciduous-tree mix; pot bottom: bottom-layer substrate; earthenware (datō) pot, deep, size 3.5; root pruning (light); roots washed"
    },
    {
     "date": "2026-03-21",
     "type": "観察",
-    "note": "葉が茂る"
+    "type_en": "Observation",
+    "note": "葉が茂る",
+    "note_en": "Leaves growing thick"
    },
    {
     "date": "2026-07-11",
     "type": "鉢上げ",
-    "note": "4球"
+    "type_en": "Potting up",
+    "note": "4球",
+    "note_en": "4 bulbs"
    },
    {
     "date": "2026-11-07",
     "type": "観察",
-    "note": "乾燥保管中の球根4球（子球付きを含む）　外皮は茶色で締まり腐れは見えない　芽と根の動きはまだ見えない"
+    "type_en": "Observation",
+    "note": "乾燥保管中の球根4球（子球付きを含む）　外皮は茶色で締まり腐れは見えない　芽と根の動きはまだ見えない",
+    "note_en": "4 bulbs in dry storage (including ones with offsets). Outer skin brown and firm; no rot seen. No bud or root movement seen yet"
    },
    {
     "date": "2026-11-07",
     "type": "観察",
-    "note": "昨シーズン（2025〜2026年）は開花しなかった　3/21の確認は葉のみで花の記録なし"
+    "type_en": "Observation",
+    "note": "昨シーズン（2025〜2026年）は開花しなかった　3/21の確認は葉のみで花の記録なし",
+    "note_en": "Did not flower last season (2025–2026). The 3/21 check recorded only leaves, no flowers"
    },
    {
     "date": "2026-11-21",
     "type": "植替え",
-    "note": "駄温鉢7号に207　日本水仙（約8球）・221　スズラン水仙（1球）・227　ラッパ水仙（4球、子球付き）を寄せ植え　鉢底ネットと鉢底炭　鉢底は焼軽石中粒1＋ひゅうが土中粒2（ふるって微粉を除く）　用土は花と野菜の培養土5＋焼赤玉ベスト蘭極小粒3（クレイベスト焼成赤玉土をふるって極小粒にしたもの）＋桐生砂極小粒1＋骨粉…"
+    "type_en": "Repotting",
+    "note": "駄温鉢7号に207　日本水仙（約8球）・221　スズラン水仙（1球）・227　ラッパ水仙（4球、子球付き）を寄せ植え　鉢底ネットと鉢底炭　鉢底は焼軽石中粒1＋ひゅうが土中粒2（ふるって微粉を除く）　用土は花と野菜の培養土5＋焼赤玉ベスト蘭極小粒3（クレイベスト焼成赤玉土をふるって極小粒にしたもの）＋桐生砂極小粒1＋骨粉…",
+    "note_en": "Group-planted in an earthenware (datō) pot size 7: 207 Japanese narcissus (about 8 bulbs), 221 Leucojum (1 bulb) and 227 trumpet daffodil (4 bulbs, with offsets). Pot-bottom net and pot-bottom charcoal. Bottom layer: fired pumice medium grain 1 + Hyuga pumice medium grain 2 (sieved to remove fines). Substrate: flower and vegetable potting mix 5 + fired akadama 'Best Ran' extra-fine 3 (Clay Best fired akadama sieved to extra-fine) + Kiryu sand extra-fine 1 + bone meal…"
    }
   ]
  },
@@ -278,6 +309,7 @@
    }
   ],
   "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
+  "note_en": "basis: individual = watering recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\") expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered.",
   "count_30d": 19,
   "mean_interval_days_30d": 1.6,
   "last": "2026-12-11"
@@ -292,6 +324,7 @@
      "n": 1,
      "r": 1,
      "t": "OATハウスA処方 0.4倍濃度",
+     "t_en": "OAT House A formula, 0.4× strength",
      "ec": [
       1184,
       1184
@@ -311,6 +344,7 @@
  "light": {
   "origin": "derived",
   "method": "照度計 DANOPLUS の実測から置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "method_en": "Daily light integral (DLI) estimated per location from measurements with the DANOPLUS light meter. Rank A/B/C indicates how firm the basis is",
   "unit": "mol/m2/day",
   "daily": [
    {
@@ -370,7 +404,9 @@
  "purchase": {
   "origin": "observed",
   "source": "店14",
-  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
+  "source_en": "Shop 14",
+  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined.",
+  "note_en": "Purchase source as a code (店01…, 'Shop 01…'); the mapping to real shops is not published. own_propagation = own propagation, gift = gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
  },
  "photos": [
   {
@@ -592,11 +628,24 @@
   }
  ],
  "photos_note": "写真の背景のグレーシートは、ホワイトバランスを補正するための基準として意図的に写している。金属製の直尺（金尺）が写っている写真は、株の大きさの目安として置いたもの（写真の解像度によっては目盛りを読めないことがある）。写真は撮影情報（EXIF）を付けずに保存している。 The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
+ "photos_note_en": "The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
  "credit": {
   "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-12 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-12 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
   "author": "寧樹庵 (Yasukian)",
+  "author_en": "Yasukian (寧樹庵)",
   "license_numeric_data": "CC-BY-4.0",
   "license_text_and_photos": "CC-BY-SA-4.0",
-  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors."
+  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors.",
+  "disclaimer_en": "We take great care to keep the data accurate, but the records and computed values may contain errors."
+ },
+ "translation": {
+  "original_language": "ja",
+  "authoritative": "ja",
+  "fields": "Every Japanese text field k has an English translation in k_en (a list for lists). / 日本語の欄 k の英訳は k_en。",
+  "origin": "ai_translated",
+  "translator": "Claude (Anthropic), translated once and stored; reviewed terms are in the glossary",
+  "note": "English text is a machine translation of the grower's Japanese records and texts. The Japanese original is authoritative; when in doubt, read it. Numbers, dates and measured values are not translated and are identical. 英訳は AI による翻訳。原文（日本語）が正。数値・日付・実測値は訳していない。",
+  "glossary": "https://yasukian.github.io/hitohachi-zukan/glossary.json"
  }
 }
