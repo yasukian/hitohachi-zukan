@@ -1,0 +1,138 @@
+{
+ "id": 104,
+ "status": "ended",
+ "name": "コケモモ",
+ "name_en": "Kokemomo (lingonberry)",
+ "kind": "雑木・花もの",
+ "kind_en": "Deciduous and flowering trees (zōki)",
+ "acquired": "2025-09-13",
+ "ended_on": "2026-11-25",
+ "substrate": "コケモモ用土",
+ "substrate_en": "Lingonberry substrate",
+ "summary": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "春は変わりなかったが、秋に枯れたと記録した。",
+  "text_en": "Nothing changed in spring, but its death was recorded in autumn."
+ },
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "2025年9月に迎え、2026年11月25日に登録を外した。春は変わりなかったが、秋に枯れたと記録した。",
+  "text_en": "Acquired in September 2025; removed from the register on 2026-11-25. Nothing changed in spring, but its death was recorded in autumn."
+ },
+ "end_group": "no_record_before_death",
+ "end_group_note": "damage_recorded＝傷んだ所が記録にある、grower_view_recorded＝育て主の見立てがある、declined_cause_unknown＝弱る様子はあるが原因は分からない、never_sprouted＝一度も芽が出なかった、no_record_before_death＝枯れるまでの様子が記録にない",
+ "end_group_note_en": "damage_recorded = damage is recorded; grower_view_recorded = the grower's view is recorded; declined_cause_unknown = signs of decline but the cause is unknown; never_sprouted = never sprouted; no_record_before_death = nothing recorded about its condition before it died",
+ "lessons": {
+  "origin": "ai_written",
+  "about": "記録と育て主の話をもとに Claude がまとめた。facts＝記録と観察で言えること、guess＝育て主の推察（確かめた事実ではない）、unknown＝未確認のこと、did＝したこと・これからすること。原因が記録にないときは「分からない」とし、Claude の推測は足していない。",
+  "about_en": "Compiled by Claude from the records and what the grower said. facts = what the records and observations show; guess = the grower's suspicion (not a confirmed fact); unknown = what has not been confirmed; did = what was done and what will be done. Where the cause is not in the records it says \"unknown\"; Claude has added no guesses of its own.",
+  "as_of": "2026-11-25",
+  "facts": [
+   "2025年9月21日、根を中くらいに切り、洗って植え替えた。",
+   "2026年3月21日と4月6日は変わりなかった。3月29日に室内から屋外の棚へ移した。",
+   "11月25日、枯れたことを記録した。"
+  ],
+  "facts_en": [
+   "On 2025-09-21 the roots were cut moderately, washed and repotted.",
+   "No change on 2026-03-21 and 4/6. Moved from indoors to an outdoor shelf on 3/29.",
+   "On 11/25 its death was recorded."
+  ],
+  "unknown": [
+   "いつ枯れたのか、原因は何かは分からない。4月6日のあと、この鉢の観察はない。台帳には「暑さに弱い」とあるが、暑さで弱ったかどうかは確かめていない。"
+  ],
+  "unknown_en": [
+   "When it died and why are unknown. There are no observations of this pot after 4/6. The register says \"weak in heat\", but whether heat weakened it has not been checked."
+  ]
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "note": "農薬・資材の名前が出てくる記録は、栽培者が使った事実の記録で、使い方を勧めるものではない。使うときは製品のラベルの適用と使用方法に従うこと。 Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "note_en": "Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "events": [
+   {
+    "date": "2025-09-13",
+    "type": "迎え入れ",
+    "type_en": "Acquisition",
+    "note": ""
+   },
+   {
+    "date": "2025-09-16",
+    "type": "剪定",
+    "type_en": "Pruning",
+    "note": "枯葉と枯れ枝の除去",
+    "note_en": "Dead leaves and dead branches removed"
+   },
+   {
+    "date": "2025-09-21",
+    "type": "植替え",
+    "type_en": "Repotting",
+    "note": "コケモモ用土　化粧鉢白3号　根剪定（中）　根洗あり",
+    "note_en": "Lingonberry substrate; white decorative pot no.3; root pruning (moderate); roots washed"
+   },
+   {
+    "date": "2025-10-20",
+    "type": "剪定",
+    "type_en": "Pruning",
+    "note": "枯葉の除去",
+    "note_en": "Dead leaves removed"
+   },
+   {
+    "date": "2026-03-21",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "変化無し",
+    "note_en": "No change"
+   },
+   {
+    "date": "2026-03-29",
+    "type": "移動",
+    "type_en": "Moved",
+    "note": "室内から屋外棚へ",
+    "note_en": "From indoors to an outdoor shelf"
+   },
+   {
+    "date": "2026-04-06",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "常緑　変化無し",
+    "note_en": "Evergreen; no change"
+   },
+   {
+    "date": "2026-11-25",
+    "type": "登録を外した",
+    "type_en": "Removed from the register",
+    "note": "枯死",
+    "note_en": "Dead"
+   }
+  ]
+ },
+ "purchase": {
+  "origin": "observed",
+  "source": "店14",
+  "source_en": "Shop 14",
+  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined.",
+  "note_en": "Purchase source as a code (店01…, 'Shop 01…'); the mapping to real shops is not published. own_propagation = own propagation, gift = gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
+ },
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-28 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-28 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
+  "author": "寧樹庵 (Yasukian)",
+  "author_en": "Yasukian (寧樹庵)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0",
+  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors.",
+  "disclaimer_en": "We take great care to keep the data accurate, but the records and computed values may contain errors."
+ },
+ "translation": {
+  "original_language": "ja",
+  "authoritative": "ja",
+  "fields": "Every Japanese text field k has an English translation in k_en (a list for lists). / 日本語の欄 k の英訳は k_en。",
+  "origin": "ai_translated",
+  "translator": "Claude (Anthropic), translated once and stored; reviewed terms are in the glossary",
+  "note": "English text is a machine translation of the grower's Japanese records and texts. The Japanese original is authoritative; when in doubt, read it. Numbers, dates and measured values are not translated and are identical. 英訳は AI による翻訳。原文（日本語）が正。数値・日付・実測値は訳していない。",
+  "glossary": "https://yasukian.github.io/hitohachi-zukan/glossary.json"
+ }
+}

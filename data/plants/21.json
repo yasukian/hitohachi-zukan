@@ -1,0 +1,154 @@
+{
+ "id": 21,
+ "status": "ended",
+ "name": "深山カイドウ",
+ "name_en": "Miyama-kaidō (Malus)",
+ "kind": "雑木・花もの",
+ "kind_en": "Deciduous and flowering trees (zōki)",
+ "acquired": "2025-06-17",
+ "ended_on": "2025-10-29",
+ "substrate": "雑木用土",
+ "substrate_en": "Deciduous-tree mix",
+ "summary": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "新芽が枯れ、葉が乾いた。植え替えたが戻らなかった。",
+  "text_en": "The new shoots died and the leaves dried. It was repotted but did not recover."
+ },
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "2025年6月に迎え、2025年10月29日に登録を外した。新芽が枯れ、葉が乾いた。植え替えたが戻らなかった。",
+  "text_en": "Acquired in June 2025; removed from the register on 2025-10-29. The new shoots died and the leaves dried. It was repotted but did not recover."
+ },
+ "end_group": "declined_cause_unknown",
+ "end_group_note": "damage_recorded＝傷んだ所が記録にある、grower_view_recorded＝育て主の見立てがある、declined_cause_unknown＝弱る様子はあるが原因は分からない、never_sprouted＝一度も芽が出なかった、no_record_before_death＝枯れるまでの様子が記録にない",
+ "end_group_note_en": "damage_recorded = damage is recorded; grower_view_recorded = the grower's view is recorded; declined_cause_unknown = signs of decline but the cause is unknown; never_sprouted = never sprouted; no_record_before_death = nothing recorded about its condition before it died",
+ "lessons": {
+  "origin": "ai_written",
+  "about": "記録と育て主の話をもとに Claude がまとめた。facts＝記録と観察で言えること、guess＝育て主の推察（確かめた事実ではない）、unknown＝未確認のこと、did＝したこと・これからすること。原因が記録にないときは「分からない」とし、Claude の推測は足していない。",
+  "about_en": "Compiled by Claude from the records and what the grower said. facts = what the records and observations show; guess = the grower's suspicion (not a confirmed fact); unknown = what has not been confirmed; did = what was done and what will be done. Where the cause is not in the records it says \"unknown\"; Claude has added no guesses of its own.",
+  "as_of": "2025-10-29",
+  "facts": [
+   "2025年7月に新芽と花芽が出て、8月26日には葉の一部が黄色くなっていた。",
+   "9月22日、新芽はほとんど枯れ、葉は全体にかさかさで、「水が吸えていない」と記録した。枝についた貝を取り、肥料を減らした。",
+   "9月24日、根は切らずに洗って植え替えた。",
+   "10月29日、完全に枯れたことを確かめた。"
+  ],
+  "facts_en": [
+   "New shoots and flower buds appeared in July 2025; by 8/26 some leaves had turned yellow.",
+   "On 9/22 the new shoots were almost dead and the leaves were dry all over; \"it cannot take up water\" was recorded. Snails on the branches were removed and fertiliser reduced.",
+   "On 9/24 it was washed and repotted without cutting the roots.",
+   "On 10/29 it was confirmed to be completely dead."
+  ],
+  "unknown": [
+   "水を吸えなくなった原因は記録にない。"
+  ],
+  "unknown_en": [
+   "Why it could no longer take up water is not in the records."
+  ]
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "note": "農薬・資材の名前が出てくる記録は、栽培者が使った事実の記録で、使い方を勧めるものではない。使うときは製品のラベルの適用と使用方法に従うこと。 Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "note_en": "Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "events": [
+   {
+    "date": "2025-06-17",
+    "type": "迎え入れ",
+    "type_en": "Acquisition",
+    "note": ""
+   },
+   {
+    "date": "2025-07-18",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "芽吹き確認",
+    "note_en": "Sprouting confirmed"
+   },
+   {
+    "date": "2025-07-24",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "新芽がふく",
+    "note_en": "New shoots sprouting"
+   },
+   {
+    "date": "2025-07-28",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "花芽確認",
+    "note_en": "Flower bud seen"
+   },
+   {
+    "date": "2025-08-26",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "葉の一部が黄色になる、花芽（開花後）を数カ所確認",
+    "note_en": "Some leaves turn yellow; flower buds (after flowering) seen in several places"
+   },
+   {
+    "date": "2025-09-12",
+    "type": "剪定",
+    "type_en": "Pruning",
+    "note": "徒長枝を2～4葉残しで剪定",
+    "note_en": "Leggy branches pruned, leaving 2–4 leaves"
+   },
+   {
+    "date": "2025-09-22",
+    "type": "剪定",
+    "type_en": "Pruning",
+    "note": "枯れ枝や枯葉を剪定。",
+    "note_en": "Dead branches and leaves pruned."
+   },
+   {
+    "date": "2025-09-22",
+    "type": "駆除",
+    "type_en": "Removed (pests)",
+    "note": "枝にいる貝を駆除、産卵跡のような毛を除去",
+    "note_en": "Snails on the branches removed; hair-like material that looked like egg-laying traces removed"
+   },
+   {
+    "date": "2025-09-24",
+    "type": "植替え",
+    "type_en": "Repotting",
+    "note": "雑木用土　鉢底は鉢底用土　駄温鉢深4号　根剪定なし　根洗あり",
+    "note_en": "Deciduous-tree mix; pot bottom: bottom-layer substrate; earthenware (datō) pot, deep, size 4; no root pruning; roots washed"
+   },
+   {
+    "date": "2025-10-29",
+    "type": "登録を外した",
+    "type_en": "Removed from the register",
+    "note": "完全な枯死を確認",
+    "note_en": "Confirmed completely dead"
+   }
+  ]
+ },
+ "purchase": {
+  "origin": "observed",
+  "source": "店06",
+  "source_en": "Shop 06",
+  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined.",
+  "note_en": "Purchase source as a code (店01…, 'Shop 01…'); the mapping to real shops is not published. own_propagation = own propagation, gift = gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
+ },
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-28 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-28 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
+  "author": "寧樹庵 (Yasukian)",
+  "author_en": "Yasukian (寧樹庵)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0",
+  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors.",
+  "disclaimer_en": "We take great care to keep the data accurate, but the records and computed values may contain errors."
+ },
+ "translation": {
+  "original_language": "ja",
+  "authoritative": "ja",
+  "fields": "Every Japanese text field k has an English translation in k_en (a list for lists). / 日本語の欄 k の英訳は k_en。",
+  "origin": "ai_translated",
+  "translator": "Claude (Anthropic), translated once and stored; reviewed terms are in the glossary",
+  "note": "English text is a machine translation of the grower's Japanese records and texts. The Japanese original is authoritative; when in doubt, read it. Numbers, dates and measured values are not translated and are identical. 英訳は AI による翻訳。原文（日本語）が正。数値・日付・実測値は訳していない。",
+  "glossary": "https://yasukian.github.io/hitohachi-zukan/glossary.json"
+ }
+}

@@ -1,0 +1,12 @@
+{
+  "title": "ひと鉢図鑑 Hitohachi Zukan — real-world orchid & bonsai growing records",
+  "upload_type": "dataset",
+  "creators": [{"name": "寧樹庵 (Yasukian)"}],
+  "description": "<p>東京の個人宅で育てているラン・盆栽 約500鉢の実測・実記録データ（AIの自動生成ではありません）。Real-world, grower-recorded and instrument-measured data (not AI-generated) on ~500 potted orchids and bonsai in Tokyo, Japan: care history, watering, fertilizer, flowering, temperature/humidity, DLI and photos. Every value carries an origin (measured / observed / derived / ai_written).</p><p>License: numeric data CC BY 4.0; texts and photos CC BY-SA 4.0; code MIT. Web: https://yasukian.github.io/hitohachi-zukan/ · MCP server: io.github.yasukian/hitohachi-zukan</p>",
+  "license": "cc-by-4.0",
+  "language": "jpn",
+  "keywords": ["orchid", "bonsai", "horticulture", "cyber-physical system", "watering", "DLI", "time series", "real-world measurement"],
+  "related_identifiers": [
+    {"identifier": "https://yasukian.github.io/hitohachi-zukan/", "relation": "isSupplementTo", "scheme": "url"}
+  ]
+}

@@ -1,0 +1,132 @@
+{
+ "id": 456,
+ "status": "ended",
+ "name": "Macodes s.p.",
+ "kind": "洋ラン",
+ "kind_en": "Tropical orchids",
+ "acquired": "2026-08-02",
+ "ended_on": "2026-12-03",
+ "summary": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "茎が腐って折れ、挿し木にしたが育たなかった。",
+  "text_en": "The stem rotted and broke; it was made into a cutting but did not grow."
+ },
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "2026年8月に迎え、2026年12月3日に登録を外した。茎が腐って折れ、挿し木にしたが育たなかった。",
+  "text_en": "Acquired in August 2026; removed from the register on 2026-12-03. The stem rotted and broke; it was made into a cutting but did not grow."
+ },
+ "end_group": "damage_recorded",
+ "end_group_note": "damage_recorded＝傷んだ所が記録にある、grower_view_recorded＝育て主の見立てがある、declined_cause_unknown＝弱る様子はあるが原因は分からない、never_sprouted＝一度も芽が出なかった、no_record_before_death＝枯れるまでの様子が記録にない",
+ "end_group_note_en": "damage_recorded = damage is recorded; grower_view_recorded = the grower's view is recorded; declined_cause_unknown = signs of decline but the cause is unknown; never_sprouted = never sprouted; no_record_before_death = nothing recorded about its condition before it died",
+ "lessons": {
+  "origin": "ai_written",
+  "about": "記録と育て主の話をもとに Claude がまとめた。facts＝記録と観察で言えること、guess＝育て主の推察（確かめた事実ではない）、unknown＝未確認のこと、did＝したこと・これからすること。原因が記録にないときは「分からない」とし、Claude の推測は足していない。",
+  "about_en": "Compiled by Claude from the records and what the grower said. facts = what the records and observations show; guess = the grower's suspicion (not a confirmed fact); unknown = what has not been confirmed; did = what was done and what will be done. Where the cause is not in the records it says \"unknown\"; Claude has added no guesses of its own.",
+  "as_of": "2026-12-03",
+  "facts": [
+   "2026年10月10日、茎が腐って折れていた。腐った部分を除いて挿し木にした。",
+   "そのあとの水やりの記録は、10月が挿し木の前も含めて23回、11月が19回（霧吹きを除く）。",
+   "11月7日に測った光の強さは PPFD 46.6（水平に測定）。",
+   "12月1日にはほとんど枯れ、12月3日には水苔が黒く変わり、乾いた葉の残りだけになっていた。"
+  ],
+  "facts_en": [
+   "On 2026-10-10 the stem had rotted and broken. The rotted part was removed and the rest made into a cutting.",
+   "Watering records after that: 23 in October including before the cutting, 19 in November (excluding misting).",
+   "Light intensity measured on 11/7: PPFD 46.6 (measured horizontally).",
+   "By 12/1 it was almost dead; by 12/3 the sphagnum had turned black and only the remains of dry leaves were left."
+  ],
+  "unknown": [
+   "最初に茎が腐った原因も、挿し木が育たなかった原因も分からない。"
+  ],
+  "unknown_en": [
+   "Neither why the stem first rotted nor why the cutting did not grow is known."
+  ]
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "note": "農薬・資材の名前が出てくる記録は、栽培者が使った事実の記録で、使い方を勧めるものではない。使うときは製品のラベルの適用と使用方法に従うこと。 Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "note_en": "Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "events": [
+   {
+    "date": "2026-08-02",
+    "type": "迎え入れ",
+    "type_en": "Acquisition",
+    "note": ""
+   },
+   {
+    "date": "2026-10-10",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "茎が腐って折れていた",
+    "note_en": "The stem had rotted and broken"
+   },
+   {
+    "date": "2026-10-10",
+    "type": "剪定",
+    "type_en": "Pruning",
+    "note": "腐った部分を除去して挿し木",
+    "note_en": "Rotten part removed and made into a cutting"
+   },
+   {
+    "date": "2026-12-01",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "ほぼ枯死している",
+    "note_en": "Almost dead"
+   },
+   {
+    "date": "2026-12-03",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "水苔は黒く変質　乾いた淡褐色の葉の残骸のみで、緑の部分は見えない　生きた茎・根は確認できず（枯死とみられる）",
+    "note_en": "Sphagnum turned black. Only dry, pale brown leaf remains, no green parts visible. No living stems or roots seen (apparently dead)"
+   },
+   {
+    "date": "2026-12-03",
+    "type": "登録を外した",
+    "type_en": "Removed from the register",
+    "note": "茎が溶けてなくなっていた。完全に枯死",
+    "note_en": "The stem had melted away. Completely dead"
+   }
+  ]
+ },
+ "purchase": {
+  "origin": "observed",
+  "source": "店33",
+  "source_en": "Shop 33",
+  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined.",
+  "note_en": "Purchase source as a code (店01…, 'Shop 01…'); the mapping to real shops is not published. own_propagation = own propagation, gift = gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
+ },
+ "photos": [
+  {
+   "path": "photos/456/20261203-01.jpg",
+   "taken_on": "2026-12-03",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": true
+  }
+ ],
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-28 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-28 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
+  "author": "寧樹庵 (Yasukian)",
+  "author_en": "Yasukian (寧樹庵)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0",
+  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors.",
+  "disclaimer_en": "We take great care to keep the data accurate, but the records and computed values may contain errors."
+ },
+ "translation": {
+  "original_language": "ja",
+  "authoritative": "ja",
+  "fields": "Every Japanese text field k has an English translation in k_en (a list for lists). / 日本語の欄 k の英訳は k_en。",
+  "origin": "ai_translated",
+  "translator": "Claude (Anthropic), translated once and stored; reviewed terms are in the glossary",
+  "note": "English text is a machine translation of the grower's Japanese records and texts. The Japanese original is authoritative; when in doubt, read it. Numbers, dates and measured values are not translated and are identical. 英訳は AI による翻訳。原文（日本語）が正。数値・日付・実測値は訳していない。",
+  "glossary": "https://yasukian.github.io/hitohachi-zukan/glossary.json"
+ }
+}

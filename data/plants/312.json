@@ -1,0 +1,108 @@
+{
+ "id": 312,
+ "status": "ended",
+ "name": "木萩",
+ "name_en": "Kihagi (Lespedeza buergeri)",
+ "kind": "雑木・花もの",
+ "kind_en": "Deciduous and flowering trees (zōki)",
+ "acquired": "2026-03-08",
+ "ended_on": "2026-07-11",
+ "summary": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "迎えてから一度も芽を吹かなかった。",
+  "text_en": "It never sprouted after it was acquired."
+ },
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "2026年3月に迎え、2026年7月11日に登録を外した。迎えてから一度も芽を吹かなかった。",
+  "text_en": "Acquired in March 2026; removed from the register on 2026-07-11. It never sprouted after it was acquired."
+ },
+ "end_group": "never_sprouted",
+ "end_group_note": "damage_recorded＝傷んだ所が記録にある、grower_view_recorded＝育て主の見立てがある、declined_cause_unknown＝弱る様子はあるが原因は分からない、never_sprouted＝一度も芽が出なかった、no_record_before_death＝枯れるまでの様子が記録にない",
+ "end_group_note_en": "damage_recorded = damage is recorded; grower_view_recorded = the grower's view is recorded; declined_cause_unknown = signs of decline but the cause is unknown; never_sprouted = never sprouted; no_record_before_death = nothing recorded about its condition before it died",
+ "lessons": {
+  "origin": "ai_written",
+  "about": "記録と育て主の話をもとに Claude がまとめた。facts＝記録と観察で言えること、guess＝育て主の推察（確かめた事実ではない）、unknown＝未確認のこと、did＝したこと・これからすること。原因が記録にないときは「分からない」とし、Claude の推測は足していない。",
+  "about_en": "Compiled by Claude from the records and what the grower said. facts = what the records and observations show; guess = the grower's suspicion (not a confirmed fact); unknown = what has not been confirmed; did = what was done and what will be done. Where the cause is not in the records it says \"unknown\"; Claude has added no guesses of its own.",
+  "as_of": "2026-07-11",
+  "facts": [
+   "2026年3月8日に迎えた。3月21日、芽の動きはなかった。",
+   "5月8日、枝が緑に見えたので、念のため様子を見ることにした。",
+   "7月11日、芽を吹かないまま登録を外した。"
+  ],
+  "facts_en": [
+   "Acquired on 2026-03-08. On 3/21 there was no bud movement.",
+   "On 5/8 the branches looked green, so just in case it was decided to watch it.",
+   "On 7/11 it was removed from the register without ever having sprouted."
+  ],
+  "unknown": [
+   "芽を吹かなかった原因は分からない。迎えたときの株の状態も記録していない。"
+  ],
+  "unknown_en": [
+   "Why it did not sprout is unknown. The plant's condition at acquisition was not recorded either."
+  ]
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "note": "農薬・資材の名前が出てくる記録は、栽培者が使った事実の記録で、使い方を勧めるものではない。使うときは製品のラベルの適用と使用方法に従うこと。 Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "note_en": "Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "events": [
+   {
+    "date": "2026-03-08",
+    "type": "迎え入れ",
+    "type_en": "Acquisition",
+    "note": ""
+   },
+   {
+    "date": "2026-03-21",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "芽動き無し",
+    "note_en": "No bud movement"
+   },
+   {
+    "date": "2026-05-08",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "購入後一度も発芽などせず。解除前確認で枝が緑色っぽい感じだったので、念のため様子を見ることに。",
+    "note_en": "Never sprouted or anything since purchase. At the check before removal, the branches looked greenish, so just in case it was decided to watch it."
+   },
+   {
+    "date": "2026-07-11",
+    "type": "登録を外した",
+    "type_en": "Removed from the register",
+    "note": "購入後一度も芽を吹かなかった",
+    "note_en": "Never sprouted since purchase"
+   }
+  ]
+ },
+ "purchase": {
+  "origin": "observed",
+  "source": "店49",
+  "source_en": "Shop 49",
+  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined.",
+  "note_en": "Purchase source as a code (店01…, 'Shop 01…'); the mapping to real shops is not published. own_propagation = own propagation, gift = gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
+ },
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-28 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-28 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
+  "author": "寧樹庵 (Yasukian)",
+  "author_en": "Yasukian (寧樹庵)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0",
+  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors.",
+  "disclaimer_en": "We take great care to keep the data accurate, but the records and computed values may contain errors."
+ },
+ "translation": {
+  "original_language": "ja",
+  "authoritative": "ja",
+  "fields": "Every Japanese text field k has an English translation in k_en (a list for lists). / 日本語の欄 k の英訳は k_en。",
+  "origin": "ai_translated",
+  "translator": "Claude (Anthropic), translated once and stored; reviewed terms are in the glossary",
+  "note": "English text is a machine translation of the grower's Japanese records and texts. The Japanese original is authoritative; when in doubt, read it. Numbers, dates and measured values are not translated and are identical. 英訳は AI による翻訳。原文（日本語）が正。数値・日付・実測値は訳していない。",
+  "glossary": "https://yasukian.github.io/hitohachi-zukan/glossary.json"
+ }
+}

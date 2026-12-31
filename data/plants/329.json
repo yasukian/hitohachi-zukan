@@ -1,0 +1,146 @@
+{
+ "id": 329,
+ "status": "ended",
+ "name": "Pinguicula kondoi",
+ "kind": "食虫植物",
+ "kind_en": "Carnivorous plants",
+ "acquired": "2026-03-28",
+ "ended_on": "2026-08-12",
+ "substrate": "雑木用土＋山苔（パイプライン）",
+ "substrate_en": "Deciduous-tree mix + mountain moss (pipeline)",
+ "summary": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "親株が枯れ、残った子株も夏に枯れた。",
+  "text_en": "The parent plant died, and the remaining offset also died in summer."
+ },
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "2026年3月に迎え、2026年8月12日に登録を外した。親株が枯れ、残った子株も夏に枯れた。",
+  "text_en": "Acquired in March 2026; removed from the register on 2026-08-12. The parent plant died, and the remaining offset also died in summer."
+ },
+ "end_group": "declined_cause_unknown",
+ "end_group_note": "damage_recorded＝傷んだ所が記録にある、grower_view_recorded＝育て主の見立てがある、declined_cause_unknown＝弱る様子はあるが原因は分からない、never_sprouted＝一度も芽が出なかった、no_record_before_death＝枯れるまでの様子が記録にない",
+ "end_group_note_en": "damage_recorded = damage is recorded; grower_view_recorded = the grower's view is recorded; declined_cause_unknown = signs of decline but the cause is unknown; never_sprouted = never sprouted; no_record_before_death = nothing recorded about its condition before it died",
+ "lessons": {
+  "origin": "ai_written",
+  "about": "記録と育て主の話をもとに Claude がまとめた。facts＝記録と観察で言えること、guess＝育て主の推察（確かめた事実ではない）、unknown＝未確認のこと、did＝したこと・これからすること。原因が記録にないときは「分からない」とし、Claude の推測は足していない。",
+  "about_en": "Compiled by Claude from the records and what the grower said. facts = what the records and observations show; guess = the grower's suspicion (not a confirmed fact); unknown = what has not been confirmed; did = what was done and what will be done. Where the cause is not in the records it says \"unknown\"; Claude has added no guesses of its own.",
+  "as_of": "2026-08-12",
+  "facts": [
+   "2026年4月12日、花が2輪咲いていた。",
+   "6月12日、枯れた親株を取り除き、子株を鉢の中央へ移した。",
+   "6月29日、もう1株も枯れ、小さな1株だけになった。7月9日に植え替えた。",
+   "7月31日にはほとんど枯れ、8月12日に枯れたことを記録した。"
+  ],
+  "facts_en": [
+   "On 2026-04-12 two flowers were open.",
+   "On 6/12 the dead parent plant was removed and the offset moved to the centre of the pot.",
+   "On 6/29 another plant died, leaving only one small plant. Repotted on 7/9.",
+   "By 7/31 it was almost dead; its death was recorded on 8/12."
+  ],
+  "unknown": [
+   "親株と子株が枯れた原因は記録にない。"
+  ],
+  "unknown_en": [
+   "Why the parent plant and offset died is not in the records."
+  ]
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "note": "農薬・資材の名前が出てくる記録は、栽培者が使った事実の記録で、使い方を勧めるものではない。使うときは製品のラベルの適用と使用方法に従うこと。 Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "note_en": "Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "events": [
+   {
+    "date": "2026-03-28",
+    "type": "迎え入れ",
+    "type_en": "Acquisition",
+    "note": ""
+   },
+   {
+    "date": "2026-04-03",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "花芽発芽",
+    "note_en": "Flower buds sprouting"
+   },
+   {
+    "date": "2026-04-12",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "2輪開花中",
+    "note_en": "2 flowers open"
+   },
+   {
+    "date": "2026-06-12",
+    "type": "剪定",
+    "type_en": "Pruning",
+    "note": "枯れた親株を除去　子株を中央へ移動",
+    "note_en": "Dead parent plant removed; offset moved to the centre"
+   },
+   {
+    "date": "2026-06-29",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "1株枯れて、小さい1株のみとなる",
+    "note_en": "One plant died; only one small plant remains"
+   },
+   {
+    "date": "2026-07-01",
+    "type": "手当て",
+    "type_en": "Treatment",
+    "note": "給水トレイの掃除・スーパーミリオンAの追加　枯葉や雑草の除去",
+    "note_en": "Water tray cleaned, Super Million A added; dead leaves and weeds removed"
+   },
+   {
+    "date": "2026-07-09",
+    "type": "植替え",
+    "type_en": "Repotting",
+    "note": "雑木用土＋山苔（パイプライン）　鉢底は鉢底用土　プレステラ90　根剪定なし　根洗なし",
+    "note_en": "Deciduous-tree mix + mountain moss (pipeline); pot bottom: bottom-layer substrate; Prestera 90; no root pruning; roots not washed"
+   },
+   {
+    "date": "2026-07-31",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "ほぼ枯れた",
+    "note_en": "Almost dead"
+   },
+   {
+    "date": "2026-08-12",
+    "type": "登録を外した",
+    "type_en": "Removed from the register",
+    "note": "枯死",
+    "note_en": "Dead"
+   }
+  ]
+ },
+ "purchase": {
+  "origin": "observed",
+  "source": "店14",
+  "source_en": "Shop 14",
+  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined.",
+  "note_en": "Purchase source as a code (店01…, 'Shop 01…'); the mapping to real shops is not published. own_propagation = own propagation, gift = gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
+ },
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-28 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-28 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
+  "author": "寧樹庵 (Yasukian)",
+  "author_en": "Yasukian (寧樹庵)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0",
+  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors.",
+  "disclaimer_en": "We take great care to keep the data accurate, but the records and computed values may contain errors."
+ },
+ "translation": {
+  "original_language": "ja",
+  "authoritative": "ja",
+  "fields": "Every Japanese text field k has an English translation in k_en (a list for lists). / 日本語の欄 k の英訳は k_en。",
+  "origin": "ai_translated",
+  "translator": "Claude (Anthropic), translated once and stored; reviewed terms are in the glossary",
+  "note": "English text is a machine translation of the grower's Japanese records and texts. The Japanese original is authoritative; when in doubt, read it. Numbers, dates and measured values are not translated and are identical. 英訳は AI による翻訳。原文（日本語）が正。数値・日付・実測値は訳していない。",
+  "glossary": "https://yasukian.github.io/hitohachi-zukan/glossary.json"
+ }
+}

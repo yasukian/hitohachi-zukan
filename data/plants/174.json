@@ -1,0 +1,140 @@
+{
+ "id": 174,
+ "status": "ended",
+ "name": "五葉松　与一",
+ "name_en": "Five-needle pine 'Yoichi'",
+ "kind": "松柏",
+ "kind_en": "Conifers (shōhaku)",
+ "acquired": "2025-10-28",
+ "ended_on": "2026-03-21",
+ "substrate": "松柏用土",
+ "substrate_en": "Conifer substrate",
+ "summary": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "冬に葉の色が悪くなり、手当てをしたが枯れた。",
+  "text_en": "In winter the leaf colour worsened; it was treated but died."
+ },
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "2025年10月に迎え、2026年3月21日に登録を外した。冬に葉の色が悪くなり、手当てをしたが枯れた。",
+  "text_en": "Acquired in October 2025; removed from the register on 2026-03-21. In winter the leaf colour worsened; it was treated but died."
+ },
+ "end_group": "declined_cause_unknown",
+ "end_group_note": "damage_recorded＝傷んだ所が記録にある、grower_view_recorded＝育て主の見立てがある、declined_cause_unknown＝弱る様子はあるが原因は分からない、never_sprouted＝一度も芽が出なかった、no_record_before_death＝枯れるまでの様子が記録にない",
+ "end_group_note_en": "damage_recorded = damage is recorded; grower_view_recorded = the grower's view is recorded; declined_cause_unknown = signs of decline but the cause is unknown; never_sprouted = never sprouted; no_record_before_death = nothing recorded about its condition before it died",
+ "lessons": {
+  "origin": "ai_written",
+  "about": "記録と育て主の話をもとに Claude がまとめた。facts＝記録と観察で言えること、guess＝育て主の推察（確かめた事実ではない）、unknown＝未確認のこと、did＝したこと・これからすること。原因が記録にないときは「分からない」とし、Claude の推測は足していない。",
+  "about_en": "Compiled by Claude from the records and what the grower said. facts = what the records and observations show; guess = the grower's suspicion (not a confirmed fact); unknown = what has not been confirmed; did = what was done and what will be done. Where the cause is not in the records it says \"unknown\"; Claude has added no guesses of its own.",
+  "as_of": "2026-03-21",
+  "facts": [
+   "2025年11月3日、根を軽く切って植え替えた。",
+   "2026年1月23日、南側の葉が立ち枯れのような色になった。枝の切り口はまだ緑だった。支柱を立てて屋外の温室へ移し、カタツムリの仲間を取り除いた。",
+   "1月27日、活力剤とオキシドールを入れた28.3℃の水に、鉢ごとつけた。",
+   "3月21日、枯れたことを確かめた。"
+  ],
+  "facts_en": [
+   "On 2025-11-03 the roots were cut lightly and it was repotted.",
+   "On 2026-01-23 the leaves on the south side took on a colour like standing dieback. The cut ends of the branches were still green. It was staked and moved to the outdoor greenhouse, and snails/slugs were removed.",
+   "On 1/27 the whole pot was soaked in water at 28.3 °C with a plant tonic and hydrogen peroxide added.",
+   "On 3/21 it was confirmed dead."
+  ],
+  "unknown": [
+   "原因は記録にない。1月27日の手当てが効いたかどうかも分からない。"
+  ],
+  "unknown_en": [
+   "The cause is not in the records. Whether the treatment on 1/27 helped is also unknown."
+  ]
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "note": "農薬・資材の名前が出てくる記録は、栽培者が使った事実の記録で、使い方を勧めるものではない。使うときは製品のラベルの適用と使用方法に従うこと。 Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "note_en": "Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "events": [
+   {
+    "date": "2025-10-28",
+    "type": "迎え入れ",
+    "type_en": "Acquisition",
+    "note": ""
+   },
+   {
+    "date": "2025-11-03",
+    "type": "植替え",
+    "type_en": "Repotting",
+    "note": "松柏用土　鉢底は鉢底用土　立体底網（小）　山野草鉢3号　根剪定（小）　根洗なし",
+    "note_en": "Conifer substrate; pot bottom is bottom-layer substrate; raised bottom mesh (small); wild-plant pot no.3; root pruning (light); roots not washed"
+   },
+   {
+    "date": "2026-01-23",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "南側の葉の色が立ち枯れの感じだが、枝の断面はまだ緑色",
+    "note_en": "Leaves on the south side look like standing dieback, but the cut surface of the branches is still green"
+   },
+   {
+    "date": "2026-01-23",
+    "type": "移動",
+    "type_en": "Moved",
+    "note": "支柱を設置　屋外温室へ移動",
+    "note_en": "Stake added; moved to the outdoor greenhouse"
+   },
+   {
+    "date": "2026-01-23",
+    "type": "駆除",
+    "type_en": "Removed (pests)",
+    "note": "マイマイの駆除",
+    "note_en": "Snails removed"
+   },
+   {
+    "date": "2026-01-27",
+    "type": "手当て",
+    "type_en": "Treatment",
+    "note": "活力剤とオキシドールを入れた5Lの水（28.3℃）に、鉢ごと漬け込む",
+    "note_en": "The whole pot soaked in 5 L of water (28.3 °C) with a plant tonic and hydrogen peroxide"
+   },
+   {
+    "date": "2026-03-21",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "枯死",
+    "note_en": "Dead"
+   },
+   {
+    "date": "2026-03-21",
+    "type": "登録を外した",
+    "type_en": "Removed from the register",
+    "note": "枯死",
+    "note_en": "Dead"
+   }
+  ]
+ },
+ "purchase": {
+  "origin": "observed",
+  "source": "店15",
+  "source_en": "Shop 15",
+  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined.",
+  "note_en": "Purchase source as a code (店01…, 'Shop 01…'); the mapping to real shops is not published. own_propagation = own propagation, gift = gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
+ },
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-28 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-28 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
+  "author": "寧樹庵 (Yasukian)",
+  "author_en": "Yasukian (寧樹庵)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0",
+  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors.",
+  "disclaimer_en": "We take great care to keep the data accurate, but the records and computed values may contain errors."
+ },
+ "translation": {
+  "original_language": "ja",
+  "authoritative": "ja",
+  "fields": "Every Japanese text field k has an English translation in k_en (a list for lists). / 日本語の欄 k の英訳は k_en。",
+  "origin": "ai_translated",
+  "translator": "Claude (Anthropic), translated once and stored; reviewed terms are in the glossary",
+  "note": "English text is a machine translation of the grower's Japanese records and texts. The Japanese original is authoritative; when in doubt, read it. Numbers, dates and measured values are not translated and are identical. 英訳は AI による翻訳。原文（日本語）が正。数値・日付・実測値は訳していない。",
+  "glossary": "https://yasukian.github.io/hitohachi-zukan/glossary.json"
+ }
+}

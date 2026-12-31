@@ -1,0 +1,35 @@
+# data/ を Hugging Face のデータセットに写す（main の data が変わったとき、または手動）
+# 前提: リポジトリの Secrets に HF_TOKEN。送り先は Variables の HF_REPO、無ければ yasukian/hitohachi-zukan
+name: Sync to Hugging Face
+on:
+  push:
+    branches: [main]
+    paths: ['data/**', 'hf/**', '.github/workflows/sync-huggingface.yml']
+  workflow_dispatch:
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q "huggingface_hub>=0.30"
+      - name: Upload
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_REPO: ${{ vars.HF_REPO || 'yasukian/hitohachi-zukan' }}
+        run: |
+          if [ -z "$HF_TOKEN" ]; then echo 'HF_TOKEN が未登録なので何もしません'; exit 0; fi
+          python - <<'PY'
+          import os
+          from huggingface_hub import HfApi
+          api = HfApi(token=os.environ['HF_TOKEN'])
+          repo = os.environ['HF_REPO']
+          api.create_repo(repo, repo_type='dataset', exist_ok=True)
+          api.upload_folder(folder_path='data', repo_id=repo, repo_type='dataset',
+                            commit_message='Sync from GitHub yasukian/hitohachi-zukan', delete_patterns=['*'])
+          api.upload_file(path_or_fileobj='hf/README.md', path_in_repo='README.md', repo_id=repo, repo_type='dataset')
+          # 古い版を履歴に残さない（撮影時刻を消した 2026-12-10 以前のファイルを含め、履歴を1つにまとめる）
+          api.super_squash_history(repo_id=repo, repo_type='dataset', commit_message='Hitohachi Zukan data (squashed)')
+          PY

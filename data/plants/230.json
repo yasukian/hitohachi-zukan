@@ -1,0 +1,881 @@
+{
+ "id": 230,
+ "name": "ビカクシダ ウィリンキー系",
+ "name_en": "Staghorn fern (Platycerium), willinckii type",
+ "category": "そのほか",
+ "category_en": "Other",
+ "kind": "シダ",
+ "kind_en": "Ferns",
+ "family": "ウラボシ科",
+ "family_en": "Polypodiaceae",
+ "genus": "ビカクシダ属（Platycerium）",
+ "genus_en": "Genus Platycerium",
+ "acquired": "2025-12-06",
+ "location": "室内のラン棚（LEDの光）",
+ "location_en": "Indoor orchid rack (LED light)",
+ "pot": "ポリポット 2.5号",
+ "pot_en": "Poly pot size 2.5",
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "シダのひと鉢。2025年12月に迎え、387日が経つ。これまでに157件の世話と観察を記録した。",
+  "text_en": "A fern in a pot. Acquired in December 2025; 387 days since. 157 care and observation records so far.",
+  "trivia": [
+   "シダは花も種もつくらず、葉の裏の胞子で増える。恐竜の時代より前から姿を大きく変えていない。"
+  ],
+  "trivia_en": [
+   "Ferns make neither flowers nor seeds; they reproduce by spores on the undersides of their fronds. Their form has changed little since before the age of the dinosaurs."
+  ]
+ },
+ "current_status": {
+  "origin": "observed",
+  "date": "2026-06-29",
+  "text": "貯水葉が20cmくらいに大きくなる",
+  "text_en": "The storage (nest) leaves have grown to about 20 cm"
+ },
+ "flowering": {
+  "origin": "observed",
+  "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "about_en": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered.",
+  "bloom_recorded": false,
+  "current_state_last_45_days": {
+   "state": "no_recent_flower_note"
+  },
+  "events": []
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "note": "農薬・資材の名前が出てくる記録は、栽培者が使った事実の記録で、使い方を勧めるものではない。使うときは製品のラベルの適用と使用方法に従うこと。 Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "note_en": "Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "events": [
+   {
+    "date": "2025-12-06",
+    "type": "迎え入れ",
+    "type_en": "Acquisition",
+    "note": ""
+   },
+   {
+    "date": "2025-12-15",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "成長点から新葉が伸び始める",
+    "note_en": "New leaves begin to extend from the growing point"
+   },
+   {
+    "date": "2025-12-25",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "新芽が2cm程に成長",
+    "note_en": "The new shoot has grown to about 2 cm"
+   },
+   {
+    "date": "2026-03-21",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "葉が分厚い　成長が早い　葉が茶色くなるものもある",
+    "note_en": "Leaves are thick; fast growth; some leaves turn brown"
+   },
+   {
+    "date": "2026-04-15",
+    "type": "剪定",
+    "type_en": "Pruning",
+    "note": "枯れ葉2枚を切除",
+    "note_en": "2 dead leaves cut off"
+   },
+   {
+    "date": "2026-05-07",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "貯水葉が育成中",
+    "note_en": "Water-storage leaf developing"
+   },
+   {
+    "date": "2026-05-27",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "2つめの貯水葉を確認",
+    "note_en": "Second water-storage leaf seen"
+   },
+   {
+    "date": "2026-06-29",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "貯水葉が20cmくらいに大きくなる",
+    "note_en": "The storage (nest) leaves have grown to about 20 cm"
+   }
+  ]
+ },
+ "watering": {
+  "origin": "observed",
+  "window_days": 56,
+  "events": [
+   {
+    "date": "2026-11-04",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-10",
+    "action": "misted",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-11",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-12",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-13",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-14",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-16",
+    "action": "misted",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-17",
+    "action": "misted",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-19",
+    "action": "misted",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-20",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-21",
+    "action": "misted",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-22",
+    "action": "misted",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-24",
+    "action": "misted",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-25",
+    "action": "misted",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-26",
+    "action": "misted",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-29",
+    "action": "misted",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-30",
+    "action": "misted",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-01",
+    "action": "misted",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-02",
+    "action": "misted",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-03",
+    "action": "misted",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-04",
+    "action": "misted",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-05",
+    "action": "misted",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-06",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-07",
+    "action": "misted",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-08",
+    "action": "misted",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-09",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-10",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-11",
+    "action": "misted",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-12",
+    "action": "misted",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-13",
+    "action": "misted",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-14",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-15",
+    "action": "misted",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-16",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-17",
+    "action": "misted",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-18",
+    "action": "misted",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-19",
+    "action": "misted",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-20",
+    "action": "misted",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-21",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-23",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-24",
+    "action": "misted",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-25",
+    "action": "misted",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-26",
+    "action": "misted",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-27",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-28",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   }
+  ],
+  "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの（屋根の下で雨が当たらない棚の鉢は除く。12/28 から）。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered (except pots on shelves under a roof that rain does not reach; from 12/28).",
+  "note_en": "basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered (except pots on shelves under a roof that rain does not reach; from 12/28).",
+  "count_30d": 9,
+  "mean_interval_days_30d": 2.8,
+  "last": "2026-12-28",
+  "leaf_misting": null
+ },
+ "fertilizer": {
+  "origin": "observed",
+  "records": {
+   "liq": [
+    {
+     "a": "2025-12-17",
+     "b": "2025-12-21",
+     "n": 2,
+     "r": 2,
+     "t": "ハイポネックス 5000倍",
+     "t_en": "Hyponex 1:5000",
+     "h": [
+      "どぼづけ"
+     ],
+     "h_en": [
+      "Immersion (pot dunked)"
+     ]
+    },
+    {
+     "a": "2026-01-10",
+     "b": "2026-01-27",
+     "n": 3,
+     "r": 3,
+     "t": "ハイポネックス 2000倍",
+     "t_en": "Hyponex 1:2000",
+     "h": [
+      "どぼづけ"
+     ],
+     "h_en": [
+      "Immersion (pot dunked)"
+     ]
+    },
+    {
+     "a": "2026-02-04",
+     "b": "2026-02-04",
+     "n": 1,
+     "r": 1,
+     "t": "ハイポネックス 2500倍",
+     "t_en": "Hyponex 1:2500",
+     "h": [
+      "どぼづけ"
+     ],
+     "h_en": [
+      "Immersion (pot dunked)"
+     ]
+    },
+    {
+     "a": "2026-02-20",
+     "b": "2026-02-20",
+     "n": 1,
+     "r": 1,
+     "t": "ハイポネックス 1000倍",
+     "t_en": "Hyponex 1:1000"
+    },
+    {
+     "a": "2026-04-02",
+     "b": "2026-04-15",
+     "n": 2,
+     "r": 2,
+     "t": "ハイポネックス 2000倍",
+     "t_en": "Hyponex 1:2000",
+     "h": [
+      "どぼづけ",
+      ""
+     ],
+     "h_en": [
+      "Immersion (pot dunked)",
+      ""
+     ]
+    },
+    {
+     "a": "2026-04-21",
+     "b": "2026-05-30",
+     "n": 8,
+     "r": 8,
+     "t": "ハイポネックス 3000倍",
+     "t_en": "Hyponex 1:3000",
+     "h": [
+      "どぼづけ",
+      ""
+     ],
+     "h_en": [
+      "Immersion (pot dunked)",
+      ""
+     ]
+    },
+    {
+     "a": "2026-06-11",
+     "b": "2026-06-11",
+     "n": 1,
+     "r": 1,
+     "t": "ガビオタ 5000倍＋HB-101 12000倍",
+     "t_en": "Gaviota 1:5000 + HB-101 1:12000"
+    },
+    {
+     "a": "2026-06-15",
+     "b": "2026-08-12",
+     "n": 12,
+     "r": 12,
+     "t": "ガビオタ 4000倍＋HB-101 10000倍",
+     "t_en": "Gaviota 1:4000 + HB-101 1:10000"
+    },
+    {
+     "a": "2026-06-28",
+     "b": "2026-06-28",
+     "n": 1,
+     "r": 1,
+     "t": "ガビオタ 2000倍＋HB-101 10000倍",
+     "t_en": "Gaviota 1:2000 + HB-101 1:10000",
+     "h": [
+      "どぼづけ"
+     ],
+     "h_en": [
+      "Immersion (pot dunked)"
+     ]
+    },
+    {
+     "a": "2026-07-09",
+     "b": "2026-07-09",
+     "n": 1,
+     "r": 1,
+     "t": "ガビオタ 8000倍＋HB-101 20000倍",
+     "t_en": "Gaviota 1:8000 + HB-101 1:20000"
+    },
+    {
+     "a": "2026-09-25",
+     "b": "2026-10-09",
+     "n": 7,
+     "r": 7,
+     "t": "ガビオタ 4000倍＋HB-101 10000倍",
+     "t_en": "Gaviota 1:4000 + HB-101 1:10000"
+    },
+    {
+     "a": "2026-10-14",
+     "b": "2026-10-16",
+     "n": 2,
+     "r": 2,
+     "t": "ガビオタ 5000倍＋HB-101 10000倍",
+     "t_en": "Gaviota 1:5000 + HB-101 1:10000"
+    },
+    {
+     "a": "2026-10-20",
+     "b": "2026-11-26",
+     "n": 9,
+     "r": 9,
+     "t": "ガビオタ 5000倍＋硫酸マグネシウム 16666倍＋HB-101 10000倍",
+     "t_en": "Gaviota 1:5000 + magnesium sulfate 1:16666 + HB-101 1:10000",
+     "h": [
+      "霧吹き",
+      ""
+     ],
+     "h_en": [
+      "Misting",
+      ""
+     ]
+    },
+    {
+     "a": "2026-11-02",
+     "b": "2026-11-20",
+     "n": 2,
+     "r": 2,
+     "t": "ガビオタ 5000倍＋HB-101 12500倍",
+     "t_en": "Gaviota 1:5000 + HB-101 1:12500"
+    },
+    {
+     "a": "2026-12-04",
+     "b": "2026-12-07",
+     "n": 4,
+     "r": 4,
+     "t": "OATハウスA処方 0.4倍濃度",
+     "t_en": "OAT House A formula, 0.4× strength",
+     "h": [
+      "霧吹き"
+     ],
+     "h_en": [
+      "Misting"
+     ],
+     "ec": [
+      1062,
+      1392
+     ],
+     "un": 1
+    },
+    {
+     "a": "2026-12-09",
+     "b": "2026-12-28",
+     "n": 13,
+     "r": 18,
+     "t": "OATハウスA処方 0.4単位",
+     "t_en": "OAT House A formula, 0.4 units",
+     "h": [
+      "霧吹き"
+     ],
+     "h_en": [
+      "Misting"
+     ],
+     "ec": [
+      1026,
+      1189
+     ],
+     "un": 0
+    }
+   ],
+   "nn": [
+    "2026-05-07",
+    "2026-05-07",
+    1
+   ],
+   "rule": "毎回",
+   "rule_en": "Every watering"
+  }
+ },
+ "ppfd": {
+  "origin": "measured",
+  "date": "2026-12-27",
+  "umol_m2_s": 323,
+  "instrument": "PAR メーター（光量子計）",
+  "instrument_en": "PAR (quantum) meter",
+  "method": "水平（計器の受光面を水平にし、葉の平均の高さで測る）",
+  "method_en": "Horizontal (sensor face held level, at the average height of the leaves)",
+  "status": "current_location",
+  "status_note": "current_location＝今の場所でその鉢を測った値、before_move＝移動する前の場所の値（移動後はまだ測っていない）、before_lighting_change＝棚の LED や目盛を変える前の値、location_value＝その鉢が今いる升の値。",
+  "status_note_en": "current_location = measured on this pot at its current place; before_move = value from the place before it was moved (not yet measured since); before_lighting_change = value from before the rack LED or its dimmer setting was changed; location_value = value of the slot the pot is in now."
+ },
+ "light": {
+  "origin": "derived",
+  "method": "PAR メーター（光量子計）DANOPLUS で測った光合成有効光量子束密度（PPFD）から、置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "method_en": "Daily light integral (DLI) estimated per location from photosynthetic photon flux density (PPFD) measured with a DANOPLUS PAR (quantum) meter. Rank A/B/C indicates how firm the basis is",
+  "unit": "mol/m2/day",
+  "daily": [
+   {
+    "date": "2026-11-08",
+    "dli": 46.3,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-09",
+    "dli": 46.5,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-10",
+    "dli": 51.9,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-11",
+    "dli": 63.2,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-12",
+    "dli": 45.1,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-13",
+    "dli": 44.8,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-14",
+    "dli": 51.7,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-15",
+    "dli": 49.6,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-16",
+    "dli": 44.8,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-17",
+    "dli": 44.6,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-18",
+    "dli": 44.9,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-19",
+    "dli": 49.5,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-20",
+    "dli": 44.3,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-21",
+    "dli": 52.4,
+    "rank": "B"
+   },
+   {
+    "date": "2026-11-22",
+    "dli": 46.0,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-27",
+    "dli": 49.5,
+    "rank": "A"
+   },
+   {
+    "date": "2026-11-28",
+    "dli": 44.6,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-01",
+    "dli": 18.3,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-02",
+    "dli": 18.4,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-03",
+    "dli": 19.8,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-04",
+    "dli": 23.0,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-05",
+    "dli": 22.5,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-06",
+    "dli": 23.3,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-07",
+    "dli": 19.7,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-08",
+    "dli": 15.3,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-09",
+    "dli": 19.9,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-10",
+    "dli": 17.5,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-11",
+    "dli": 17.4,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-12",
+    "dli": 18.3,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-13",
+    "dli": 18.8,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-14",
+    "dli": 18.3,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-15",
+    "dli": 20.8,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-16",
+    "dli": 19.9,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-17",
+    "dli": 19.9,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-18",
+    "dli": 19.0,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-19",
+    "dli": 22.1,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-20",
+    "dli": 20.4,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-21",
+    "dli": 20.2,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-22",
+    "dli": 19.5,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-23",
+    "dli": 18.3,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-24",
+    "dli": 17.2,
+    "rank": "B"
+   },
+   {
+    "date": "2026-12-25",
+    "dli": 20.3,
+    "rank": "A"
+   },
+   {
+    "date": "2026-12-26",
+    "dli": 21.4,
+    "rank": "A"
+   }
+  ],
+  "total": 1329.3,
+  "mean": 30.91,
+  "days_with_value": 43,
+  "last_30_days": {
+   "window_days": 30,
+   "from": "2026-11-29",
+   "to": "2026-12-28",
+   "days_with_value": 27,
+   "total_mol_m2": 554.1,
+   "mean_mol_m2_day": 20.5,
+   "min_mol_m2_day": 15.3,
+   "max_mol_m2_day": 44.6,
+   "rank_days": {
+    "A": 2,
+    "B": 25,
+    "C": 0
+   },
+   "includes_outdoor": false,
+   "days_not_counted": {
+    "no_lighting_log": 3
+   },
+   "note": "直近30日の積算光量（mol/m²）が主の値。値のない日は推定で埋めず、合計・平均・最小・最大に入れない（days_not_counted がその内訳: no_lighting_log＝点灯の記録が欠けた日、under_winter_cover_not_measured＝冬の不織布の中で未実測、partial_day＝一日の一部しか分からない日）。積算は届いた光の量で、植物が使えた量とは限らない。",
+   "note_en": "The main value is the light integral over the last 30 days (mol/m²). Days without a value are not filled in by estimation and are left out of the total, mean, min and max (days_not_counted gives the breakdown: no_lighting_log = days with a gap in the lighting log, under_winter_cover_not_measured = inside the winter fleece cover, not yet measured, partial_day = only part of the day is known). The integral is the light that arrived, not necessarily the light the plant could use.",
+   "ppfd_basis": {
+    "origin": "derived",
+    "values": [
+     {
+      "umol_m2_s": 323,
+      "measured_on": "2026-12-27",
+      "days_used": 26,
+      "source": "this_pot",
+      "hanging": false
+     },
+     {
+      "umol_m2_s": 812,
+      "measured_on": "2026-11-24",
+      "days_used": 1,
+      "source": "this_pot",
+      "hanging": true
+     }
+    ],
+    "days_old_or_hanging": 1,
+    "mostly_estimate_from_earlier_measurement": false,
+    "remeasured_later": null,
+    "note": "室内の積算光量は、一度測った PPFD（PAR メーター、水平）を次に測るまで毎日使い続けた計算で、毎日の実測ではない。values は使った値・測った日・使った日数（新しい日に使った順）。source: this_pot＝この鉢の値、location_value＝置き場所の値、other_pot_same_position＝同じ位置の別の鉢の値、shelf_average＝棚の平均（測った日なし）。hanging＝吊りの位置の値。days_old_or_hanging＝測って14日以上たった値か、吊りの位置の1点の値を使った日の数。これが値のある日の半分を超える鉢は mostly_estimate_from_earlier_measurement を true にした（14日と半分は Claude が置いた線）。remeasured_later＝同じ場所で後から測り直した値。限界: 11/24 の照明の目盛は不明。吊りの鉢は照明との距離の記録がない。同じ場所で測り直した比（後÷前）は、棚置き36組で中央 1.05（0.51〜2.43）、吊り7組で中央 0.76（0.35〜1.14）。上限を超えた日数と頭打ちの積算も同じ PPFD から出ているので、同じ限界がある。",
+    "note_en": "Indoor light integrals are calculated by using a measured PPFD (PAR meter, horizontal) every day until the next measurement; they are not daily measurements. values lists the value used, the date it was measured and the number of days it was used (most recent first). source: this_pot = this pot's value; location_value = the value of the location; other_pot_same_position = another pot's value at the same position; shelf_average = shelf average (no measurement date). hanging = value at a hanging position. days_old_or_hanging = days using a value measured 14 or more days earlier, or a single-point value at a hanging position. Where this exceeds half the days with a value, mostly_estimate_from_earlier_measurement is true (14 days and one half are thresholds set by Claude). remeasured_later = a value measured later at the same place. Limitations: the lighting dimmer setting on 11/24 is unknown. For hanging pots the distance to the light is not recorded. Ratios of re-measurements at the same place (later ÷ earlier): shelf pots, 36 pairs, median 1.05 (0.51–2.43); hanging pots, 7 pairs, median 0.76 (0.35–1.14). Days over the limit and the capped integral come from the same PPFD, so they share these limitations."
+   },
+   "capped_at_limit": {
+    "origin": "derived",
+    "limit_origin": "ai_set",
+    "reference_only": true,
+    "plant_type": "ビカクシダ",
+    "plant_type_en": "Platycerium",
+    "limit_mol_m2_day": 22,
+    "suitable_range_mol_m2_day": [
+     8,
+     16
+    ],
+    "limit_basis": "range_and_limit_estimated_by_claude",
+    "limit_basis_note": "range_from_growing_guides_limit_set_by_claude＝適した範囲は栽培資料（First Rays ほか）、上限は Claude の設定。range_and_limit_estimated_by_claude＝範囲も上限も Claude の推定。outdoor_summer_leaf_burn_guide_set_by_claude＝屋外の夏の葉焼けを避ける目安（Claude の設定。冬に合うかは未確認）。no_category＝区分がない・休眠の種類で上限を置いていない。no_limit_set＝この種類にはまだ上限を決めていない。上限の数字を載せた文献は見つかっていない。",
+    "limit_basis_note_en": "range_from_growing_guides_limit_set_by_claude = the suitable range is from growing guides (First Rays and others); the limit was set by Claude. range_and_limit_estimated_by_claude = both the range and the limit are Claude's estimates. outdoor_summer_leaf_burn_guide_set_by_claude = a guide for avoiding leaf burn outdoors in summer (set by Claude; whether it fits winter is unconfirmed). no_category = no category, or a dormant type, so no limit is set. no_limit_set = no limit has been decided for this type yet. No literature giving a numeric upper limit has been found.",
+    "total_capped_mol_m2": 528.7,
+    "days_over_limit": 5,
+    "note": "参考値。日ごとの DLI を上限で切ってから30日分を足した値（丸める前の値で計算）。値のない日と一部だけの日は入れない（日数は days_with_value）。上限と等しい日は超えた日に数えない。上限は葉の傷みを避けるための線で、光合成が頭打ちになる点ではないので、「実効値」ではない。主の値は total_mol_m2（届いた光の実測にもとづく積算）。上限のない鉢は limit_mol_m2_day・total_capped_mol_m2・days_over_limit を null にしている（0 ではない）。",
+    "note_en": "Reference value. Each day's DLI is cut at the limit before the 30 days are added up (calculated on unrounded values). Days with no value and partial days are not included (the day count is days_with_value). A day equal to the limit is not counted as over. The limit is a line for avoiding leaf damage, not the point where photosynthesis saturates, so this is not an \"effective\" DLI. The main value is total_mol_m2 (the integral of light that arrived, based on measurement). For plants without a limit, limit_mol_m2_day, total_capped_mol_m2 and days_over_limit are null (not 0)."
+   }
+  }
+ },
+ "purchase": {
+  "origin": "observed",
+  "source": "店33",
+  "source_en": "Shop 33",
+  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined.",
+  "note_en": "Purchase source as a code (店01…, 'Shop 01…'); the mapping to real shops is not published. own_propagation = own propagation, gift = gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
+ },
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-28 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-28 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
+  "author": "寧樹庵 (Yasukian)",
+  "author_en": "Yasukian (寧樹庵)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0",
+  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors.",
+  "disclaimer_en": "We take great care to keep the data accurate, but the records and computed values may contain errors."
+ },
+ "translation": {
+  "original_language": "ja",
+  "authoritative": "ja",
+  "fields": "Every Japanese text field k has an English translation in k_en (a list for lists). / 日本語の欄 k の英訳は k_en。",
+  "origin": "ai_translated",
+  "translator": "Claude (Anthropic), translated once and stored; reviewed terms are in the glossary",
+  "note": "English text is a machine translation of the grower's Japanese records and texts. The Japanese original is authoritative; when in doubt, read it. Numbers, dates and measured values are not translated and are identical. 英訳は AI による翻訳。原文（日本語）が正。数値・日付・実測値は訳していない。",
+  "glossary": "https://yasukian.github.io/hitohachi-zukan/glossary.json"
+ }
+}

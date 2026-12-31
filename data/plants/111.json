@@ -1,0 +1,124 @@
+{
+ "id": 111,
+ "status": "ended",
+ "name": "カタクリ1",
+ "name_en": "Katakuri (Erythronium) 1",
+ "kind": "山野草・球根",
+ "kind_en": "Wild plants and bulbs",
+ "acquired": "2025-09-15",
+ "ended_on": "2026-07-11",
+ "substrate": "山野草用土",
+ "substrate_en": "Wild-plant substrate",
+ "summary": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "春に大きな葉を広げたが、夏には球根が腐っていた。",
+  "text_en": "It spread large leaves in spring, but by summer the bulb had rotted."
+ },
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "2025年9月に迎え、2026年7月11日に登録を外した。春に大きな葉を広げたが、夏には球根が腐っていた。",
+  "text_en": "Acquired in September 2025; removed from the register on 2026-07-11. It spread large leaves in spring, but by summer the bulb had rotted."
+ },
+ "end_group": "damage_recorded",
+ "end_group_note": "damage_recorded＝傷んだ所が記録にある、grower_view_recorded＝育て主の見立てがある、declined_cause_unknown＝弱る様子はあるが原因は分からない、never_sprouted＝一度も芽が出なかった、no_record_before_death＝枯れるまでの様子が記録にない",
+ "end_group_note_en": "damage_recorded = damage is recorded; grower_view_recorded = the grower's view is recorded; declined_cause_unknown = signs of decline but the cause is unknown; never_sprouted = never sprouted; no_record_before_death = nothing recorded about its condition before it died",
+ "lessons": {
+  "origin": "ai_written",
+  "about": "記録と育て主の話をもとに Claude がまとめた。facts＝記録と観察で言えること、guess＝育て主の推察（確かめた事実ではない）、unknown＝未確認のこと、did＝したこと・これからすること。原因が記録にないときは「分からない」とし、Claude の推測は足していない。",
+  "about_en": "Compiled by Claude from the records and what the grower said. facts = what the records and observations show; guess = the grower's suspicion (not a confirmed fact); unknown = what has not been confirmed; did = what was done and what will be done. Where the cause is not in the records it says \"unknown\"; Claude has added no guesses of its own.",
+  "as_of": "2026-07-11",
+  "facts": [
+   "2025年9月に地上部のない状態で迎え、9月20日に植え替えた。",
+   "2026年3月21日に芽が出て、4月6日には大きな葉を広げた。4月13日に固形の肥料を1個置いた。",
+   "7月11日、球根が腐っていた。"
+  ],
+  "facts_en": [
+   "Acquired in September 2025 with no above-ground parts; repotted on 9/20.",
+   "Buds appeared on 2026-03-21, and by 4/6 it had spread large leaves. On 4/13 one solid fertiliser pellet was placed.",
+   "On 7/11 the bulb had rotted."
+  ],
+  "unknown": [
+   "いつ腐ったのか、原因は何かは分からない。4月13日から7月11日までの間、この鉢だけの記録はない。"
+  ],
+  "unknown_en": [
+   "When it rotted and why are unknown. There are no records of this pot alone from 4/13 to 7/11."
+  ]
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "note": "農薬・資材の名前が出てくる記録は、栽培者が使った事実の記録で、使い方を勧めるものではない。使うときは製品のラベルの適用と使用方法に従うこと。 Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "note_en": "Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "events": [
+   {
+    "date": "2025-09-15",
+    "type": "迎え入れ",
+    "type_en": "Acquisition",
+    "note": ""
+   },
+   {
+    "date": "2025-09-15",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "水分量　8～10%",
+    "note_en": "Moisture content 8–10%"
+   },
+   {
+    "date": "2025-09-20",
+    "type": "植替え",
+    "type_en": "Repotting",
+    "note": "山野草用土　立体底網（小）　表土は水苔　山野草鉢3.5号　根洗あり　根株分け",
+    "note_en": "Wild-plant substrate; raised bottom mesh (small); top dressing sphagnum; wild-plant pot no.3.5; roots washed; divided"
+   },
+   {
+    "date": "2026-03-21",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "発芽",
+    "note_en": "Sprouting"
+   },
+   {
+    "date": "2026-04-06",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "大きな葉が展開",
+    "note_en": "Large leaves unfolded"
+   },
+   {
+    "date": "2026-07-11",
+    "type": "登録を外した",
+    "type_en": "Removed from the register",
+    "note": "球根は腐っていた",
+    "note_en": "The bulb had rotted"
+   }
+  ]
+ },
+ "purchase": {
+  "origin": "observed",
+  "source": "店21",
+  "source_en": "Shop 21",
+  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined.",
+  "note_en": "Purchase source as a code (店01…, 'Shop 01…'); the mapping to real shops is not published. own_propagation = own propagation, gift = gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
+ },
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-28 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-28 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
+  "author": "寧樹庵 (Yasukian)",
+  "author_en": "Yasukian (寧樹庵)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0",
+  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors.",
+  "disclaimer_en": "We take great care to keep the data accurate, but the records and computed values may contain errors."
+ },
+ "translation": {
+  "original_language": "ja",
+  "authoritative": "ja",
+  "fields": "Every Japanese text field k has an English translation in k_en (a list for lists). / 日本語の欄 k の英訳は k_en。",
+  "origin": "ai_translated",
+  "translator": "Claude (Anthropic), translated once and stored; reviewed terms are in the glossary",
+  "note": "English text is a machine translation of the grower's Japanese records and texts. The Japanese original is authoritative; when in doubt, read it. Numbers, dates and measured values are not translated and are identical. 英訳は AI による翻訳。原文（日本語）が正。数値・日付・実測値は訳していない。",
+  "glossary": "https://yasukian.github.io/hitohachi-zukan/glossary.json"
+ }
+}

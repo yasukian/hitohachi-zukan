@@ -1,0 +1,143 @@
+{
+ "id": 271,
+ "status": "ended",
+ "name": "Rhynchostylis gigantea x Pteroceras semiteretifolium",
+ "kind": "洋ラン",
+ "kind_en": "Tropical orchids",
+ "acquired": "2026-01-12",
+ "ended_on": "2026-07-15",
+ "summary": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "冬から調子が悪く、明るい所へ移しても戻らなかった。",
+  "text_en": "It was in poor condition from winter and did not recover even when moved to a brighter place."
+ },
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "2026年1月に迎え、2026年7月15日に登録を外した。冬から調子が悪く、明るい所へ移しても戻らなかった。",
+  "text_en": "Acquired in January 2026; removed from the register on 2026-07-15. It was in poor condition from winter and did not recover even when moved to a brighter place."
+ },
+ "end_group": "declined_cause_unknown",
+ "end_group_note": "damage_recorded＝傷んだ所が記録にある、grower_view_recorded＝育て主の見立てがある、declined_cause_unknown＝弱る様子はあるが原因は分からない、never_sprouted＝一度も芽が出なかった、no_record_before_death＝枯れるまでの様子が記録にない",
+ "end_group_note_en": "damage_recorded = damage is recorded; grower_view_recorded = the grower's view is recorded; declined_cause_unknown = signs of decline but the cause is unknown; never_sprouted = never sprouted; no_record_before_death = nothing recorded about its condition before it died",
+ "lessons": {
+  "origin": "ai_written",
+  "about": "記録と育て主の話をもとに Claude がまとめた。facts＝記録と観察で言えること、guess＝育て主の推察（確かめた事実ではない）、unknown＝未確認のこと、did＝したこと・これからすること。原因が記録にないときは「分からない」とし、Claude の推測は足していない。",
+  "about_en": "Compiled by Claude from the records and what the grower said. facts = what the records and observations show; guess = the grower's suspicion (not a confirmed fact); unknown = what has not been confirmed; did = what was done and what will be done. Where the cause is not in the records it says \"unknown\"; Claude has added no guesses of its own.",
+  "as_of": "2026-07-15",
+  "facts": [
+   "2026年1月、置き場所を吊りから棚の上に変え、水苔を減らし、枯れた根を取り除いた。",
+   "3月21日、調子が悪いと記録した。4月15日に植え替えた。",
+   "5月23日、光がよく当たるように移した。",
+   "5月27日になっても、芽も根も動かなかった。7月15日、枯れたことを記録した。"
+  ],
+  "facts_en": [
+   "In January 2026 it was moved from hanging to on the shelf, the sphagnum was reduced and dead roots removed.",
+   "On 3/21 it was recorded as in poor condition. Repotted on 4/15.",
+   "On 5/23 it was moved to get more light.",
+   "Even by 5/27 neither buds nor roots had moved. Its death was recorded on 7/15."
+  ],
+  "unknown": [
+   "根が枯れた原因は記録にない。迎えたときの根の状態も書いていない。"
+  ],
+  "unknown_en": [
+   "Why the roots died is not in the records. The root condition at acquisition is not written either."
+  ]
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "note": "農薬・資材の名前が出てくる記録は、栽培者が使った事実の記録で、使い方を勧めるものではない。使うときは製品のラベルの適用と使用方法に従うこと。 Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "note_en": "Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "events": [
+   {
+    "date": "2026-01-12",
+    "type": "迎え入れ",
+    "type_en": "Acquisition",
+    "note": ""
+   },
+   {
+    "date": "2026-01-18",
+    "type": "手当て",
+    "type_en": "Treatment",
+    "note": "置き場所をシダ温室宙づりからラン温室直置きで変更",
+    "note_en": "Location changed from hanging in the fern greenhouse to sitting directly in the orchid greenhouse"
+   },
+   {
+    "date": "2026-01-28",
+    "type": "手当て",
+    "type_en": "Treatment",
+    "note": "水苔の量を減らす",
+    "note_en": "Amount of sphagnum reduced"
+   },
+   {
+    "date": "2026-01-31",
+    "type": "剪定",
+    "type_en": "Pruning",
+    "note": "完全に枯れた根を除去",
+    "note_en": "Completely dead roots removed"
+   },
+   {
+    "date": "2026-03-21",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "調子が悪い",
+    "note_en": "In poor condition"
+   },
+   {
+    "date": "2026-04-15",
+    "type": "植替え",
+    "type_en": "Repotting",
+    "note": ""
+   },
+   {
+    "date": "2026-05-23",
+    "type": "移動",
+    "type_en": "Moved",
+    "note": "吊りなど光がよくあたるように移動",
+    "note_en": "Moved somewhere with good light, such as hanging"
+   },
+   {
+    "date": "2026-05-27",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "芽動き根動きともになく、状態はよくない",
+    "note_en": "Neither buds nor roots moving; condition poor"
+   },
+   {
+    "date": "2026-07-15",
+    "type": "登録を外した",
+    "type_en": "Removed from the register",
+    "note": "枯死",
+    "note_en": "Dead"
+   }
+  ]
+ },
+ "purchase": {
+  "origin": "observed",
+  "source": "店36",
+  "source_en": "Shop 36",
+  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined.",
+  "note_en": "Purchase source as a code (店01…, 'Shop 01…'); the mapping to real shops is not published. own_propagation = own propagation, gift = gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
+ },
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-28 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-28 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
+  "author": "寧樹庵 (Yasukian)",
+  "author_en": "Yasukian (寧樹庵)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0",
+  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors.",
+  "disclaimer_en": "We take great care to keep the data accurate, but the records and computed values may contain errors."
+ },
+ "translation": {
+  "original_language": "ja",
+  "authoritative": "ja",
+  "fields": "Every Japanese text field k has an English translation in k_en (a list for lists). / 日本語の欄 k の英訳は k_en。",
+  "origin": "ai_translated",
+  "translator": "Claude (Anthropic), translated once and stored; reviewed terms are in the glossary",
+  "note": "English text is a machine translation of the grower's Japanese records and texts. The Japanese original is authoritative; when in doubt, read it. Numbers, dates and measured values are not translated and are identical. 英訳は AI による翻訳。原文（日本語）が正。数値・日付・実測値は訳していない。",
+  "glossary": "https://yasukian.github.io/hitohachi-zukan/glossary.json"
+ }
+}

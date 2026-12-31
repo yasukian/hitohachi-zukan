@@ -1,0 +1,143 @@
+{
+ "id": 30,
+ "status": "ended",
+ "name": "コケモモ",
+ "name_en": "Kokemomo (lingonberry)",
+ "kind": "雑木・花もの",
+ "kind_en": "Deciduous and flowering trees (zōki)",
+ "acquired": "2025-06-25",
+ "ended_on": "2025-09-10",
+ "summary": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "葉が黒くなり、1か月ほどで枯れた。",
+  "text_en": "The leaves turned black and it died in about a month."
+ },
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "2025年6月に迎え、2025年9月10日に登録を外した。葉が黒くなり、1か月ほどで枯れた。",
+  "text_en": "Acquired in June 2025; removed from the register on 2025-09-10. The leaves turned black and it died in about a month."
+ },
+ "end_group": "damage_recorded",
+ "end_group_note": "damage_recorded＝傷んだ所が記録にある、grower_view_recorded＝育て主の見立てがある、declined_cause_unknown＝弱る様子はあるが原因は分からない、never_sprouted＝一度も芽が出なかった、no_record_before_death＝枯れるまでの様子が記録にない",
+ "end_group_note_en": "damage_recorded = damage is recorded; grower_view_recorded = the grower's view is recorded; declined_cause_unknown = signs of decline but the cause is unknown; never_sprouted = never sprouted; no_record_before_death = nothing recorded about its condition before it died",
+ "lessons": {
+  "origin": "ai_written",
+  "about": "記録と育て主の話をもとに Claude がまとめた。facts＝記録と観察で言えること、guess＝育て主の推察（確かめた事実ではない）、unknown＝未確認のこと、did＝したこと・これからすること。原因が記録にないときは「分からない」とし、Claude の推測は足していない。",
+  "about_en": "Compiled by Claude from the records and what the grower said. facts = what the records and observations show; guess = the grower's suspicion (not a confirmed fact); unknown = what has not been confirmed; did = what was done and what will be done. Where the cause is not in the records it says \"unknown\"; Claude has added no guesses of its own.",
+  "as_of": "2025-09-10",
+  "facts": [
+   "2025年8月12日、下のほうの枝と葉が真っ黒になって枯れたように見えた。その部分を切り、肥料を外して、翌朝まで室内に置いた。",
+   "8月19日、下草まで黒くなった。黒い枝と葉をもう一度切り、室内で育てることにした。",
+   "9月10日、完全に枯れたことを確かめた。"
+  ],
+  "facts_en": [
+   "On 2025-08-12 the lower branches and leaves turned pitch black and looked dead. Those parts were cut off, the fertiliser removed, and it was kept indoors until the next morning.",
+   "On 8/19 even the underplanting had turned black. The black branches and leaves were cut again and it was decided to grow it indoors.",
+   "On 9/10 it was confirmed to be completely dead."
+  ],
+  "guess": [
+   "育て主は「葉が黒くなる病気」と記録している。"
+  ],
+  "guess_en": [
+   "The grower recorded it as \"a disease that turns the leaves black\"."
+  ],
+  "unknown": [
+   "病名は調べていない。薬をまいた記録（7月13日と8月19日）はあるが、効いたかどうかは分からない。"
+  ],
+  "unknown_en": [
+   "The disease was not identified. There are spraying records (7/13 and 8/19), but whether they worked is unknown."
+  ]
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "note": "農薬・資材の名前が出てくる記録は、栽培者が使った事実の記録で、使い方を勧めるものではない。使うときは製品のラベルの適用と使用方法に従うこと。 Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "note_en": "Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "events": [
+   {
+    "date": "2025-06-25",
+    "type": "迎え入れ",
+    "type_en": "Acquisition",
+    "note": ""
+   },
+   {
+    "date": "2025-07-16",
+    "type": "剪定",
+    "type_en": "Pruning",
+    "note": "枯葉の除去、徒長枝剪定",
+    "note_en": "Dead leaves removed; leggy shoots pruned"
+   },
+   {
+    "date": "2025-08-12",
+    "type": "剪定",
+    "type_en": "Pruning",
+    "note": "下部より真っ黒になって枯れているように見える枝や葉を切除",
+    "note_en": "Branches and leaves that looked dead and pitch black from the bottom up were cut off"
+   },
+   {
+    "date": "2025-08-12",
+    "type": "手当て",
+    "type_en": "Treatment",
+    "note": "翌日の朝まで室内で過ごさせる",
+    "note_en": "Kept indoors until the next morning"
+   },
+   {
+    "date": "2025-08-19",
+    "type": "剪定",
+    "type_en": "Pruning",
+    "note": "下部より真っ黒になって枯れているように見える枝や葉を切除",
+    "note_en": "Branches and leaves that looked dead and pitch black from the bottom up were cut off"
+   },
+   {
+    "date": "2025-08-19",
+    "type": "手当て",
+    "type_en": "Treatment",
+    "note": "黒化が進むので、室内培養に切替",
+    "note_en": "Blackening progressing, so switched to growing indoors"
+   },
+   {
+    "date": "2025-09-10",
+    "type": "登録を外した",
+    "type_en": "Removed from the register",
+    "note": "葉が黒くなる病気で回復せず、完全な枯死を確認",
+    "note_en": "Did not recover from the disease that turns the leaves black; confirmed completely dead"
+   }
+  ]
+ },
+ "purchase": {
+  "origin": "observed",
+  "source": null,
+  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined.",
+  "note_en": "Purchase source as a code (店01…, 'Shop 01…'); the mapping to real shops is not published. own_propagation = own propagation, gift = gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
+ },
+ "photos": [
+  {
+   "path": "photos/30/20250629-01.jpg",
+   "taken_on": "2025-06-29",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": true
+  }
+ ],
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-28 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-28 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
+  "author": "寧樹庵 (Yasukian)",
+  "author_en": "Yasukian (寧樹庵)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0",
+  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors.",
+  "disclaimer_en": "We take great care to keep the data accurate, but the records and computed values may contain errors."
+ },
+ "translation": {
+  "original_language": "ja",
+  "authoritative": "ja",
+  "fields": "Every Japanese text field k has an English translation in k_en (a list for lists). / 日本語の欄 k の英訳は k_en。",
+  "origin": "ai_translated",
+  "translator": "Claude (Anthropic), translated once and stored; reviewed terms are in the glossary",
+  "note": "English text is a machine translation of the grower's Japanese records and texts. The Japanese original is authoritative; when in doubt, read it. Numbers, dates and measured values are not translated and are identical. 英訳は AI による翻訳。原文（日本語）が正。数値・日付・実測値は訳していない。",
+  "glossary": "https://yasukian.github.io/hitohachi-zukan/glossary.json"
+ }
+}

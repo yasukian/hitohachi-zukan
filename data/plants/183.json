@@ -1,0 +1,131 @@
+{
+ "id": 183,
+ "status": "ended",
+ "name": "クサソテツ",
+ "name_en": "Ostrich fern (Matteuccia, kusasotetsu)",
+ "kind": "シダ",
+ "kind_en": "Ferns",
+ "acquired": "2025-11-01",
+ "ended_on": "2026-12-20",
+ "substrate": "雑木用土",
+ "substrate_en": "Deciduous-tree mix",
+ "summary": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "植え替えのあと枝がすべて折れ、芽は出たが育たなかった。",
+  "text_en": "After repotting all the branches broke; buds came out but did not grow."
+ },
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "2025年11月に迎え、2026年12月20日に登録を外した。植え替えのあと枝がすべて折れ、芽は出たが育たなかった。",
+  "text_en": "Acquired in November 2025; removed from the register on 2026-12-20. After repotting all the branches broke; buds came out but did not grow."
+ },
+ "end_group": "damage_recorded",
+ "end_group_note": "damage_recorded＝傷んだ所が記録にある、grower_view_recorded＝育て主の見立てがある、declined_cause_unknown＝弱る様子はあるが原因は分からない、never_sprouted＝一度も芽が出なかった、no_record_before_death＝枯れるまでの様子が記録にない",
+ "end_group_note_en": "damage_recorded = damage is recorded; grower_view_recorded = the grower's view is recorded; declined_cause_unknown = signs of decline but the cause is unknown; never_sprouted = never sprouted; no_record_before_death = nothing recorded about its condition before it died",
+ "lessons": {
+  "origin": "ai_written",
+  "about": "記録と育て主の話をもとに Claude がまとめた。facts＝記録と観察で言えること、guess＝育て主の推察（確かめた事実ではない）、unknown＝未確認のこと、did＝したこと・これからすること。原因が記録にないときは「分からない」とし、Claude の推測は足していない。",
+  "about_en": "Compiled by Claude from the records and what the grower said. facts = what the records and observations show; guess = the grower's suspicion (not a confirmed fact); unknown = what has not been confirmed; did = what was done and what will be done. Where the cause is not in the records it says \"unknown\"; Claude has added no guesses of its own.",
+  "as_of": "2026-12-20",
+  "facts": [
+   "2025年12月7日に植え替えた。そのあと枝がすべて折れた。",
+   "芽は出たが、成長しなかった。2026年5月8日、枝がまだ緑だったので様子を見ることにした。",
+   "12月20日、枯れたことを記録した。"
+  ],
+  "facts_en": [
+   "Repotted on 2025-12-07. After that all the branches broke.",
+   "Buds came out but did not grow. On 2026-05-08 the branches were still green, so it was decided to watch it.",
+   "On 12/20 its death was recorded."
+  ],
+  "unknown": [
+   "枝が折れた原因も、芽が育たなかった原因も分からない。"
+  ],
+  "unknown_en": [
+   "Neither why the branches broke nor why the buds did not grow is known."
+  ]
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "note": "農薬・資材の名前が出てくる記録は、栽培者が使った事実の記録で、使い方を勧めるものではない。使うときは製品のラベルの適用と使用方法に従うこと。 Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "note_en": "Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "events": [
+   {
+    "date": "2025-11-01",
+    "type": "迎え入れ",
+    "type_en": "Acquisition",
+    "note": ""
+   },
+   {
+    "date": "2025-12-07",
+    "type": "植替え",
+    "type_en": "Repotting",
+    "note": "雑木用土　鉢底は鉢底用土　プリステラ90黒　根剪定なし、根洗あり",
+    "note_en": "Deciduous-tree mix; pot bottom: bottom-layer substrate; Prestera 90 black; no root pruning; roots washed"
+   },
+   {
+    "date": "2025-12-25",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "新芽1本確認",
+    "note_en": "1 new shoot seen"
+   },
+   {
+    "date": "2026-03-21",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "シダ棚管理",
+    "note_en": "Kept on the fern shelf"
+   },
+   {
+    "date": "2026-05-08",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "2025.12に植替え後、枝が全て折れて、その後発芽したが、成長がなかった。解除前確認で枝が緑色であったため、様子を見ることに",
+    "note_en": "After repotting in 2025-12 all branches broke; it sprouted afterwards but did not grow. At the check before releasing it the branches were green, so it is being watched"
+   },
+   {
+    "date": "2026-05-08",
+    "type": "移動",
+    "type_en": "Moved",
+    "note": "屋外特設フロアへ移動",
+    "note_en": "Moved to the special outdoor floor"
+   },
+   {
+    "date": "2026-12-20",
+    "type": "登録を外した",
+    "type_en": "Removed from the register",
+    "note": "枯死",
+    "note_en": "Dead"
+   }
+  ]
+ },
+ "purchase": {
+  "origin": "observed",
+  "source": "店14",
+  "source_en": "Shop 14",
+  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined.",
+  "note_en": "Purchase source as a code (店01…, 'Shop 01…'); the mapping to real shops is not published. own_propagation = own propagation, gift = gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
+ },
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-28 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-28 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
+  "author": "寧樹庵 (Yasukian)",
+  "author_en": "Yasukian (寧樹庵)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0",
+  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors.",
+  "disclaimer_en": "We take great care to keep the data accurate, but the records and computed values may contain errors."
+ },
+ "translation": {
+  "original_language": "ja",
+  "authoritative": "ja",
+  "fields": "Every Japanese text field k has an English translation in k_en (a list for lists). / 日本語の欄 k の英訳は k_en。",
+  "origin": "ai_translated",
+  "translator": "Claude (Anthropic), translated once and stored; reviewed terms are in the glossary",
+  "note": "English text is a machine translation of the grower's Japanese records and texts. The Japanese original is authoritative; when in doubt, read it. Numbers, dates and measured values are not translated and are identical. 英訳は AI による翻訳。原文（日本語）が正。数値・日付・実測値は訳していない。",
+  "glossary": "https://yasukian.github.io/hitohachi-zukan/glossary.json"
+ }
+}

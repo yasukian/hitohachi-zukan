@@ -1,0 +1,1116 @@
+{
+ "id": 259,
+ "name": "Dialaeliocattleya Multiplicity 'Cherry Angel'",
+ "scientific_name": "Dialaeliocattleya Multiplicity 'Cherry Angel'",
+ "category": "洋ラン",
+ "category_en": "Tropical orchids",
+ "kind": "カトレアの仲間",
+ "kind_en": "Cattleya alliance",
+ "family": "ラン科",
+ "family_en": "Orchidaceae",
+ "genus": "ディアレリオカトレア属（Dialaeliocattleya）",
+ "genus_en": "Genus Dialaeliocattleya",
+ "origin_region": "園芸交配種（親の属は中南米原産）",
+ "origin_region_en": "Horticultural hybrid (parent genera native to Central and South America)",
+ "acquired": "2026-01-11",
+ "location": "室内のラン棚（LEDの光）",
+ "location_en": "Indoor orchid rack (LED light)",
+ "pot": "プラ鉢 3号",
+ "pot_en": "Plastic pot size 3",
+ "description": {
+  "origin": "ai_written",
+  "license": "CC-BY-SA-4.0",
+  "text": "カトレアの仲間に、中米の小型ラン（旧ディアクリウム属）を掛け合わせて生まれた交配種。株は小ぶりで、淡い桃色の花びらと、白い唇弁の奥の黄色が上品に映える。この株は2026年1月に迎えた直後に咲き、11月にふたたび3輪を咲かせた。12月に入っても2輪が咲き、別の新芽の先にはつぼみが控えている。鉢のまわりに白い根がたくさん伸びているのは、よく育っているしるしである。",
+  "text_en": "A hybrid made by crossing the Cattleya alliance with a small Central American orchid (formerly the genus Diacrium). The plant is compact, and its pale pink petals and the yellow deep inside the white lip look elegant. This plant flowered right after it was acquired in January 2026 and bloomed again with 3 flowers in November. Two flowers are still open in December, and buds are waiting at the tip of another new shoot. The many white roots growing around the pot are a sign that it is growing well.",
+  "trivia": [
+   "ラン科は花を咲かせる植物のなかで最大級の科で、約2万8千種が知られる。野生のランだけで、鳥類の種数のおよそ2倍半にあたる。",
+   "カトレアの名は、19世紀の英国の園芸家ウィリアム・カトレイにちなむ。彼の温室で咲いた株をもとに属が名づけられた。",
+   "根の白い部分は「ベラメン」と呼ばれるスポンジ状の層。雨や霧をすばやく吸い込み、ぬれると緑色に透ける。"
+  ],
+  "trivia_en": [
+   "The orchid family is among the largest families of flowering plants, with about 28,000 known species. Wild orchids alone number about two and a half times the number of bird species.",
+   "The name Cattleya honours William Cattley, a 19th-century English horticulturist. The genus was named from a plant that flowered in his greenhouse.",
+   "The white part of the roots is a spongy layer called velamen. It quickly absorbs rain and mist and turns translucent green when wet."
+  ]
+ },
+ "current_status": {
+  "origin": "observed",
+  "date": "2026-12-27",
+  "text": "別バルブの4輪中4輪開花",
+  "text_en": "4 of 4 flowers open on another bulb"
+ },
+ "flowering": {
+  "origin": "observed",
+  "about": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered. 花・つぼみ・花茎に触れた観察の記録。detected は文からの機械判定で、誤ることがある。",
+  "about_en": "Notes from the grower that mention flowers, buds or flower stalks. \"detected\" is a keyword-based classification of each note and can be wrong: read the note. A note being listed here does NOT mean the plant flowered.",
+  "bloom_recorded": true,
+  "current_state_last_45_days": {
+   "state": "blooming",
+   "as_of": "2026-12-27"
+  },
+  "events": [
+   {
+    "date": "2026-01-14",
+    "detected": "blooming",
+    "note": "開花",
+    "note_en": "Flowering"
+   },
+   {
+    "date": "2026-02-09",
+    "detected": "blooming",
+    "note": "満開キープ",
+    "note_en": "Full bloom continues"
+   },
+   {
+    "date": "2026-02-13",
+    "detected": "ended",
+    "note": "花終了　花芽を切る",
+    "note_en": "Flowering over; flower spike cut"
+   },
+   {
+    "date": "2026-09-26",
+    "detected": "bud_or_spike",
+    "note": "シースの中の花芽を確認",
+    "note_en": "Flower bud seen inside the sheath"
+   },
+   {
+    "date": "2026-10-27",
+    "detected": "bud_or_spike",
+    "note": "花芽確認　5cm",
+    "note_en": "Flower bud seen, 5 cm"
+   },
+   {
+    "date": "2026-11-02",
+    "detected": "bud_or_spike",
+    "note": "茎の先から花茎2〜3本が伸び、先端の蕾の塊は緑色で張りあり（10/27の花芽5cmから伸長）　別の茎の頂部に赤褐色の新しいシース（または新葉）1つ　白い気根が鉢の周囲に多数伸び根は良好",
+    "note_en": "2–3 flower stems extend from the stem tip; the clusters of buds at the tips are green and firm (extended from the 5 cm flower bud of 10/27). One new reddish-brown sheath (or new leaf) at the top of another stem. Many white aerial roots extend around the pot; roots good"
+   },
+   {
+    "date": "2026-11-11",
+    "detected": "blooming",
+    "note": "3輪中2輪開花中　花は淡い桃色で唇弁は白く喉が黄色　別の茎の頂部に緑色で先端が紫色のつぼみ1つ　葉は緑色で張りあり　白い気根が鉢の周囲に多数伸びている　リビングで観賞中",
+    "note_en": "2 of 3 flowers open. Flowers pale pink, lip white with a yellow throat. At the top of another stem, 1 green bud with a purple tip. Leaves green and firm. Many white aerial roots extend around the pot. On display in the living room"
+   },
+   {
+    "date": "2026-11-17",
+    "detected": "blooming",
+    "note": "3輪中3輪開花中",
+    "note_en": "3 of 3 flowers open"
+   },
+   {
+    "date": "2026-12-03",
+    "detected": "blooming",
+    "note": "2輪開花（淡いピンク）、ほかの新芽の先につぼみ　白い根が多数、鉢の外まで伸びる",
+    "note_en": "2 flowers open (pale pink); buds at the tips of other new shoots. Many white roots, growing out of the pot"
+   },
+   {
+    "date": "2026-12-14",
+    "detected": "blooming",
+    "note": "3輪中2輪は終了　1輪開花中　別のバルブから4輪中1輪開花",
+    "note_en": "2 of 3 flowers finished, 1 open. On another pseudobulb, 1 of 4 flowers open"
+   },
+   {
+    "date": "2026-12-17",
+    "detected": "blooming",
+    "note": "淡い藤色の花が1輪開花中、蕾2つ（12/14 は別のバルブで4輪中1輪開花）　白い根が鉢の外へ多数　葉1枚に黒褐色の斑点がまとまる　全景写真からの所見",
+    "note_en": "1 pale wisteria-lilac flower open, 2 buds (on 12/14, 1 of 4 flowers open on another pseudobulb). Many white roots outside the pot. A cluster of black-brown spots on 1 leaf. Observation from the whole-plant photo"
+   },
+   {
+    "date": "2026-12-23",
+    "detected": "blooming",
+    "note": "別バルブの4輪中3輪開花",
+    "note_en": "3 of 4 flowers open on another bulb"
+   },
+   {
+    "date": "2026-12-23",
+    "detected": "blooming",
+    "note": "3輪開花、蕾1つ：1本の花茎に淡い藤桃色の花2輪と蕾1つ、別の花茎とみられる位置にほぼ白の花1輪（唇弁の縁だけ淡い藤色）　唇弁は白〜淡い黄色で、喉に紫褐色の点の筋　葉1枚に黒紫色の斑点がまとまる（12/17 と同様）　白い根が鉢の外へ多数　…",
+    "note_en": "3 flowers open, 1 bud: on one spike, 2 pale lilac-pink flowers and 1 bud; at what seems to be another spike, 1 almost white flower (only the lip edge pale lilac). Lip white to pale yellow with lines of purple-brown dots in the throat. A cluster of black-purple spots on one leaf (as on 12/17). Many white roots outside the pot …"
+   },
+   {
+    "date": "2026-12-27",
+    "detected": "blooming",
+    "note": "別バルブの4輪中4輪開花",
+    "note_en": "4 of 4 flowers open on another bulb"
+   }
+  ]
+ },
+ "history": {
+  "origin": "observed",
+  "license_of_notes": "CC-BY-SA-4.0",
+  "note": "農薬・資材の名前が出てくる記録は、栽培者が使った事実の記録で、使い方を勧めるものではない。使うときは製品のラベルの適用と使用方法に従うこと。 Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "note_en": "Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.",
+  "events": [
+   {
+    "date": "2026-01-11",
+    "type": "迎え入れ",
+    "type_en": "Acquisition",
+    "note": ""
+   },
+   {
+    "date": "2026-01-14",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "開花",
+    "note_en": "Flowering"
+   },
+   {
+    "date": "2026-01-19",
+    "type": "展示",
+    "type_en": "Display",
+    "note": "展示先での展示のため移動・展示（1/26まで）",
+    "note_en": "Moved to and displayed at the display site (until 1/26)"
+   },
+   {
+    "date": "2026-02-09",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "満開キープ",
+    "note_en": "Full bloom continues"
+   },
+   {
+    "date": "2026-02-13",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "花終了　花芽を切る",
+    "note_en": "Flowering over; flower spike cut"
+   },
+   {
+    "date": "2026-03-21",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "新芽成長中",
+    "note_en": "New shoot growing"
+   },
+   {
+    "date": "2026-04-15",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "新芽2cm",
+    "note_en": "New shoot, 2 cm"
+   },
+   {
+    "date": "2026-04-17",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "新芽1つ確認　1.5cm",
+    "note_en": "1 new shoot seen, 1.5 cm"
+   },
+   {
+    "date": "2026-05-07",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "新芽、葉が展開　5cm",
+    "note_en": "New shoot; leaves unfolding, 5 cm"
+   },
+   {
+    "date": "2026-05-28",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "根張りが強い　新芽9cm　新根確認",
+    "note_en": "Strong root system; new shoot 9 cm; new roots seen"
+   },
+   {
+    "date": "2026-05-28",
+    "type": "剪定",
+    "type_en": "Pruning",
+    "note": "古い根を除去",
+    "note_en": "Old roots removed"
+   },
+   {
+    "date": "2026-07-15",
+    "type": "剪定",
+    "type_en": "Pruning",
+    "note": "雑草の除去　枯根の除去　薄皮の除去",
+    "note_en": "Weeds removed; dead roots removed; thin outer skin removed"
+   },
+   {
+    "date": "2026-09-26",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "シースの中の花芽を確認",
+    "note_en": "Flower bud seen inside the sheath"
+   },
+   {
+    "date": "2026-10-27",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "花芽確認　5cm",
+    "note_en": "Flower bud seen, 5 cm"
+   },
+   {
+    "date": "2026-11-02",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "茎の先から花茎2〜3本が伸び、先端の蕾の塊は緑色で張りあり（10/27の花芽5cmから伸長）　別の茎の頂部に赤褐色の新しいシース（または新葉）1つ　白い気根が鉢の周囲に多数伸び根は良好",
+    "note_en": "2–3 flower stems extend from the stem tip; the clusters of buds at the tips are green and firm (extended from the 5 cm flower bud of 10/27). One new reddish-brown sheath (or new leaf) at the top of another stem. Many white aerial roots extend around the pot; roots good"
+   },
+   {
+    "date": "2026-11-11",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "3輪中2輪開花中　花は淡い桃色で唇弁は白く喉が黄色　別の茎の頂部に緑色で先端が紫色のつぼみ1つ　葉は緑色で張りあり　白い気根が鉢の周囲に多数伸びている　リビングで観賞中",
+    "note_en": "2 of 3 flowers open. Flowers pale pink, lip white with a yellow throat. At the top of another stem, 1 green bud with a purple tip. Leaves green and firm. Many white aerial roots extend around the pot. On display in the living room"
+   },
+   {
+    "date": "2026-11-17",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "3輪中3輪開花中",
+    "note_en": "3 of 3 flowers open"
+   },
+   {
+    "date": "2026-12-03",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "2輪開花（淡いピンク）、ほかの新芽の先につぼみ　白い根が多数、鉢の外まで伸びる",
+    "note_en": "2 flowers open (pale pink); buds at the tips of other new shoots. Many white roots, growing out of the pot"
+   },
+   {
+    "date": "2026-12-14",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "3輪中2輪は終了　1輪開花中　別のバルブから4輪中1輪開花",
+    "note_en": "2 of 3 flowers finished, 1 open. On another pseudobulb, 1 of 4 flowers open"
+   },
+   {
+    "date": "2026-12-17",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "淡い藤色の花が1輪開花中、蕾2つ（12/14 は別のバルブで4輪中1輪開花）　白い根が鉢の外へ多数　葉1枚に黒褐色の斑点がまとまる　全景写真からの所見",
+    "note_en": "1 pale wisteria-lilac flower open, 2 buds (on 12/14, 1 of 4 flowers open on another pseudobulb). Many white roots outside the pot. A cluster of black-brown spots on 1 leaf. Observation from the whole-plant photo"
+   },
+   {
+    "date": "2026-12-23",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "別バルブの4輪中3輪開花",
+    "note_en": "3 of 4 flowers open on another bulb"
+   },
+   {
+    "date": "2026-12-23",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "3輪開花、蕾1つ：1本の花茎に淡い藤桃色の花2輪と蕾1つ、別の花茎とみられる位置にほぼ白の花1輪（唇弁の縁だけ淡い藤色）　唇弁は白〜淡い黄色で、喉に紫褐色の点の筋　葉1枚に黒紫色の斑点がまとまる（12/17 と同様）　白い根が鉢の外へ多数　写真からの所見（Claudeが観察）",
+    "note_en": "3 flowers open, 1 bud: on one spike, 2 pale lilac-pink flowers and 1 bud; at what seems to be another spike, 1 almost white flower (only the lip edge pale lilac). Lip white to pale yellow with lines of purple-brown dots in the throat. A cluster of black-purple spots on one leaf (as on 12/17). Many white roots outside the pot. Findings from photos (observed by Claude)"
+   },
+   {
+    "date": "2026-12-27",
+    "type": "観察",
+    "type_en": "Observation",
+    "note": "別バルブの4輪中4輪開花",
+    "note_en": "4 of 4 flowers open on another bulb"
+   }
+  ]
+ },
+ "watering": {
+  "origin": "observed",
+  "window_days": 56,
+  "events": [
+   {
+    "date": "2026-11-03",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-04",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-05",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-06",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-07",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-08",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-09",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-10",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-11",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-12",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-13",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-14",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-15",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-16",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-17",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-18",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-19",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-21",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-22",
+    "action": "misted",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-24",
+    "action": "misted",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-25",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-26",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-27",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-29",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-11-30",
+    "action": "misted",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-02",
+    "action": "misted",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-03",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-04",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-05",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-06",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-07",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-09",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-10",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-11",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-13",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-16",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-17",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-19",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-20",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-21",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-22",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-23",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-25",
+    "action": "watered",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-26",
+    "action": "watered_with_fertilizer",
+    "basis": "individual"
+   },
+   {
+    "date": "2026-12-27",
+    "action": "watered",
+    "basis": "individual"
+   }
+  ],
+  "note": "basis: individual＝その鉢として記録した灌水、bulk＝「屋外の全鉢」などまとめて記録した灌水を、その日に対象だった鉢（置き場は移動の記録から決めた）に展開したもの、rain＝屋外の鉢で雨の日を灌水として数えたもの（屋根の下で雨が当たらない棚の鉢は除く。12/28 から）。 basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered (except pots on shelves under a roof that rain does not reach; from 12/28).",
+  "note_en": "basis: individual = recorded for this pot; bulk = a bulk record (e.g. \"all outdoor pots\", code) expanded to the pots that were targets that day (location taken from move records); rain = outdoor pot on a rainy day, counted as watered (except pots on shelves under a roof that rain does not reach; from 12/28).",
+  "count_30d": 20,
+  "mean_interval_days_30d": 1.5,
+  "last": "2026-12-27",
+  "leaf_misting": {
+   "origin": "observed",
+   "counted_as_watering": false,
+   "records_since": "2026-12-28",
+   "daily": [
+    {
+     "date": "2026-12-28",
+     "times": 1
+    }
+   ],
+   "count_total": 1,
+   "count_30d": 1,
+   "last": "2026-12-28",
+   "note": "葉水（霧吹きで葉にかけた水）の鉢ごとの記録。灌水には数えず、events・count_30d・mean_interval_days_30d には入らない。記録は 2026-12-28 から（葉水を始めたのが最近のため、それより前は載せない）。記録がない日は、かけていないとは限らない（leaf_misting がない鉢も同じ）。その日の記録が途中の日（書き出しの日）は回数が後で増えることがある。",
+   "note_en": "Per-pot records of leaf misting (water sprayed onto the leaves). Misting is not counted as watering and is not included in events, count_30d or mean_interval_days_30d. Records start on 2026-12-28 (misting began only recently, so nothing earlier is included). A day without a record does not necessarily mean the pot was not misted (the same applies to pots without leaf_misting). On a day whose records were still in progress at export (the export date), the count may increase later."
+  }
+ },
+ "fertilizer": {
+  "origin": "observed",
+  "records": {
+   "liq": [
+    {
+     "a": "2026-05-04",
+     "b": "2026-06-05",
+     "n": 22,
+     "r": 24,
+     "t": "ハイポネックス 3000倍",
+     "t_en": "Hyponex 1:3000"
+    },
+    {
+     "a": "2026-05-16",
+     "b": "2026-05-16",
+     "n": 1,
+     "r": 1,
+     "t": "ハイポネックス 2000倍",
+     "t_en": "Hyponex 1:2000"
+    },
+    {
+     "a": "2026-06-09",
+     "b": "2026-06-09",
+     "n": 1,
+     "r": 1,
+     "t": "ガビオタ 6000倍＋HB-101 60000倍",
+     "t_en": "Gaviota 1:6000 + HB-101 1:60000"
+    },
+    {
+     "a": "2026-06-10",
+     "b": "2026-06-14",
+     "n": 2,
+     "r": 2,
+     "t": "ガビオタ 2000倍＋HB-101 5000倍",
+     "t_en": "Gaviota 1:2000 + HB-101 1:5000"
+    },
+    {
+     "a": "2026-06-12",
+     "b": "2026-06-13",
+     "n": 2,
+     "r": 2,
+     "t": "ガビオタneo 4000倍",
+     "t_en": "Gaviota neo 1:4000"
+    },
+    {
+     "a": "2026-09-26",
+     "b": "2026-10-05",
+     "n": 10,
+     "r": 10,
+     "t": "ガビオタ 4000倍＋HB-101 10000倍",
+     "t_en": "Gaviota 1:4000 + HB-101 1:10000"
+    },
+    {
+     "a": "2026-10-07",
+     "b": "2026-10-16",
+     "n": 7,
+     "r": 7,
+     "t": "ガビオタ 5000倍＋HB-101 10000倍",
+     "t_en": "Gaviota 1:5000 + HB-101 1:10000"
+    },
+    {
+     "a": "2026-10-17",
+     "b": "2026-11-19",
+     "n": 18,
+     "r": 18,
+     "t": "ガビオタ 5000倍＋硫酸マグネシウム 16666倍＋HB-101 10000倍",
+     "t_en": "Gaviota 1:5000 + magnesium sulfate 1:16666 + HB-101 1:10000",
+     "h": [
+      "霧吹き",
+      ""
+     ],
+     "h_en": [
+      "Misting",
+      ""
+     ]
+    },
+    {
+     "a": "2026-12-04",
+     "b": "2026-12-06",
+     "n": 2,
+     "r": 2,
+     "t": "OATハウスA処方 0.4倍濃度",
+     "t_en": "OAT House A formula, 0.4× strength",
+     "h": [
+      "霧吹き",
+      ""
+     ],
+     "h_en": [
+      "Misting",
+      ""
+     ],
+     "ec": [
+      1178,
+      1392
+     ],
+     "un": 1
+    },
+    {
+     "a": "2026-12-09",
+     "b": "2026-12-26",
+     "n": 5,
+     "r": 5,
+     "t": "OATハウスA処方 0.4単位",
+     "t_en": "OAT House A formula, 0.4 units",
+     "ec": [
+      1050,
+      1100
+     ],
+     "un": 0
+    }
+   ],
+   "ev": [
+    [
+     "2026-04-15",
+     "施肥",
+     "モルコート　1g"
+    ],
+    [
+     "2026-12-18",
+     "施肥解除",
+     "モルコートを除去（カゴ入り。12/17 に開始し 12/18 に番号を報告、時刻は報告の時刻）"
+    ]
+   ],
+   "nn": [
+    "2026-05-19",
+    "2026-05-19",
+    1
+   ],
+   "rule": "4回に1回",
+   "rule_en": "Once every 4 times"
+  }
+ },
+ "ppfd": {
+  "origin": "measured",
+  "date": "2026-12-27",
+  "umol_m2_s": 313,
+  "instrument": "PAR メーター（光量子計）",
+  "instrument_en": "PAR (quantum) meter",
+  "method": "水平（計器の受光面を水平にし、葉の平均の高さで測る）",
+  "method_en": "Horizontal (sensor face held level, at the average height of the leaves)",
+  "status": "current_location",
+  "status_note": "current_location＝今の場所でその鉢を測った値、before_move＝移動する前の場所の値（移動後はまだ測っていない）、before_lighting_change＝棚の LED や目盛を変える前の値、location_value＝その鉢が今いる升の値。",
+  "status_note_en": "current_location = measured on this pot at its current place; before_move = value from the place before it was moved (not yet measured since); before_lighting_change = value from before the rack LED or its dimmer setting was changed; location_value = value of the slot the pot is in now."
+ },
+ "light": {
+  "origin": "derived",
+  "method": "PAR メーター（光量子計）DANOPLUS で測った光合成有効光量子束密度（PPFD）から、置き場ごとに日積算光量子量（DLI）を推定。rank A/B/C は根拠の確かさ",
+  "method_en": "Daily light integral (DLI) estimated per location from photosynthetic photon flux density (PPFD) measured with a DANOPLUS PAR (quantum) meter. Rank A/B/C indicates how firm the basis is",
+  "unit": "mol/m2/day",
+  "daily": [
+   {
+    "date": "2026-11-08",
+    "dli": 18.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-09",
+    "dli": 18.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-11-10",
+    "dli": 18.7,
+    "rank": "C"
+   },
+   {
+    "date": "2026-12-16",
+    "dli": 14.2,
+    "rank": "C"
+   },
+   {
+    "date": "2026-12-17",
+    "dli": 14.8,
+    "rank": "C"
+   },
+   {
+    "date": "2026-12-18",
+    "dli": 14.2,
+    "rank": "C"
+   },
+   {
+    "date": "2026-12-19",
+    "dli": 16.5,
+    "rank": "C"
+   },
+   {
+    "date": "2026-12-20",
+    "dli": 15.3,
+    "rank": "C"
+   },
+   {
+    "date": "2026-12-21",
+    "dli": 15.0,
+    "rank": "C"
+   },
+   {
+    "date": "2026-12-22",
+    "dli": 14.5,
+    "rank": "C"
+   },
+   {
+    "date": "2026-12-23",
+    "dli": 13.6,
+    "rank": "C"
+   },
+   {
+    "date": "2026-12-24",
+    "dli": 12.8,
+    "rank": "C"
+   },
+   {
+    "date": "2026-12-25",
+    "dli": 15.1,
+    "rank": "C"
+   },
+   {
+    "date": "2026-12-26",
+    "dli": 15.9,
+    "rank": "C"
+   }
+  ],
+  "total": 218.1,
+  "mean": 15.58,
+  "days_with_value": 14,
+  "last_30_days": {
+   "window_days": 30,
+   "from": "2026-11-29",
+   "to": "2026-12-28",
+   "days_with_value": 11,
+   "total_mol_m2": 162.1,
+   "mean_mol_m2_day": 14.7,
+   "min_mol_m2_day": 12.8,
+   "max_mol_m2_day": 16.5,
+   "rank_days": {
+    "A": 0,
+    "B": 0,
+    "C": 11
+   },
+   "includes_outdoor": false,
+   "days_not_counted": {
+    "other": 18,
+    "no_lighting_log": 1
+   },
+   "note": "直近30日の積算光量（mol/m²）が主の値。値のない日は推定で埋めず、合計・平均・最小・最大に入れない（days_not_counted がその内訳: no_lighting_log＝点灯の記録が欠けた日、under_winter_cover_not_measured＝冬の不織布の中で未実測、partial_day＝一日の一部しか分からない日）。積算は届いた光の量で、植物が使えた量とは限らない。",
+   "note_en": "The main value is the light integral over the last 30 days (mol/m²). Days without a value are not filled in by estimation and are left out of the total, mean, min and max (days_not_counted gives the breakdown: no_lighting_log = days with a gap in the lighting log, under_winter_cover_not_measured = inside the winter fleece cover, not yet measured, partial_day = only part of the day is known). The integral is the light that arrived, not necessarily the light the plant could use.",
+   "ppfd_basis": {
+    "origin": "derived",
+    "values": [
+     {
+      "umol_m2_s": 241,
+      "measured_on": "2026-11-24",
+      "days_used": 11,
+      "source": "other_pot_same_position",
+      "hanging": false
+     }
+    ],
+    "days_old_or_hanging": 11,
+    "mostly_estimate_from_earlier_measurement": true,
+    "remeasured_later": null,
+    "note": "室内の積算光量は、一度測った PPFD（PAR メーター、水平）を次に測るまで毎日使い続けた計算で、毎日の実測ではない。values は使った値・測った日・使った日数（新しい日に使った順）。source: this_pot＝この鉢の値、location_value＝置き場所の値、other_pot_same_position＝同じ位置の別の鉢の値、shelf_average＝棚の平均（測った日なし）。hanging＝吊りの位置の値。days_old_or_hanging＝測って14日以上たった値か、吊りの位置の1点の値を使った日の数。これが値のある日の半分を超える鉢は mostly_estimate_from_earlier_measurement を true にした（14日と半分は Claude が置いた線）。remeasured_later＝同じ場所で後から測り直した値。限界: 11/24 の照明の目盛は不明。吊りの鉢は照明との距離の記録がない。同じ場所で測り直した比（後÷前）は、棚置き36組で中央 1.05（0.51〜2.43）、吊り7組で中央 0.76（0.35〜1.14）。上限を超えた日数と頭打ちの積算も同じ PPFD から出ているので、同じ限界がある。",
+    "note_en": "Indoor light integrals are calculated by using a measured PPFD (PAR meter, horizontal) every day until the next measurement; they are not daily measurements. values lists the value used, the date it was measured and the number of days it was used (most recent first). source: this_pot = this pot's value; location_value = the value of the location; other_pot_same_position = another pot's value at the same position; shelf_average = shelf average (no measurement date). hanging = value at a hanging position. days_old_or_hanging = days using a value measured 14 or more days earlier, or a single-point value at a hanging position. Where this exceeds half the days with a value, mostly_estimate_from_earlier_measurement is true (14 days and one half are thresholds set by Claude). remeasured_later = a value measured later at the same place. Limitations: the lighting dimmer setting on 11/24 is unknown. For hanging pots the distance to the light is not recorded. Ratios of re-measurements at the same place (later ÷ earlier): shelf pots, 36 pairs, median 1.05 (0.51–2.43); hanging pots, 7 pairs, median 0.76 (0.35–1.14). Days over the limit and the capped integral come from the same PPFD, so they share these limitations."
+   },
+   "capped_at_limit": {
+    "origin": "derived",
+    "limit_origin": "ai_set",
+    "reference_only": true,
+    "plant_type": "カトレア類",
+    "plant_type_en": "Cattleya group",
+    "limit_mol_m2_day": 25,
+    "suitable_range_mol_m2_day": [
+     12,
+     18
+    ],
+    "limit_basis": "range_from_growing_guides_limit_set_by_claude",
+    "limit_basis_note": "range_from_growing_guides_limit_set_by_claude＝適した範囲は栽培資料（First Rays ほか）、上限は Claude の設定。range_and_limit_estimated_by_claude＝範囲も上限も Claude の推定。outdoor_summer_leaf_burn_guide_set_by_claude＝屋外の夏の葉焼けを避ける目安（Claude の設定。冬に合うかは未確認）。no_category＝区分がない・休眠の種類で上限を置いていない。no_limit_set＝この種類にはまだ上限を決めていない。上限の数字を載せた文献は見つかっていない。",
+    "limit_basis_note_en": "range_from_growing_guides_limit_set_by_claude = the suitable range is from growing guides (First Rays and others); the limit was set by Claude. range_and_limit_estimated_by_claude = both the range and the limit are Claude's estimates. outdoor_summer_leaf_burn_guide_set_by_claude = a guide for avoiding leaf burn outdoors in summer (set by Claude; whether it fits winter is unconfirmed). no_category = no category, or a dormant type, so no limit is set. no_limit_set = no limit has been decided for this type yet. No literature giving a numeric upper limit has been found.",
+    "total_capped_mol_m2": 162.1,
+    "days_over_limit": 0,
+    "note": "参考値。日ごとの DLI を上限で切ってから30日分を足した値（丸める前の値で計算）。値のない日と一部だけの日は入れない（日数は days_with_value）。上限と等しい日は超えた日に数えない。上限は葉の傷みを避けるための線で、光合成が頭打ちになる点ではないので、「実効値」ではない。主の値は total_mol_m2（届いた光の実測にもとづく積算）。上限のない鉢は limit_mol_m2_day・total_capped_mol_m2・days_over_limit を null にしている（0 ではない）。",
+    "note_en": "Reference value. Each day's DLI is cut at the limit before the 30 days are added up (calculated on unrounded values). Days with no value and partial days are not included (the day count is days_with_value). A day equal to the limit is not counted as over. The limit is a line for avoiding leaf damage, not the point where photosynthesis saturates, so this is not an \"effective\" DLI. The main value is total_mol_m2 (the integral of light that arrived, based on measurement). For plants without a limit, limit_mol_m2_day, total_capped_mol_m2 and days_over_limit are null (not 0)."
+   }
+  }
+ },
+ "purchase": {
+  "origin": "observed",
+  "source": "店40",
+  "source_en": "Shop 40",
+  "note": "購入元を記号（店01〜）で示す。記号と実在の店との対応は公開しない。own_propagation＝自家増殖、gift＝譲渡、空欄＝記録なし。即売会では出品した店・生産者を購入元とする。胡蝶蘭43鉢のうち17鉢は同じ店（店59）から購入しており、店ごとの不調の件数の差は主に購入数の差による。購入元と生育・症状の因果関係は調べていない。 Purchase source as a code (店01…); the mapping to real shops is not published. own_propagation, gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined.",
+  "note_en": "Purchase source as a code (店01…, 'Shop 01…'); the mapping to real shops is not published. own_propagation = own propagation, gift = gift, empty = no record. At sales events the exhibiting shop or grower is the source. 17 of 43 Phalaenopsis pots came from the same shop (店59); differences in problem counts between shops mainly reflect how many plants came from each. No causal link between source and growth or symptoms has been examined."
+ },
+ "photos": [
+  {
+   "path": "photos/259/20261223-01.jpg",
+   "taken_on": "2026-12-23",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/259/20261223-02.jpg",
+   "taken_on": "2026-12-23",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/259/20261223-03.jpg",
+   "taken_on": "2026-12-23",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/259/20261223-04.jpg",
+   "taken_on": "2026-12-23",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/259/20261223-05.jpg",
+   "taken_on": "2026-12-23",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/259/20261223-06.jpg",
+   "taken_on": "2026-12-23",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/259/20261223-07.jpg",
+   "taken_on": "2026-12-23",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/259/20261203-01.jpg",
+   "taken_on": "2026-12-03",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/259/20261203-02.jpg",
+   "taken_on": "2026-12-03",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/259/20261203-03.jpg",
+   "taken_on": "2026-12-03",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/259/20261203-04.jpg",
+   "taken_on": "2026-12-03",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/259/20261203-05.jpg",
+   "taken_on": "2026-12-03",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/259/20261203-06.jpg",
+   "taken_on": "2026-12-03",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/259/20261203-07.jpg",
+   "taken_on": "2026-12-03",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/259/20261111-01.jpg",
+   "taken_on": "2026-11-11",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/259/20261111-02.jpg",
+   "taken_on": "2026-11-11",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": true
+  },
+  {
+   "path": "photos/259/20261111-03.jpg",
+   "taken_on": "2026-11-11",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/259/20261111-04.jpg",
+   "taken_on": "2026-11-11",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/259/20261111-05.jpg",
+   "taken_on": "2026-11-11",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/259/20261111-06.jpg",
+   "taken_on": "2026-11-11",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/259/20261111-07.jpg",
+   "taken_on": "2026-11-11",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/259/20261111-08.jpg",
+   "taken_on": "2026-11-11",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/259/20261111-09.jpg",
+   "taken_on": "2026-11-11",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/259/20261111-10.jpg",
+   "taken_on": "2026-11-11",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/259/20261111-11.jpg",
+   "taken_on": "2026-11-11",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/259/20261111-12.jpg",
+   "taken_on": "2026-11-11",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/259/20261111-13.jpg",
+   "taken_on": "2026-11-11",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/259/20261111-14.jpg",
+   "taken_on": "2026-11-11",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/259/20261102-01.jpg",
+   "taken_on": "2026-11-02",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/259/20261102-02.jpg",
+   "taken_on": "2026-11-02",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/259/20261102-03.jpg",
+   "taken_on": "2026-11-02",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/259/20261102-04.jpg",
+   "taken_on": "2026-11-02",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/259/20261102-05.jpg",
+   "taken_on": "2026-11-02",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/259/20261102-06.jpg",
+   "taken_on": "2026-11-02",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  },
+  {
+   "path": "photos/259/20261102-07.jpg",
+   "taken_on": "2026-11-02",
+   "origin": "photo",
+   "license": "CC-BY-SA-4.0",
+   "main": false
+  }
+ ],
+ "photos_note": "写真の背景のグレーシートは、ホワイトバランスを補正するための基準として意図的に写している。金属製の直尺（金尺）が写っている写真は、株の大きさの目安として置いたもの（写真の解像度によっては目盛りを読めないことがある）。写真は撮影情報（EXIF）を付けずに保存している。 The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
+ "photos_note_en": "The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
+ "credit": {
+  "source": "寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), 2026-12-28 版, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475（数値 CC BY 4.0／文章・写真 CC BY-SA 4.0）",
+  "source_en": "Yasukian (寧樹庵), \"Hitohachi Zukan\" (You and the Plants and the CPS), 2026-12-28 edition, https://yasukian.github.io/hitohachi-zukan/, https://doi.org/10.5281/zenodo.24967475 (numeric data CC BY 4.0 / texts and photos CC BY-SA 4.0)",
+  "author": "寧樹庵 (Yasukian)",
+  "author_en": "Yasukian (寧樹庵)",
+  "license_numeric_data": "CC-BY-4.0",
+  "license_text_and_photos": "CC-BY-SA-4.0",
+  "disclaimer": "データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors.",
+  "disclaimer_en": "We take great care to keep the data accurate, but the records and computed values may contain errors."
+ },
+ "translation": {
+  "original_language": "ja",
+  "authoritative": "ja",
+  "fields": "Every Japanese text field k has an English translation in k_en (a list for lists). / 日本語の欄 k の英訳は k_en。",
+  "origin": "ai_translated",
+  "translator": "Claude (Anthropic), translated once and stored; reviewed terms are in the glossary",
+  "note": "English text is a machine translation of the grower's Japanese records and texts. The Japanese original is authoritative; when in doubt, read it. Numbers, dates and measured values are not translated and are identical. 英訳は AI による翻訳。原文（日本語）が正。数値・日付・実測値は訳していない。",
+  "glossary": "https://yasukian.github.io/hitohachi-zukan/glossary.json"
+ }
+}
