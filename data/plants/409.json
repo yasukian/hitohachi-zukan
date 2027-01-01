@@ -704,35 +704,7 @@
    "main": true
   },
   {
-   "path": "photos/409/20261203-02.jpg",
-   "taken_on": "2026-12-03",
-   "origin": "photo",
-   "license": "CC-BY-SA-4.0",
-   "main": false
-  },
-  {
-   "path": "photos/409/20261203-03.jpg",
-   "taken_on": "2026-12-03",
-   "origin": "photo",
-   "license": "CC-BY-SA-4.0",
-   "main": false
-  },
-  {
-   "path": "photos/409/20261203-04.jpg",
-   "taken_on": "2026-12-03",
-   "origin": "photo",
-   "license": "CC-BY-SA-4.0",
-   "main": false
-  },
-  {
    "path": "photos/409/20261203-05.jpg",
-   "taken_on": "2026-12-03",
-   "origin": "photo",
-   "license": "CC-BY-SA-4.0",
-   "main": false
-  },
-  {
-   "path": "photos/409/20261203-06.jpg",
    "taken_on": "2026-12-03",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",

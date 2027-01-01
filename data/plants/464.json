@@ -656,20 +656,6 @@
  },
  "photos": [
   {
-   "path": "photos/464/20261204-01.jpg",
-   "taken_on": "2026-12-04",
-   "origin": "photo",
-   "license": "CC-BY-SA-4.0",
-   "main": false
-  },
-  {
-   "path": "photos/464/20261204-02.jpg",
-   "taken_on": "2026-12-04",
-   "origin": "photo",
-   "license": "CC-BY-SA-4.0",
-   "main": false
-  },
-  {
    "path": "photos/464/20261006-01.jpg",
    "taken_on": "2026-10-06",
    "origin": "photo",

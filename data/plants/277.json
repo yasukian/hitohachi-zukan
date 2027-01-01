@@ -1148,13 +1148,6 @@
    "main": false
   },
   {
-   "path": "photos/277/20261215-12.jpg",
-   "taken_on": "2026-12-15",
-   "origin": "photo",
-   "license": "CC-BY-SA-4.0",
-   "main": false
-  },
-  {
    "path": "photos/277/20261215-13.jpg",
    "taken_on": "2026-12-15",
    "origin": "photo",
@@ -1325,13 +1318,6 @@
   {
    "path": "photos/277/20261028-01.jpg",
    "taken_on": "2026-10-28",
-   "origin": "photo",
-   "license": "CC-BY-SA-4.0",
-   "main": false
-  },
-  {
-   "path": "photos/277/20261017-01.jpg",
-   "taken_on": "2026-10-17",
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": false
