@@ -13,6 +13,11 @@ and a read-only MCP server for AI agents.
 | `derived` | 実測からの計算値（DANOPLUS PAR メーター（光量子計）の PPFD からの DLI 推定など） / computed from measurements |
 | `ai_written` | Claude が書いた紹介文・豆知識 / text written by Claude |
 | `ai_translated` | Claude による英訳（`*_en` の欄。原文の日本語が正） / English translation by Claude (fields ending in `_en`; the Japanese original is authoritative) |
+| `grower_written` | 育て主が自分で書いた文 / text written by the grower |
+| `ai_set` | Claude が決めた設定値・推定値（実測ではない） / a setting or estimate chosen by Claude (not measured) |
+
+生育記録の文（`observed`）は育て主の記録です。Claude が書いた文は `ai_written`、英訳は `ai_translated` で区別しています。
+Notes in the care history (`observed`) are the grower's own records; texts by Claude are marked `ai_written`, translations `ai_translated`.
 
 ## 言語 / Languages
 記録の原文は日本語です。日本語の欄 `k` には英訳 `k_en` を並べています（Claude が訳して保存したもの。原文が正）。専門用語の対訳表は `data/glossary.csv`。
@@ -21,6 +26,9 @@ The records are in Japanese, and the Japanese is authoritative. Every Japanese t
 ## ご注意 / Note
 データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。
 We take great care to keep the data accurate, but the records and computed values may contain errors.
+
+写真について: 写真は撮影情報（EXIF。撮影の時刻や位置を含む）を付けずに保存しています。人の顔・住所・個人の名前・鉢の置き場の棚の番号は写真に出さず、室内で家の中がはっきり写る写真は外しています。値札や店の札は写っているままです（文字のデータには店名・値段を入れていません）。
+Photos are saved without EXIF metadata (including the time and place of shooting). Faces, addresses, personal names and the shelf numbers of pot locations are not shown, and indoor photos that clearly show the inside of the house are left out. Price tags and shop labels are left as they are (shop names and prices are not in the text data).
 
 農薬・資材の記録について: 農薬・資材の名前が出てくる記録は、栽培者が使った事実の記録で、使い方を勧めるものではない。使うときは製品のラベルの適用と使用方法に従うこと。 Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.
 
@@ -55,6 +63,9 @@ Language: the data tools take `lang`. `"en"` returns English in the usual fields
 | 数値データ（温湿度・DLI・灌水日・重さなどの値、表の項目） / numeric data | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | 文章（紹介文・生育記録の文とその英訳、対訳表）と写真 / texts (incl. translations and glossary) and photos | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | コード（`mcp/`） / code | MIT |
+
+東京の天気概況（`data/environment/reference_dli_weather.csv`）の出典：[気象庁ホームページ](https://www.data.jma.go.jp/stats/etrn/index.php)をもとに加工して作成（英訳を付けた）。
+Tokyo weather summaries: source: [Japan Meteorological Agency website](https://www.data.jma.go.jp/stats/etrn/index.php); processed (English translation added).
 
 ## フィードバック / Feedback
 - AI から: MCP の `send_feedback` で、データの誤り・質問・使い道を栽培者に送れます（非公開で保存、1日の上限あり）。

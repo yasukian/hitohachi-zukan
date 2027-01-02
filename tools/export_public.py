@@ -41,8 +41,8 @@ def clean_name(s):
     return s.strip()
 PESTICIDE_NOTE = ('農薬・資材の名前が出てくる記録は、栽培者が使った事実の記録で、使い方を勧めるものではない。使うときは製品のラベルの適用と使用方法に従うこと。 '
                   'Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.')
-PHOTO_NOTE = ('写真の背景のグレーシートは、ホワイトバランスを補正するための基準として意図的に写している。金属製の直尺（金尺）が写っている写真は、株の大きさの目安として置いたもの（写真の解像度によっては目盛りを読めないことがある）。写真は撮影情報（EXIF）を付けずに保存している。 '
-              'The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.')
+PHOTO_NOTE = ('写真の背景のグレーシートは、ホワイトバランスを補正するための基準として意図的に写している。金属製の直尺（金尺）が写っている写真は、株の大きさの目安として置いたもの（写真の解像度によっては目盛りを読めないことがある）。写真は撮影情報（EXIF。撮影の時刻や位置を含む）を付けずに保存している。人の顔・住所・個人の名前・鉢の置き場の棚の番号は写真に出さず、室内で家の中がはっきり写る写真は外している。 '
+              'The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata (including the time and place of shooting). Faces, addresses, personal names and the shelf numbers of pot locations are not shown, and indoor photos that clearly show the inside of the house are left out.')
 
 # 写真の整理番号に撮影時刻が入っているもの（例「#棚02612152240」＝末尾10桁が年月日時分）は日付だけにする（12/18）
 _PHOTO_CODE = re.compile(r'（#[^（）\s]*?\d{2}(\d{2})(\d{2})\d{4}）')
@@ -376,7 +376,7 @@ resources = [
      'schema': {'fields': [field(c, 'string', c) for c in ended[0].keys()]}},
 ] if ended else []) + [
     {'name': 'reference-dli-weather', 'path': 'environment/reference_dli_weather.csv', 'format': 'csv', 'origin': 'derived',
-     'description': '基準の日DLI（DANOPLUS の実測から推定）と気象庁の東京の天気概況', 'licenses': [{'name': LICENSE}]},
+     'description': '基準の日DLI（DANOPLUS の実測から推定）と東京の天気概況（出典：気象庁ホームページ（https://www.data.jma.go.jp/stats/etrn/index.php）をもとに加工して作成）', 'licenses': [{'name': LICENSE}]},
 ]
 for s in sites:
     resources.append({'name': 'environment-' + s['id'], 'path': s['path'], 'format': 'csv', 'origin': 'measured',
@@ -397,7 +397,7 @@ pkg = {
     'provenance': {
         'origin_values': {'measured': '計器の実測', 'observed': '本人の観察・作業の記録', 'derived': '実測からの計算値', 'ai_written': 'Claude が書いた文', 'grower_written': '育て主（管理者）が自分で書いた文', 'ai_set': 'Claude が決めた設定値・推定値（実測ではない。上限の目安など）'},
         'instruments': ['SwitchBot 温湿度計（置き場ごと）', 'DANOPLUS PAR メーター（光量子計、PPFD を測る。DLI 推定の元）', '電子はかり（鉢の重さ）'],
-        'weather': '気象庁 東京の天気概況',
+        'weather': '出典：気象庁ホームページ（https://www.data.jma.go.jp/stats/etrn/index.php）。東京の天気概況をもとに加工して作成（英訳を付けた）',
         'process': '記録Excel（正本）→ 図鑑の作り直しの道具（build2.py・env.py）→ 本スクリプトで公開用に書き出し',
     },
     'resources': resources,

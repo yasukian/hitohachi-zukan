@@ -4,8 +4,8 @@
  "title": "ひと鉢図鑑 Hitohachi Zukan — orchid & bonsai growing records",
  "title_en": "Hitohachi Zukan (One-Pot Encyclopedia) — orchid & bonsai growing records",
  "version": "2026-12-28",
- "description": "東京の個人宅で育てているラン・盆栽約500鉢の実測・実記録データ。灌水・施肥・植替え・開花の記録、置き場ごとの温湿度、推定DLI。 Real-world records (not AI-generated) of ~500 potted orchids and bonsai grown at a home in Tokyo: watering, fertilizer, repotting, flowering, daily temperature/humidity per location and estimated daily light integral. Introductory texts marked ai_written were written by Claude. データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors. 農薬・資材の名前が出てくる記録は、栽培者が使った事実の記録で、使い方を勧めるものではない。使うときは製品のラベルの適用と使用方法に従うこと。 Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them. 写真の背景のグレーシートは、ホワイトバランスを補正するための基準として意図的に写している。金属製の直尺（金尺）が写っている写真は、株の大きさの目安として置いたもの（写真の解像度によっては目盛りを読めないことがある）。写真は撮影情報（EXIF）を付けずに保存している。 The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
- "description_en": "Real-world records (not AI-generated) of ~500 potted orchids and bonsai grown at a home in Tokyo: watering, fertilizer, repotting, flowering, daily temperature/humidity per location and estimated daily light integral. Introductory texts marked ai_written were written by Claude. We take great care to keep the data accurate, but the records and computed values may contain errors. Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them. The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata.",
+ "description": "東京の個人宅で育てているラン・盆栽約500鉢の実測・実記録データ。灌水・施肥・植替え・開花の記録、置き場ごとの温湿度、推定DLI。 Real-world records (not AI-generated) of ~500 potted orchids and bonsai grown at a home in Tokyo: watering, fertilizer, repotting, flowering, daily temperature/humidity per location and estimated daily light integral. Introductory texts marked ai_written were written by Claude. データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。 We take great care to keep the data accurate, but the records and computed values may contain errors. 農薬・資材の名前が出てくる記録は、栽培者が使った事実の記録で、使い方を勧めるものではない。使うときは製品のラベルの適用と使用方法に従うこと。 Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them. 写真の背景のグレーシートは、ホワイトバランスを補正するための基準として意図的に写している。金属製の直尺（金尺）が写っている写真は、株の大きさの目安として置いたもの（写真の解像度によっては目盛りを読めないことがある）。写真は撮影情報（EXIF。撮影の時刻や位置を含む）を付けずに保存している。人の顔・住所・個人の名前・鉢の置き場の棚の番号は写真に出さず、室内で家の中がはっきり写る写真は外している。 The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata (including the time and place of shooting). Faces, addresses, personal names and the shelf numbers of pot locations are not shown, and indoor photos that clearly show the inside of the house are left out.",
+ "description_en": "Real-world records (not AI-generated) of ~500 potted orchids and bonsai grown at a home in Tokyo: watering, fertilizer, repotting, flowering, daily temperature/humidity per location and estimated daily light integral. Introductory texts marked ai_written were written by Claude. We take great care to keep the data accurate, but the records and computed values may contain errors. Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them. The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata (including the time and place of shooting). Faces, addresses, personal names and the shelf numbers of pot locations are not shown, and indoor photos that clearly show the inside of the house are left out.",
  "licenses": [
   {
    "name": "CC-BY-4.0",
@@ -80,8 +80,8 @@
    "DANOPLUS PAR meter (quantum sensor measuring PPFD; basis for DLI estimates)",
    "Digital scale (pot weight)"
   ],
-  "weather": "気象庁 東京の天気概況",
-  "weather_en": "Japan Meteorological Agency: Tokyo weather summary",
+  "weather": "出典：気象庁ホームページ（https://www.data.jma.go.jp/stats/etrn/index.php）。東京の天気概況をもとに加工して作成（英訳を付けた）",
+  "weather_en": "Source: Japan Meteorological Agency website (https://www.data.jma.go.jp/stats/etrn/index.php). Created by processing the Tokyo weather summaries (English translation added)",
   "process": "記録Excel（正本）→ 図鑑の作り直しの道具（build2.py・env.py）→ 本スクリプトで公開用に書き出し",
   "process_en": "Record Excel workbook (master) → the zukan rebuild tools (build2.py, env.py) → exported for publication by this script"
  },
@@ -307,8 +307,8 @@
    "path": "environment/reference_dli_weather.csv",
    "format": "csv",
    "origin": "derived",
-   "description": "基準の日DLI（DANOPLUS の実測から推定）と気象庁の東京の天気概況",
-   "description_en": "Reference daily DLI (estimated from DANOPLUS measurements) and the Japan Meteorological Agency's Tokyo weather summary",
+   "description": "基準の日DLI（DANOPLUS の実測から推定）と東京の天気概況（出典：気象庁ホームページ（https://www.data.jma.go.jp/stats/etrn/index.php）をもとに加工して作成）",
+   "description_en": "Reference daily DLI (estimated from DANOPLUS measurements) and Tokyo weather summaries (source: Japan Meteorological Agency website, https://www.data.jma.go.jp/stats/etrn/index.php; processed)",
    "licenses": [
     {
      "name": "CC-BY-4.0"

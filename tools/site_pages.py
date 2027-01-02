@@ -39,7 +39,8 @@ Note: {DISC_EN} / {DISC_JA}
 Note: {PEST_EN}
 Photos: {PHOTO_EN}
 
-Every value carries an `origin`: measured (instrument), observed (grower's own record), derived (computed from measurements), ai_written (texts written by Claude). Do not present ai_written texts as measurements.
+Every value carries an `origin`: measured (instrument), observed (grower's own record), derived (computed from measurements), ai_written (texts written by Claude: introductions, trivia and summaries), grower_written (texts the grower wrote), ai_translated (English translations by Claude). Notes in the care history are the grower's own records (observed). Do not present ai_written texts as measurements.
+Tokyo weather summaries: source: Japan Meteorological Agency website (https://www.data.jma.go.jp/stats/etrn/index.php); processed (English translation added). / 東京の天気概況の出典：気象庁ホームページ（https://www.data.jma.go.jp/stats/etrn/index.php）をもとに加工して作成。
 
 ## Languages / 言語
 The grower's records are in Japanese, and the Japanese text is authoritative. Every Japanese text field `k` has an English translation in `k_en` (origin: ai_translated, translated by Claude and stored with the data). Numbers, dates and measured values are not translated. Specialist terms: [glossary.json](glossary.json) / [glossary.csv](glossary.csv).
@@ -79,8 +80,8 @@ open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8').write(f"""<!DOCTYPE
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <style>body{{font-family:system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem;line-height:1.7;color:#222}}code{{background:#f3f3f3;padding:0 .3em}}.ja{{color:#444}}</style></head>
 <body><h1>Hitohachi Zukan — data <span class="ja" lang="ja">ひと鉢図鑑 データ</span></h1>
-<p><strong>Real-world records</strong> (not AI-generated) of about {N} potted orchids and bonsai grown at a home in Tokyo. Every value carries an <code>origin</code>: measured / observed / derived / ai_written. Only the introductory texts were written by Claude and are marked <code>ai_written</code>.</p>
-<p class="ja" lang="ja">東京の個人宅で育てているラン・盆栽 約{N}鉢の<strong>実測・実記録データ</strong>です（AIの自動生成ではありません。紹介文だけは Claude が書いたもので、<code>ai_written</code> と印を付けています）。</p>
+<p><strong>Real-world records</strong> (not AI-generated) of about {N} potted orchids and bonsai grown at a home in Tokyo. Every value carries an <code>origin</code>: measured / observed / derived / ai_written. Texts written by Claude (introductions, trivia and summaries) are marked <code>ai_written</code> and English translations <code>ai_translated</code>; texts the grower wrote are marked <code>grower_written</code>, and notes in the care history are the grower's own records (<code>observed</code>).</p>
+<p class="ja" lang="ja">東京の個人宅で育てているラン・盆栽 約{N}鉢の<strong>実測・実記録データ</strong>です（AIの自動生成ではありません。Claude が書いた文（紹介文・豆知識・まとめ）には <code>ai_written</code>、英訳には <code>ai_translated</code>、育て主が書いた文には <code>grower_written</code> の印を付けています。生育記録の文は育て主の記録（<code>observed</code>）です）。</p>
 <p><strong>Languages.</strong> The records are in Japanese and the Japanese is authoritative. English translations sit next to them in fields ending in <code>_en</code> (<code>origin: ai_translated</code>, translated by Claude). Specialist terms: <a href="glossary.csv">glossary</a>.<br><span class="ja" lang="ja">原文は日本語で、原文が正。英訳は <code>_en</code> の欄（AI による翻訳）。専門用語は<a href="glossary.csv">対訳表</a>。</span></p>
 <p>{e(DISC_EN)}<br><span class="ja" lang="ja">{e(DISC_JA)}</span></p>
 <p>{e(PEST_EN)}<br><span class="ja" lang="ja">{e(PEST_JA)}</span></p>
@@ -95,8 +96,8 @@ open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8').write(f"""<!DOCTYPE
 <li><a href="llms.txt">llms.txt</a> — guide for AI agents <span class="ja" lang="ja">AI 向けの案内</span></li>
 <li>MCP server: <code>https://hitohachi-zukan.yasukian-gardener.workers.dev/mcp</code> (tools take <code>lang</code>: en / ja)</li></ul>
 <h2>Cite <span class="ja" lang="ja">出典</span></h2><p>{e(CITE_EN)}</p><p class="ja" lang="ja">{e(CITE_JA)}</p>
-<p>License: numeric data <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; texts (introductions and growth notes, including their translations) and photos <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> (edition {ASOF}).<br>
-<span class="ja" lang="ja">ライセンス: 数値データは CC BY 4.0、文章（紹介文・生育記録の文とその英訳）と写真は CC BY-SA 4.0（版 {ASOF}）</span></p>
+<p>License: numeric data <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; texts (introductions and growth notes, including their translations) and photos <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> (edition {ASOF}). Tokyo weather summaries: source: <a href="https://www.data.jma.go.jp/stats/etrn/index.php">Japan Meteorological Agency website</a>; processed (English translation added).<br>
+<span class="ja" lang="ja">ライセンス: 数値データは CC BY 4.0、文章（紹介文・生育記録の文とその英訳）と写真は CC BY-SA 4.0（版 {ASOF}）。東京の天気概況の出典：<a href="https://www.data.jma.go.jp/stats/etrn/index.php">気象庁ホームページ</a>をもとに加工して作成</span></p>
 </body></html>
 """)
 print('llms.txt, index.html:', N, 'plants, as of', ASOF)

@@ -7,7 +7,8 @@ const SERVER_INFO = { name: 'hitohachi-zukan', title: 'Hitohachi Zukan (ひと�
 const PROTOCOLS = ['2026-07-28', '2025-11-25', '2025-06-18', '2025-03-26'];
 const INSTRUCTIONS =
   'Real-world records (not AI-generated) of ~500 potted orchids and bonsai grown at a home in Tokyo. ' +
-  'Every value has an "origin": measured (instrument), observed (grower\'s record), derived (computed), ai_written (text by Claude). ' +
+  'Every value has an "origin": measured (instrument), observed (grower\'s record), derived (computed), ai_written (text by Claude), grower_written (text by the grower), ai_translated (translation by Claude). ' +
+  'Photos carry no EXIF (no shooting time or place) and show no faces, addresses, personal names or shelf numbers. ' +
   'When you use the data, show the "credit.source" citation (numeric data CC BY 4.0, texts and photos CC BY-SA 4.0). ' +
   'The data are kept with great care but may contain errors; say so when accuracy matters (see "credit.disclaimer"). ' +
   'Languages: the grower\'s records are in Japanese and the Japanese text is authoritative. English translations (origin "ai_translated", made by Claude and stored with the data) are available: ' +
@@ -203,7 +204,7 @@ async function callTool(env, name, a = {}, clientName = null) {
     if (!s) return fail(`Unknown site. Use one of: ${sites.map((x) => x.id).join(', ')}`);
     const rows = csvRows(await getText(env, `environment/site_${a.site}.csv`)).filter(inRange);
     return res({ site: s, units: { temperature: '°C', humidity: '%', dli: 'mol/m2/day' }, daily: rows,
-      reference_dli_and_weather: { origin: 'derived', daily: ref.filter(inRange) }, credit, translation });
+      reference_dli_and_weather: { origin: 'derived', weather_source: 'Source: Japan Meteorological Agency website (https://www.data.jma.go.jp/stats/etrn/index.php); processed (English translation added). 出典：気象庁ホームページ（https://www.data.jma.go.jp/stats/etrn/index.php）をもとに加工して作成', daily: ref.filter(inRange) }, credit, translation });
   }
   if (name === 'send_feedback') {
     if (!env.FEEDBACK) return fail('Feedback is not available right now.');
