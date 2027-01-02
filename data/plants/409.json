@@ -702,13 +702,6 @@
    "origin": "photo",
    "license": "CC-BY-SA-4.0",
    "main": true
-  },
-  {
-   "path": "photos/409/20261203-05.jpg",
-   "taken_on": "2026-12-03",
-   "origin": "photo",
-   "license": "CC-BY-SA-4.0",
-   "main": false
   }
  ],
  "photos_note": "写真の背景のグレーシートは、ホワイトバランスを補正するための基準として意図的に写している。金属製の直尺（金尺）が写っている写真は、株の大きさの目安として置いたもの（写真の解像度によっては目盛りを読めないことがある）。写真は撮影情報（EXIF。撮影の時刻や位置を含む）を付けずに保存している。人の顔・住所・個人の名前・鉢の置き場の棚の番号は写真に出さず、室内で家の中がはっきり写る写真は外している。 The grey sheet in the background is placed on purpose as a reference for white-balance correction. A steel ruler, when present, is placed as a size reference (its scale may not be readable at the published resolution). Photos are saved without EXIF metadata (including the time and place of shooting). Faces, addresses, personal names and the shelf numbers of pot locations are not shown, and indoor photos that clearly show the inside of the house are left out.",
