@@ -27,8 +27,8 @@ The records are in Japanese, and the Japanese is authoritative. Every Japanese t
 データの正確さには細心の注意を払っていますが、記録や集計に誤りが含まれている可能性があります。
 We take great care to keep the data accurate, but the records and computed values may contain errors.
 
-写真について: 写真は撮影情報（EXIF。撮影の時刻や位置を含む）を付けずに保存しています。人の顔・住所・個人の名前・鉢の置き場の棚の番号は写真に出さず、室内で家の中がはっきり写る写真は外しています。値札や店の札は写っているままです（文字のデータには店名・値段を入れていません）。
-Photos are saved without EXIF metadata (including the time and place of shooting). Faces, addresses, personal names and the shelf numbers of pot locations are not shown, and indoor photos that clearly show the inside of the house are left out. Price tags and shop labels are left as they are (shop names and prices are not in the text data).
+写真について: 写真は撮影情報（EXIF。撮影の時刻や位置を含む）を付けずに保存しています。人の顔・住所・個人の名前・鉢の置き場の棚の番号は写真に出さず、室内で家の中がはっきり写る写真は原則として外しています。迎えた日の写真には、値札や店の札が、店の名前や連絡先とともに写っていることがあります（文字のデータには店名・値段を入れていません）。
+Photos are saved without EXIF metadata (including the time and place of shooting). Faces, addresses, personal names and the shelf numbers of pot locations are not shown, and indoor photos that clearly show the inside of the house are, as a rule, left out. Photos taken when a plant arrived may show price tags or shop labels with the shop's name and contact details (shop names and prices are not in the text data).
 
 農薬・資材の記録について: 農薬・資材の名前が出てくる記録は、栽培者が使った事実の記録で、使い方を勧めるものではない。使うときは製品のラベルの適用と使用方法に従うこと。 Records mentioning pesticides or other products only document what the grower did; they are not recommendations. Follow the product label when using any of them.
 
@@ -55,6 +55,8 @@ Language: the data tools take `lang`. `"en"` returns English in the usual fields
 
 ## 出典とライセンス / Citation & license
 寧樹庵『ひと鉢図鑑』(You and the Plants and the CPS), https://doi.org/10.5281/zenodo.24967475 — 使うときは出典を示してください。 Please cite when you use it.
+
+クレジットの例: 「ひと鉢図鑑（寧樹庵）、CC BY-SA 4.0」（数値だけを使うときは「ひと鉢図鑑（寧樹庵）、CC BY 4.0」）。 Short credit example: "Hitohachi Zukan (Yasukian), CC BY-SA 4.0" ("…, CC BY 4.0" for numeric data only).
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24967475.svg)](https://doi.org/10.5281/zenodo.24967475)
 

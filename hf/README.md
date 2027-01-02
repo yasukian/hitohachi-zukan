@@ -27,7 +27,7 @@ Real-world, grower-recorded and instrument-measured data (not AI-generated) on ~
 - Every value carries an `origin`: `measured` (instrument), `observed` (grower's record), `derived` (computed), `ai_written` (texts written by Claude), `grower_written` (texts written by the grower), `ai_translated` (English translations by Claude). Notes in the care history are the grower's own records (`observed`).
 - `plants.csv` / `plants/<id>.json`: per-pot records (care history, watering, fertilizer, flowering, light, photos)
 - `environment/`: daily temperature/humidity per location (SwitchBot), reference DLI, Tokyo weather (source: [Japan Meteorological Agency website](https://www.data.jma.go.jp/stats/etrn/index.php); processed, English translation added)
-- Photos: saved without EXIF (no shooting time or place). Faces, addresses, personal names and the shelf numbers of pot locations are not shown; indoor photos that clearly show the inside of the house are left out.
+- Photos: saved without EXIF (no shooting time or place). Faces, addresses, personal names and the shelf numbers of pot locations are not shown; indoor photos that clearly show the inside of the house are, as a rule, left out. Photos taken when a plant arrived may show price tags or shop labels with the shop's name and contact details.
 - `datapackage.json`: schema, units, provenance (Frictionless Data Package)
 - Languages: the records are in Japanese (authoritative). Every Japanese text field `k` has an English translation `k_en` (`origin: ai_translated`, made by Claude and stored with the data). `glossary.csv`: Japanese–English glossary of specialist terms.
 
